@@ -4,6 +4,7 @@
 - Đính chính cổng ngân hàng: loại 560 câu mẫu MCQ còn sót; tổng 644 mẫu bị cách ly, 2.186 câu kỹ thuật. Ngăn file câu rỗng dùng lại nội dung cũ. Không coi đây là ngân hàng đã duyệt.
 - Lab HTML/CSS, Python, SQL runtime tự lưu trữ; ma trận đề nháp exact quotas, không tự bịa mức độ; PWA tải công khai theo khối khi chủ động.
 - Gia cố loader để hệ thống học vẫn chạy khi cloud gặp lỗi/mất mạng; sửa banner che tiêu đề kết quả; bảo toàn luồng luyện tập và backup.
+- Biên soạn 54 MCQ nháp cho 18 bài trống, kiểm thử 4/4, chờ GV duyệt.
 - Bổ sung kiểm thử và gate cho package; giữ draft PR #88, không deploy production.
 
 # Changelog

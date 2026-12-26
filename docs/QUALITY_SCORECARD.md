@@ -6,7 +6,7 @@ Ngày 26/12/2026. Thang tự kiểm nội bộ 100 điểm theo Master Prompt, *
 |---|---:|---:|---:|---|
 | 1. Khoa học/chính xác | 15 | 2 | 2 | 93 bài có 7 trường; còn 12 thành phần, rà soát toàn bộ ví dụ/nội dung, nhất là khối 10. |
 | 2. CT/PPCT/CS-ICT | 10 | 3 | 6 | Catalog 34/31/28; 4 PPCT/6 theo nguồn được đối chiếu; 2 test phủ 70 tiết và chủ đề + 1 Chromium. Chưa có CS 11–12, xác nhận tổ và gắn lớp. |
-| 3. Ngân hàng | 12 | 4 | 7 | Kiểm kê cấu trúc, cổng loại 644 câu mẫu (đính chính thiếu sót 560), test 11/11; ma trận exact quota/seed kiểm thử 13 unit + 11 browser. 18 bài Tin12 trống và metadata thiếu; chưa duyệt nội dung. |
+| 3. Ngân hàng | 12 | 4 | 7 | Kiểm kê cấu trúc, cổng loại 644 câu mẫu (đính chính thiếu sót 560), test 11/11; ma trận exact quota/seed kiểm thử 13 unit + 11 browser. 18 bài Tin12 trống khi phát hành, 54 nháp thí điểm có kiểm tra 4/4; metadata thiếu; chưa duyệt nội dung. |
 | 4. Học và thực hành | 10 | 3 | 6 | Cổng học/ôn, lab HTML/CSS, Python, SQL và 30 test Chromium (runtime thật), 8 mẫu; còn mô phỏng, bài tập gắn bài và nghiệm thu đa thiết bị. |
 | 5. Thi thử TN | 8 | 5 | 6 | 96 mã/2.880 lượt trên baseline, guard test; còn đối chiếu chính thức mỗi năm và đáp án. |
 | 6. Cá nhân hóa/tiến độ | 8 | 2 | 3 | lưu cục bộ, test mock sync, tiến độ giữ offline; còn staging đa thiết bị và gợi ý phù hợp. |

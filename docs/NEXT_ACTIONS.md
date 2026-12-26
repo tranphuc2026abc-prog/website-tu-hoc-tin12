@@ -1,7 +1,7 @@
 # NEXT ACTIONS — theo thứ tự chặn phát hành
 
 1. Chạy Actions cả hai workflow trên commit GĐ2; sửa lỗi cho đến xanh. Kiểm tra artifact Pages (không merge khi thiếu cổng kiểm định).
-2. Biên soạn 560 MCQ để thay dữ liệu mẫu; bổ sung 18 bài trống trước, duyệt 84 nháp cũ, gán mức độ nhận thức có căn cứ, rubric/đáp án; kiểm chứng toàn bộ nội dung 93 bài và metadata.
+2. 54 MCQ nháp thí điểm cho 18 bài trống đã có, cần duyệt; còn 506 MCQ mới để thay 560 mẫu; duyệt 84 nháp cũ, gán mức độ nhận thức có căn cứ, rubric/đáp án; kiểm chứng toàn bộ nội dung 93 bài và metadata.
 3. Xác nhận PPCT 4 định hướng đã đối chiếu; bổ sung CS 11–12/chuyên đề hoặc chốt chính thức phạm vi khác; gắn lớp, định hướng, học kỳ cho tiến độ và giao bài.
 4. Nghiệm thu staging Supabase độc lập với 2 lớp/2 GV/2 HS giả lập; xác minh RLS, role, đổi thiết bị, mất mạng, xung đột, rate limit, chấm điểm server nếu dùng chính thức. Không thay production trước phê duyệt.
 5. Mở rộng lab gắn bài, mô phỏng, ma trận đủ metadata và duyệt đề, cá nhân hóa; verify đề tốt nghiệp/đáp án và đánh giá mức độ chính thức.

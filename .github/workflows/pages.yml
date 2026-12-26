@@ -76,6 +76,7 @@ jobs:
       - name: Run PKS content, progress and account security regression tests
         run: |
           python -B tests/test_question_quality.py
+          python -B tests/test_mc_draft_pilot.py
           python -B tests/test_curriculum.py
           python -B tests/test_offline_manifest.py
           node --test tests/test_matrix_core.js

@@ -6,7 +6,7 @@ Ngày 26/12/2026.
 - VERIFIED (workspace): đối chiếu PPCT 10 CS/ICT, 11 ICT, 12 ICT (70 tiết mỗi chương trình); kiểm thử 2/2 và Chromium; còn xác nhận tổ.
 - VERIFIED (workspace): phòng lab thực thi Python/SQL WASM và HTML/CSS, 30 browser checkpoints; ma trận đúng quota hỗ trợ scope, 13 unit + 11 browser checkpoints; PWA chỉ cache công khai opt-in, 6 unit + 5 manifest + 8 browser checkpoints. Kiểm thử Chromium, không phải nghiệm thu mọi trình duyệt/thiết bị.
 - IN_PROGRESS: GitHub Actions candidate, tích hợp build artifact; sau CI vẫn phải xử lý các yêu cầu chuyên môn/staging.
-- NEEDS_HUMAN_REVIEW: 93 bài và các câu hỏi, metadata mức nhận thức, PPCT, ma trận theo văn bản/đề thực tế; 84 nháp GĐ1 vẫn không đưa vào luyện tập.
+- NEEDS_HUMAN_REVIEW: 93 bài và các câu hỏi, metadata mức nhận thức, PPCT, ma trận theo văn bản/đề thực tế; 84 nháp GĐ1 và 54 MCQ nháp GĐ2 (3 câu x 18 bài: NB/TH/VD, 4 test cấu trúc/nguồn PASS) vẫn không đưa vào luyện tập.
 - BLOCKED: môi trường staging Supabase và bộ dữ liệu/tài khoản giả lập, không deploy migration/Edge sản xuất; nguồn CS 11–12 chưa cung cấp.
 - Chưa có phép merge/release production; không làm giả minh chứng ứng dụng thực tế hoặc kết quả thí điểm.
 - Xem QUALITY_SCORECARD.md, NEXT_ACTIONS.md, ISSUE_REGISTER.md, docs/audit.

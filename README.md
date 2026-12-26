@@ -13,7 +13,7 @@ Website hỗ trợ học Tin học cho học sinh THPT khối 10, 11 và 12. Nh�
 | 12 | 28 | 35 | 5 | 0 | 3 | 43 |
 | **Tổng** | **93** | **1.375** | **325** | **271** | **215** | **2.186** |
 
-Tổng số trên là câu hỏi luyện tập theo bài ở nhánh giai đoạn 2. Đã cách ly 644 câu mẫu Tin 12 (560 trắc nghiệm bổ sung, 28 nhóm Đ/S, 56 tự luận), giữ nguyên nguồn. Còn 43 câu trong 10 bài Tin 12; 18 bài chưa có câu khả dụng. Đây là thiếu hụt nghiêm trọng cần biên soạn lại và duyệt chuyên môn, không được tính câu mẫu vào quy mô học liệu. Các câu còn lại chưa được coi là đã duyệt chuyên môn chỉ vì trạng thái kỹ thuật ok. Website sản xuất chỉ thay đổi sau CI và phát hành. Kho thi thử tốt nghiệp có 96 mã đề với dữ liệu chấm điểm riêng.
+Tổng số trên là câu hỏi luyện tập theo bài ở nhánh giai đoạn 2. Đã cách ly 644 câu mẫu Tin 12 (560 trắc nghiệm bổ sung, 28 nhóm Đ/S, 56 tự luận), giữ nguyên nguồn. Còn 43 câu trong 10 bài Tin 12; 18 bài chưa có câu khả dụng. 54 câu trắc nghiệm thí điểm (3 câu mỗi bài trống) lưu riêng trong docs/audit, chưa phát hành. Đây là thiếu hụt nghiêm trọng cần biên soạn lại và duyệt chuyên môn, không được tính câu mẫu vào quy mô học liệu. Các câu còn lại chưa được coi là đã duyệt chuyên môn chỉ vì trạng thái kỹ thuật ok. Website sản xuất chỉ thay đổi sau CI và phát hành. Kho thi thử tốt nghiệp có 96 mã đề với dữ liệu chấm điểm riêng.
 
 ## Tính năng
 

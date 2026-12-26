@@ -22,3 +22,7 @@ Phạm vi kiểm thử: 93 tệp câu, số giữ nguyên 43 câu Tin12, 560 MCQ
 Biên soạn lại tối thiểu 560 MCQ thực chất, duyệt cùng GV + 84 câu nháp TF/tự luận, bổ sung metadata NB/TH/VD/VDC có căn cứ và rubric, kiểm định 93 bài (đặc biệt lớp 10), tạo ma trận theo PPCT và cấu trúc đánh giá cụ thể. Không tuyên bố đã đủ câu hoặc đủ đề. Tài liệu PPCT cần tổ xác nhận và bổ sung nguồn còn thiếu.
 
 Kiểm thử giao diện PPCT qua Chromium: lọc đúng ICT/CS lớp 10, B16 xuất hiện hai học kỳ lớp 12, liên kết sang học liệu, không tràn ngang 390px — PASS sau điều chỉnh kích thước select. E2E learner HTTP — 47/47 workspace (không mở cloud/staging; cảnh báo học liệu 34 bài Tin10 còn cần bổ sung, dài nhất 1.879 ký tự). Cổng kỹ thuật không thay thế kiểm định chuyên môn.
+
+Bản một tệp Tin12: Chromium E2E 37/37 workspace.
+
+Bổ sung thí điểm 54 MCQ thực chất (3 câu × 18 bài, mỗi bài 1 NB/1 TH/1 VD theo đề xuất) trong `TIN12_MC_DRAFT_PILOT.json`. Có đáp án, giải thích, căn cứ mục học liệu, rationale mức độ. Test 4/4 cấu trúc, trace, tách dữ liệu phát hành. Chưa thay đủ 560 câu mẫu (còn 506 cần biên soạn), không tự nâng thành đã duyệt.

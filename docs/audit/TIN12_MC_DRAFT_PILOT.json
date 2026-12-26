@@ -1,0 +1,1950 @@
+{
+  "notice": "NHÁP – NEEDS_HUMAN_REVIEW. 54 câu do AI biên soạn mới, lấy nội dung học liệu sẵn có làm căn cứ; mức độ nhận thức và định hướng chỉ đề xuất. Giáo viên phải đối chiếu học liệu, yêu cầu cần đạt, độ khó và đáp án trước khi duyệt. Không đưa vào ngân hàng công bố.",
+  "purpose": "Bổ sung thí điểm 3 câu cho mỗi bài trong 18 bài Tin 12 hiện không còn câu đủ điều kiện kỹ thuật sau khi cách ly 560 câu mẫu. Không phải thay thế đủ 560 câu.",
+  "questions": [
+    {
+      "id": "DRAFT-T12-B05-MC-P001",
+      "lesson": "ICT12_B05",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết ý nghĩa của quyền chia sẻ.",
+      "source_reference": "data/lessons/ICT12_B05.js · sec.key · Các mức quyền truy cập khi chia sẻ thư mục",
+      "source_section": "key",
+      "source_topic": "Các mức quyền truy cập khi chia sẻ thư mục",
+      "q": "Quyền Read đối với thư mục chia sẻ trong mạng LAN cho phép thao tác nào?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Chỉ xem tên thư mục, không thể mở tệp."
+        },
+        {
+          "k": "B",
+          "x": "Xem, mở và sao chép tệp nhưng không được sửa tệp gốc."
+        },
+        {
+          "k": "C",
+          "x": "Thêm tệp mới nhưng không được đọc tệp cũ."
+        },
+        {
+          "k": "D",
+          "x": "Sửa, xóa tệp và thay đổi quyền của người khác."
+        }
+      ],
+      "ans": "B",
+      "exp": "Read là quyền đọc, có thể mở hoặc sao chép tệp; quyền chỉnh sửa nội dung cần quyền ghi phù hợp."
+    },
+    {
+      "id": "DRAFT-T12-B05-MC-P002",
+      "lesson": "ICT12_B05",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Giải thích sự phù hợp của cấu hình mạng với môi trường.",
+      "source_reference": "data/lessons/ICT12_B05.js · sec.key · Private Network vs Public Network",
+      "source_section": "key",
+      "source_topic": "Private Network vs Public Network",
+      "q": "Vì sao Windows có mặc định hạn chế chia sẻ tài nguyên khi một máy tính kết nối Wi-Fi công cộng?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Giảm khả năng người không đáng tin cậy truy cập tài nguyên được chia sẻ."
+        },
+        {
+          "k": "B",
+          "x": "Tăng tốc độ tải tệp bằng cách chuyển sang chế độ máy chủ in."
+        },
+        {
+          "k": "C",
+          "x": "Bảo đảm tất cả máy trong mạng được cấp quyền Read/Write."
+        },
+        {
+          "k": "D",
+          "x": "Buộc hệ điều hành tự thiết lập lại mật khẩu của mọi tài khoản."
+        }
+      ],
+      "ans": "A",
+      "exp": "Mạng công cộng có nhiều thiết bị không xác thực; hạn chế dò tìm và chia sẻ giảm nguy cơ lộ tài nguyên."
+    },
+    {
+      "id": "DRAFT-T12-B05-MC-P003",
+      "lesson": "ICT12_B05",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Áp dụng phân quyền tối thiểu trong tình huống phòng máy.",
+      "source_reference": "data/lessons/ICT12_B05.js · sec.key · Cấp quyền chia sẻ thư mục",
+      "source_section": "key",
+      "source_topic": "Cấp quyền chia sẻ thư mục",
+      "q": "Giáo viên cần cho học sinh tải tệp bài tập từ máy chủ phòng máy nhưng không chỉnh sửa hoặc xóa bản gốc. Cấu hình nào đáp ứng mục tiêu?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Chia sẻ thư mục cho nhóm học sinh với quyền Read/Write."
+        },
+        {
+          "k": "B",
+          "x": "Tắt xác thực và chia sẻ thư mục với toàn bộ người dùng."
+        },
+        {
+          "k": "C",
+          "x": "Chỉ bật Network Discovery mà không cấp quyền truy cập thư mục."
+        },
+        {
+          "k": "D",
+          "x": "Chia sẻ thư mục cho nhóm học sinh với quyền Read."
+        }
+      ],
+      "ans": "D",
+      "exp": "Cấp Read đúng nhóm bảo đảm tải bài tập nhưng không cho ghi lên thư mục. Network Discovery không thay thế việc cấp quyền."
+    },
+    {
+      "id": "DRAFT-T12-B06-MC-P001",
+      "lesson": "ICT12_B06",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết khái niệm từ bài học.",
+      "source_reference": "data/lessons/ICT12_B06.js · sec.key · Dấu chân kỹ thuật số",
+      "source_section": "key",
+      "source_topic": "Dấu chân kỹ thuật số",
+      "q": "Dấu chân kỹ thuật số của một người là gì?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Chuỗi ký tự xác định duy nhất mật khẩu đang sử dụng."
+        },
+        {
+          "k": "B",
+          "x": "Mã nhận dạng phần cứng của máy tính chưa kết nối mạng."
+        },
+        {
+          "k": "C",
+          "x": "Các dữ liệu và dấu vết phát sinh từ hoạt động của người đó trên Internet."
+        },
+        {
+          "k": "D",
+          "x": "Tổng thời gian máy tính được sử dụng ở chế độ ngoại tuyến."
+        }
+      ],
+      "ans": "C",
+      "exp": "Bài đăng, bình luận và tương tác trực tuyến có thể để lại dấu chân số, tồn tại lâu dài."
+    },
+    {
+      "id": "DRAFT-T12-B06-MC-P002",
+      "lesson": "ICT12_B06",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Giải thích nguyên nhân của hiểu nhầm bằng đặc trưng giao tiếp.",
+      "source_reference": "data/lessons/ICT12_B06.js · sec.key · Ưu điểm & Nhược điểm của giao tiếp mạng",
+      "source_section": "key",
+      "source_topic": "Ưu điểm & Nhược điểm của giao tiếp mạng",
+      "q": "Một tin nhắn ngắn bị người nhận hiểu là lời mỉa mai trong khi người gửi không có ý đó. Đặc điểm nào của giao tiếp qua tin nhắn giải thích tốt nhất tình huống?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Tin nhắn luôn được dịch tự động sang ngôn ngữ khác."
+        },
+        {
+          "k": "B",
+          "x": "Thiếu giọng điệu và biểu cảm khuôn mặt để làm rõ ý định."
+        },
+        {
+          "k": "C",
+          "x": "Thông tin qua văn bản luôn bị sai khi truyền trên mạng."
+        },
+        {
+          "k": "D",
+          "x": "Tin nhắn chỉ có thể tới một thiết bị không xác thực."
+        }
+      ],
+      "ans": "B",
+      "exp": "Văn bản khó truyền tải đầy đủ tín hiệu phi ngôn ngữ; người nhận có thể suy diễn giọng điệu khác ý người gửi."
+    },
+    {
+      "id": "DRAFT-T12-B06-MC-P003",
+      "lesson": "ICT12_B06",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Chọn cách xử lý có kiểm chứng trong tình huống cụ thể.",
+      "source_reference": "data/lessons/ICT12_B06.js · sec.key · Cảnh giác các nguy cơ trên mạng",
+      "source_section": "key",
+      "source_topic": "Cảnh giác các nguy cơ trên mạng",
+      "q": "Trong nhóm lớp, em nhận được ảnh chụp thông báo nghỉ học không rõ nguồn và có lời nhắc chuyển tiếp ngay. Em nên làm gì trước?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Đối chiếu với kênh thông báo chính thức của trường hoặc hỏi giáo viên."
+        },
+        {
+          "k": "B",
+          "x": "Gửi ảnh vào các nhóm khác và nhờ mọi người tự xác minh."
+        },
+        {
+          "k": "C",
+          "x": "Đăng công khai ảnh kèm nhận xét đây chắc chắn là thông báo thật."
+        },
+        {
+          "k": "D",
+          "x": "Chỉnh sửa nội dung ảnh cho phù hợp rồi chuyển tiếp cho bạn."
+        }
+      ],
+      "ans": "A",
+      "exp": "Thông tin chưa rõ nguồn cần được xác minh trước khi chia sẻ để tránh lan truyền thông tin sai."
+    },
+    {
+      "id": "DRAFT-T12-B08-MC-P001",
+      "lesson": "ICT12_B08",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết chức năng của phần tử HTML.",
+      "source_reference": "data/lessons/ICT12_B08.js · sec.key · Thẻ định dạng kiểu chữ",
+      "source_section": "key",
+      "source_topic": "Thẻ định dạng kiểu chữ",
+      "q": "Phần tử HTML nào biểu thị chỉ số dưới trong công thức hóa học?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "<sup>"
+        },
+        {
+          "k": "B",
+          "x": "<em>"
+        },
+        {
+          "k": "C",
+          "x": "<strong>"
+        },
+        {
+          "k": "D",
+          "x": "<sub>"
+        }
+      ],
+      "ans": "D",
+      "exp": "<sub> biểu thị chỉ số dưới; <sup> là chỉ số trên, còn <em> và <strong> biểu thị nhấn mạnh."
+    },
+    {
+      "id": "DRAFT-T12-B08-MC-P002",
+      "lesson": "ICT12_B08",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Phân biệt tác dụng nội tuyến với phần tử khối.",
+      "source_reference": "data/lessons/ICT12_B08.js · sec.key · Phân biệt <div> vs <span>",
+      "source_section": "key",
+      "source_topic": "Phân biệt <div> vs <span>",
+      "q": "Trong một câu văn, người soạn muốn định dạng riêng đúng một cụm từ mà không làm ngắt cả câu thành khối độc lập. Theo cách hiển thị mặc định, nên bao cụm từ bằng thẻ nào?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "<div>"
+        },
+        {
+          "k": "B",
+          "x": "<h2>"
+        },
+        {
+          "k": "C",
+          "x": "<span>"
+        },
+        {
+          "k": "D",
+          "x": "<p>"
+        }
+      ],
+      "ans": "C",
+      "exp": "<span> là phần tử nội tuyến, phù hợp để định dạng một đoạn nhỏ nằm trong cùng dòng văn bản."
+    },
+    {
+      "id": "DRAFT-T12-B08-MC-P003",
+      "lesson": "ICT12_B08",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Sửa mã lồng thẻ sai theo quy tắc đóng thẻ.",
+      "source_reference": "data/lessons/ICT12_B08.js · sec.err · Lỗi lồng thẻ sai thứ tự",
+      "source_section": "err",
+      "source_topic": "Lỗi lồng thẻ sai thứ tự",
+      "q": "Để từ “Tin học” vừa in đậm bằng <b>, vừa in nghiêng bằng <i>, đoạn mã nào lồng và đóng hai thẻ đúng thứ tự?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "<b><i>Tin học</b></i>"
+        },
+        {
+          "k": "B",
+          "x": "<b><i>Tin học</i></b>"
+        },
+        {
+          "k": "C",
+          "x": "<b><i>Tin học</i>"
+        },
+        {
+          "k": "D",
+          "x": "<b>Tin học</i></b>"
+        }
+      ],
+      "ans": "B",
+      "exp": "Thẻ <i> được mở sau <b> nên cần được đóng trước </b>."
+    },
+    {
+      "id": "DRAFT-T12-B09-MC-P001",
+      "lesson": "ICT12_B09",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết thẻ khai báo danh sách có thứ tự.",
+      "source_reference": "data/lessons/ICT12_B09.js · sec.key · Tạo Danh sách trong HTML",
+      "source_section": "key",
+      "source_topic": "Tạo Danh sách trong HTML",
+      "q": "Thẻ nào tạo danh sách có thứ tự trong HTML?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "<ol>"
+        },
+        {
+          "k": "B",
+          "x": "<ul>"
+        },
+        {
+          "k": "C",
+          "x": "<dl>"
+        },
+        {
+          "k": "D",
+          "x": "<li>"
+        }
+      ],
+      "ans": "A",
+      "exp": "<ol> là danh sách có thứ tự, còn <li> là phần tử mục bên trong danh sách."
+    },
+    {
+      "id": "DRAFT-T12-B09-MC-P002",
+      "lesson": "ICT12_B09",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Phân tích quan hệ giữa thuộc tính và chiều gộp.",
+      "source_reference": "data/lessons/ICT12_B09.js · sec.key · Gộp ô trong Bảng",
+      "source_section": "key",
+      "source_topic": "Gộp ô trong Bảng",
+      "q": "Trong một bảng HTML, thuộc tính colspan=\"3\" của một ô <th> thể hiện điều gì?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Ô tiêu đề trải theo chiều dọc qua 3 hàng."
+        },
+        {
+          "k": "B",
+          "x": "Bảng tự tạo thêm 3 hàng dữ liệu mới."
+        },
+        {
+          "k": "C",
+          "x": "Ô tiêu đề phải có đúng 3 dòng chữ."
+        },
+        {
+          "k": "D",
+          "x": "Ô tiêu đề trải rộng trên 3 cột của hàng."
+        }
+      ],
+      "ans": "D",
+      "exp": "colspan xác định số cột mà ô hiện tại chiếm theo chiều ngang; rowspan mới gộp theo chiều dọc."
+    },
+    {
+      "id": "DRAFT-T12-B09-MC-P003",
+      "lesson": "ICT12_B09",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Tính số ô cần khai báo khi một ô đã chiếm vị trí ở hàng thứ hai.",
+      "source_reference": "data/lessons/ICT12_B09.js · sec.key · Cơ chế gộp hàng `rowspan`",
+      "source_section": "key",
+      "source_topic": "Cơ chế gộp hàng `rowspan`",
+      "q": "Một bảng có 3 cột. Ở hàng đầu, ô cột thứ nhất có rowspan=\"2\". Không có ô nào gộp khác. Hàng thứ hai cần khai báo bao nhiêu thẻ <td> để giữ đúng 3 cột?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "1 ô"
+        },
+        {
+          "k": "B",
+          "x": "3 ô"
+        },
+        {
+          "k": "C",
+          "x": "2 ô"
+        },
+        {
+          "k": "D",
+          "x": "4 ô"
+        }
+      ],
+      "ans": "C",
+      "exp": "Ô rowspan=\"2\" đã chiếm vị trí cột thứ nhất ở hàng thứ hai; còn hai ô độc lập cần khai báo."
+    },
+    {
+      "id": "DRAFT-T12-B11-MC-P001",
+      "lesson": "ICT12_B11",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết vai trò thuộc tính alt.",
+      "source_reference": "data/lessons/ICT12_B11.js · sec.key · Chèn tệp Ảnh",
+      "source_section": "key",
+      "source_topic": "Chèn tệp Ảnh",
+      "q": "Thuộc tính nào của <img> cung cấp văn bản thay thế cho ảnh?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "src"
+        },
+        {
+          "k": "B",
+          "x": "alt"
+        },
+        {
+          "k": "C",
+          "x": "width"
+        },
+        {
+          "k": "D",
+          "x": "height"
+        }
+      ],
+      "ans": "B",
+      "exp": "alt mô tả nội dung ảnh cho trường hợp ảnh không hiển thị và hỗ trợ trình đọc màn hình."
+    },
+    {
+      "id": "DRAFT-T12-B11-MC-P002",
+      "lesson": "ICT12_B11",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Giải thích sự cần thiết của giao diện điều khiển.",
+      "source_reference": "data/lessons/ICT12_B11.js · sec.key · Chèn Âm thanh",
+      "source_section": "key",
+      "source_topic": "Chèn Âm thanh",
+      "q": "Khi chèn video tự quay vào một trang HTML, thuộc tính controls của <video> có tác dụng gì?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Cung cấp các nút điều khiển phát/tạm dừng và các chức năng phát phù hợp của trình duyệt."
+        },
+        {
+          "k": "B",
+          "x": "Tự động phát video có tiếng khi mở trang trong mọi trình duyệt."
+        },
+        {
+          "k": "C",
+          "x": "Chọn một định dạng video mà trình duyệt bắt buộc hỗ trợ."
+        },
+        {
+          "k": "D",
+          "x": "Tự tạo phụ đề tiếng Việt dựa trên nội dung video."
+        }
+      ],
+      "ans": "A",
+      "exp": "controls yêu cầu trình duyệt hiển thị bộ điều khiển phát media, không đồng nghĩa với tự động phát hoặc tạo phụ đề."
+    },
+    {
+      "id": "DRAFT-T12-B11-MC-P003",
+      "lesson": "ICT12_B11",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Vận dụng tỉ lệ kích thước ảnh khi đặt thuộc tính.",
+      "source_reference": "data/lessons/ICT12_B11.js · sec.err · Lỗi ảnh bị méo tỷ lệ",
+      "source_section": "err",
+      "source_topic": "Lỗi ảnh bị méo tỷ lệ",
+      "q": "Ảnh gốc rộng 800 px, cao 400 px. Muốn ảnh hiển thị rộng 300 px mà giữ nguyên tỉ lệ, không có CSS khác can thiệp, cách nào đúng?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "<img src=\"anh.jpg\" alt=\"Ảnh minh họa\" width=\"300\" height=\"300\">"
+        },
+        {
+          "k": "B",
+          "x": "<img src=\"anh.jpg\" alt=\"Ảnh minh họa\" width=\"300\" height=\"200\">"
+        },
+        {
+          "k": "C",
+          "x": "<img src=\"anh.jpg\" alt=\"Ảnh minh họa\" width=\"300\" height=\"400\">"
+        },
+        {
+          "k": "D",
+          "x": "<img src=\"anh.jpg\" alt=\"Ảnh minh họa\" width=\"300\" height=\"150\">"
+        }
+      ],
+      "ans": "D",
+      "exp": "Ảnh có tỉ lệ 2:1, do đó chiều cao mới là 300/2 = 150 px."
+    },
+    {
+      "id": "DRAFT-T12-B12-MC-P001",
+      "lesson": "ICT12_B12",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết chức năng thuộc tính action.",
+      "source_reference": "data/lessons/ICT12_B12.js · sec.key · Cấu trúc thẻ `<form>`",
+      "source_section": "key",
+      "source_topic": "Cấu trúc thẻ `<form>`",
+      "q": "Trong phần tử <form>, thuộc tính action chỉ định thông tin nào?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Danh sách các kiểu trường nhập liệu được phép dùng."
+        },
+        {
+          "k": "B",
+          "x": "Tên tham số của một ô nhập liệu trong cặp name=value."
+        },
+        {
+          "k": "C",
+          "x": "Địa chỉ nhận và xử lý dữ liệu gửi từ biểu mẫu."
+        },
+        {
+          "k": "D",
+          "x": "Dữ liệu mặc định xuất hiện trong tất cả ô nhập liệu."
+        }
+      ],
+      "ans": "C",
+      "exp": "action chỉ định URL xử lý dữ liệu khi biểu mẫu được gửi."
+    },
+    {
+      "id": "DRAFT-T12-B12-MC-P002",
+      "lesson": "ICT12_B12",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Phân biệt vai trò của name và id khi gửi biểu mẫu.",
+      "source_reference": "data/lessons/ICT12_B12.js · sec.key · Thuộc tính `name` vs `id` trong Input",
+      "source_section": "key",
+      "source_topic": "Thuộc tính `name` vs `id` trong Input",
+      "q": "Biểu mẫu được gửi chuẩn HTML, một ô có id=\"mail\", name=\"email\", người dùng nhập a@example.test. Tên trường dữ liệu gửi lên là gì?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "mail"
+        },
+        {
+          "k": "B",
+          "x": "email"
+        },
+        {
+          "k": "C",
+          "x": "input"
+        },
+        {
+          "k": "D",
+          "x": "a@example.test"
+        }
+      ],
+      "ans": "B",
+      "exp": "name là tên trường được gửi; id định danh phần tử trong tài liệu."
+    },
+    {
+      "id": "DRAFT-T12-B12-MC-P003",
+      "lesson": "ICT12_B12",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Áp dụng radio và name để tạo nhóm chỉ chọn một.",
+      "source_reference": "data/lessons/ICT12_B12.js · sec.key · Các phần tử nhập liệu thông dụng",
+      "source_section": "key",
+      "source_topic": "Các phần tử nhập liệu thông dụng",
+      "q": "Một biểu mẫu có hai lựa chọn ca học “Sáng” và “Chiều”. Muốn học sinh chỉ chọn được một ca bằng nút radio, nên bố trí hai ô nhập thế nào?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Hai input type=\"radio\", cùng name=\"ca\", value lần lượt là \"sang\" và \"chieu\"."
+        },
+        {
+          "k": "B",
+          "x": "Hai input type=\"checkbox\", cùng name=\"ca\", value khác nhau."
+        },
+        {
+          "k": "C",
+          "x": "Hai input type=\"radio\", name lần lượt là \"sang\" và \"chieu\"."
+        },
+        {
+          "k": "D",
+          "x": "Hai input type=\"radio\", cùng name=\"ca\", cùng value=\"ca\"."
+        }
+      ],
+      "ans": "A",
+      "exp": "Hai radio có cùng name thuộc cùng một nhóm chọn; value khác nhau giúp máy chủ phân biệt lựa chọn."
+    },
+    {
+      "id": "DRAFT-T12-B14-MC-P001",
+      "lesson": "ICT12_B14",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết thuộc tính CSS.",
+      "source_reference": "data/lessons/ICT12_B14.js · sec.key · Các thuộc tính định dạng Phông chữ",
+      "source_section": "key",
+      "source_topic": "Các thuộc tính định dạng Phông chữ",
+      "q": "Thuộc tính CSS nào quy định cỡ chữ?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "font-style"
+        },
+        {
+          "k": "B",
+          "x": "font-weight"
+        },
+        {
+          "k": "C",
+          "x": "font-family"
+        },
+        {
+          "k": "D",
+          "x": "font-size"
+        }
+      ],
+      "ans": "D",
+      "exp": "font-size xác định kích thước chữ; các thuộc tính còn lại chọn kiểu nghiêng, độ đậm hoặc họ phông."
+    },
+    {
+      "id": "DRAFT-T12-B14-MC-P002",
+      "lesson": "ICT12_B14",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Phân biệt căn chỉnh cả đoạn và thụt lề dòng đầu.",
+      "source_reference": "data/lessons/ICT12_B14.js · sec.key · Thuộc tính định dạng Màu chữ & Dòng văn bản",
+      "source_section": "key",
+      "source_topic": "Thuộc tính định dạng Màu chữ & Dòng văn bản",
+      "q": "Khi muốn căn đều văn bản giữa hai lề của một đoạn, không phải chỉ thụt vào dòng đầu, khai báo nào phù hợp?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "text-align: center;"
+        },
+        {
+          "k": "B",
+          "x": "text-indent: 2em;"
+        },
+        {
+          "k": "C",
+          "x": "text-align: justify;"
+        },
+        {
+          "k": "D",
+          "x": "line-height: 2;"
+        }
+      ],
+      "ans": "C",
+      "exp": "justify căn đều dòng văn bản giữa hai lề; text-indent chỉ tạo độ lùi dòng đầu tiên."
+    },
+    {
+      "id": "DRAFT-T12-B14-MC-P003",
+      "lesson": "ICT12_B14",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Tính kích thước từ đơn vị rem trong ngữ cảnh phần tử cha có cỡ chữ khác.",
+      "source_reference": "data/lessons/ICT12_B14.js · sec.key · Đơn vị tương đối `em` vs `rem`",
+      "source_section": "key",
+      "source_topic": "Đơn vị tương đối `em` vs `rem`",
+      "q": "Với CSS html { font-size: 20px; } .box { font-size: 12px; } .box p { font-size: 1.5rem; }, cỡ chữ của p trong .box được tính là bao nhiêu?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "18 px"
+        },
+        {
+          "k": "B",
+          "x": "30 px"
+        },
+        {
+          "k": "C",
+          "x": "12 px"
+        },
+        {
+          "k": "D",
+          "x": "20 px"
+        }
+      ],
+      "ans": "B",
+      "exp": "rem tính theo cỡ chữ gốc html: 1.5 × 20 px = 30 px; không theo phần tử .box."
+    },
+    {
+      "id": "DRAFT-T12-B15-MC-P001",
+      "lesson": "ICT12_B15",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết thuộc tính màu nền.",
+      "source_reference": "data/lessons/ICT12_B15.js · sec.key · Các thuộc tính áp dụng màu",
+      "source_section": "key",
+      "source_topic": "Các thuộc tính áp dụng màu",
+      "q": "Thuộc tính CSS nào đặt màu nền của một phần tử mà không đổi màu chữ?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "background-color"
+        },
+        {
+          "k": "B",
+          "x": "color"
+        },
+        {
+          "k": "C",
+          "x": "border-color"
+        },
+        {
+          "k": "D",
+          "x": "font-color"
+        }
+      ],
+      "ans": "A",
+      "exp": "background-color đặt màu nền trong khi color áp dụng cho chữ."
+    },
+    {
+      "id": "DRAFT-T12-B15-MC-P002",
+      "lesson": "ICT12_B15",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Đổi cách biểu diễn màu RGB và Hex ở mức cơ bản.",
+      "source_reference": "data/lessons/ICT12_B15.js · sec.key · Các hệ thống biểu diễn màu trong CSS",
+      "source_section": "key",
+      "source_topic": "Các hệ thống biểu diễn màu trong CSS",
+      "q": "Giá trị rgb(255, 0, 255) tương đương mã Hex nào?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "#FFFF00"
+        },
+        {
+          "k": "B",
+          "x": "#00FFFF"
+        },
+        {
+          "k": "C",
+          "x": "#FF0000"
+        },
+        {
+          "k": "D",
+          "x": "#FF00FF"
+        }
+      ],
+      "ans": "D",
+      "exp": "RGB lần lượt là đỏ 255 (FF), lục 0 (00), lam 255 (FF), ghép thành #FF00FF."
+    },
+    {
+      "id": "DRAFT-T12-B15-MC-P003",
+      "lesson": "ICT12_B15",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Xác định phần tử bị tác động bởi bộ chọn con trực tiếp.",
+      "source_reference": "data/lessons/ICT12_B15.js · sec.key · Các bộ chọn tổ hợp có quan hệ",
+      "source_section": "key",
+      "source_topic": "Các bộ chọn tổ hợp có quan hệ",
+      "q": "Với HTML <div><p>A</p><section><p>B</p></section></div> và CSS div > p { color: red; }, giả sử không có CSS khác, đoạn văn nào có chữ đỏ?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Chỉ đoạn B."
+        },
+        {
+          "k": "B",
+          "x": "Cả A và B."
+        },
+        {
+          "k": "C",
+          "x": "Chỉ đoạn A."
+        },
+        {
+          "k": "D",
+          "x": "Không đoạn nào."
+        }
+      ],
+      "ans": "C",
+      "exp": "Dấu > chọn con trực tiếp. A là con trực tiếp của div; B nằm trong section nên không khớp."
+    },
+    {
+      "id": "DRAFT-T12-B16-MC-P001",
+      "lesson": "ICT12_B16",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết thành phần mô hình hộp.",
+      "source_reference": "data/lessons/ICT12_B16.js · sec.key · Các thuộc tính định dạng Khung",
+      "source_section": "key",
+      "source_topic": "Các thuộc tính định dạng Khung",
+      "q": "Trong mô hình hộp CSS, thuộc tính nào tạo khoảng đệm giữa nội dung và đường viền?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "margin"
+        },
+        {
+          "k": "B",
+          "x": "padding"
+        },
+        {
+          "k": "C",
+          "x": "border-width"
+        },
+        {
+          "k": "D",
+          "x": "width"
+        }
+      ],
+      "ans": "B",
+      "exp": "padding là khoảng đệm phía trong border; margin là khoảng cách phía ngoài border."
+    },
+    {
+      "id": "DRAFT-T12-B16-MC-P002",
+      "lesson": "ICT12_B16",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Phân biệt ẩn phần tử hoàn toàn với thay đổi kiểu hiển thị.",
+      "source_reference": "data/lessons/ICT12_B16.js · sec.key · Thuộc tính `display`",
+      "source_section": "key",
+      "source_topic": "Thuộc tính `display`",
+      "q": "Nếu một phần tử div được đặt display: none; thì điều gì xảy ra với không gian dành cho nó trong bố cục thông thường?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Phần tử không hiển thị và không chiếm chỗ trong bố cục."
+        },
+        {
+          "k": "B",
+          "x": "Nội dung ẩn nhưng vị trí và kích thước vẫn được giữ nguyên."
+        },
+        {
+          "k": "C",
+          "x": "Phần tử chuyển thành nội tuyến nhưng vẫn hiển thị."
+        },
+        {
+          "k": "D",
+          "x": "Phần tử chuyển thành khối với chiều rộng đầy đủ."
+        }
+      ],
+      "ans": "A",
+      "exp": "display:none loại hộp của phần tử khỏi bố cục, khác visibility:hidden giữ chỗ."
+    },
+    {
+      "id": "DRAFT-T12-B16-MC-P003",
+      "lesson": "ICT12_B16",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Tính chiều rộng hộp theo width, padding và border.",
+      "source_reference": "data/lessons/ICT12_B16.js · sec.err · Lỗi tổng kích thước khung bị phình to hơn dự tính",
+      "source_section": "err",
+      "source_topic": "Lỗi tổng kích thước khung bị phình to hơn dự tính",
+      "q": "Một div dùng box-sizing: content-box; width: 200px; padding: 10px; border: 2px solid; margin: 0;. Tổng chiều rộng tính đến mép ngoài đường viền là bao nhiêu?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "200 px"
+        },
+        {
+          "k": "B",
+          "x": "212 px"
+        },
+        {
+          "k": "C",
+          "x": "220 px"
+        },
+        {
+          "k": "D",
+          "x": "224 px"
+        }
+      ],
+      "ans": "D",
+      "exp": "content-box: chiều rộng nội dung 200 + hai phía padding 2×10 + hai phía border 2×2 = 224 px."
+    },
+    {
+      "id": "DRAFT-T12-B18-MC-P001",
+      "lesson": "ICT12_B18",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết cách chia sẻ tệp định dạng giữa các trang.",
+      "source_reference": "data/lessons/ICT12_B18.js · sec.key · Tính đồng bộ",
+      "source_section": "key",
+      "source_topic": "Tính đồng bộ",
+      "q": "Phương án nào cho phép nhiều trang HTML dùng chung một tệp định dạng CSS?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Mỗi trang dùng <script src=\"style.css\"></script>."
+        },
+        {
+          "k": "B",
+          "x": "Mỗi trang sao chép nội dung CSS vào thuộc tính title."
+        },
+        {
+          "k": "C",
+          "x": "Mỗi trang dùng <link rel=\"stylesheet\" href=\"style.css\"> với đường dẫn phù hợp."
+        },
+        {
+          "k": "D",
+          "x": "Chỉ trang chủ khai báo CSS, các trang khác không cần liên kết."
+        }
+      ],
+      "ans": "C",
+      "exp": "Thẻ link rel=stylesheet nạp tệp CSS ngoài, giúp định dạng nhất quán trên nhiều trang."
+    },
+    {
+      "id": "DRAFT-T12-B18-MC-P002",
+      "lesson": "ICT12_B18",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Giải thích thiết lập flex trên phần tử cha.",
+      "source_reference": "data/lessons/ICT12_B18.js · sec.key · Kỹ thuật Flexbox",
+      "source_section": "key",
+      "source_topic": "Kỹ thuật Flexbox",
+      "q": "Trong CSS .cards { display: flex; }, không có thiết lập flex-direction hoặc CSS khác, các phần tử con trực tiếp được dàn theo hướng chính mặc định nào?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Theo cột dọc (column)."
+        },
+        {
+          "k": "B",
+          "x": "Theo hàng ngang (row)."
+        },
+        {
+          "k": "C",
+          "x": "Theo hàng ngang đảo thứ tự (row-reverse)."
+        },
+        {
+          "k": "D",
+          "x": "Theo cột dọc đảo thứ tự (column-reverse)."
+        }
+      ],
+      "ans": "B",
+      "exp": "Flexbox mặc định dùng flex-direction: row, bố trí các phần tử con theo trục ngang trong bố cục thông thường."
+    },
+    {
+      "id": "DRAFT-T12-B18-MC-P003",
+      "lesson": "ICT12_B18",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Vận dụng đường dẫn tương đối trong website nhiều trang.",
+      "source_reference": "data/lessons/ICT12_B18.js · sec.key · Tạo trang phụ và liên kết",
+      "source_section": "key",
+      "source_topic": "Tạo trang phụ và liên kết",
+      "q": "Các tệp index.html, the_thao.html và style.css nằm cùng thư mục. Trang the_thao.html cần liên kết về trang chủ và dùng CSS chung. Cặp giá trị href nào đúng, theo thứ tự?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "index.html và style.css"
+        },
+        {
+          "k": "B",
+          "x": "the_thao.html và index.html"
+        },
+        {
+          "k": "C",
+          "x": "style.css và the_thao.html"
+        },
+        {
+          "k": "D",
+          "x": "../index.html và ../style.css"
+        }
+      ],
+      "ans": "A",
+      "exp": "Các tệp cùng thư mục nên sử dụng đường dẫn tương đối trực tiếp index.html và style.css."
+    },
+    {
+      "id": "DRAFT-T12-B19-MC-P001",
+      "lesson": "ICT12_B19",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết khái niệm driver.",
+      "source_reference": "data/lessons/ICT12_B19.js · sec.key · Driver (Phần mềm điều khiển thiết bị)",
+      "source_section": "key",
+      "source_topic": "Driver (Phần mềm điều khiển thiết bị)",
+      "q": "Phần mềm trung gian giúp hệ điều hành giao tiếp với một thiết bị phần cứng được gọi là gì?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Trình duyệt web."
+        },
+        {
+          "k": "B",
+          "x": "Trình nén dữ liệu."
+        },
+        {
+          "k": "C",
+          "x": "Bộ quản trị cơ sở dữ liệu."
+        },
+        {
+          "k": "D",
+          "x": "Driver (trình điều khiển thiết bị)."
+        }
+      ],
+      "ans": "D",
+      "exp": "Driver cung cấp giao diện để hệ điều hành điều khiển và trao đổi dữ liệu với thiết bị."
+    },
+    {
+      "id": "DRAFT-T12-B19-MC-P002",
+      "lesson": "ICT12_B19",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Phân biệt nhiệm vụ bảo trì phần cứng và phần mềm.",
+      "source_reference": "data/lessons/ICT12_B19.js · sec.key · Các nhóm công việc chính",
+      "source_section": "key",
+      "source_topic": "Các nhóm công việc chính",
+      "q": "Công việc nào thuộc bảo trì phần mềm máy tính thay vì nâng cấp phần cứng?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Thay ổ SSD đang lỗi bằng ổ SSD mới."
+        },
+        {
+          "k": "B",
+          "x": "Lắp thêm thanh RAM tương thích."
+        },
+        {
+          "k": "C",
+          "x": "Cập nhật trình điều khiển card mạng để cải thiện tính tương thích."
+        },
+        {
+          "k": "D",
+          "x": "Thay quạt tản nhiệt bị hỏng."
+        }
+      ],
+      "ans": "C",
+      "exp": "Driver là phần mềm điều khiển; cập nhật driver là công việc phần mềm."
+    },
+    {
+      "id": "DRAFT-T12-B19-MC-P003",
+      "lesson": "ICT12_B19",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Chọn bước chẩn đoán hợp lý, tránh thay linh kiện khi chưa có bằng chứng.",
+      "source_reference": "data/lessons/ICT12_B19.js · sec.key · Yêu cầu về kiến thức và kỹ năng",
+      "source_section": "key",
+      "source_topic": "Yêu cầu về kiến thức và kỹ năng",
+      "q": "Sau khi cập nhật hệ điều hành, một máy tính không in được dù máy in vẫn hoạt động bình thường với máy khác. Kỹ thuật viên nên làm gì trước khi cân nhắc thay linh kiện?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Thay ngay máy in vì đã có hiện tượng không in được."
+        },
+        {
+          "k": "B",
+          "x": "Kiểm tra trình điều khiển tương thích và cấu hình máy in trên máy lỗi."
+        },
+        {
+          "k": "C",
+          "x": "Đổi ổ SSD của máy lỗi mà chưa kiểm tra phần mềm."
+        },
+        {
+          "k": "D",
+          "x": "Cài lại toàn bộ ứng dụng văn phòng trước khi kiểm tra kết nối in."
+        }
+      ],
+      "ans": "B",
+      "exp": "Máy in hoạt động ở máy khác và lỗi xuất hiện sau cập nhật, nên ưu tiên kiểm tra driver/cấu hình trên máy lỗi."
+    },
+    {
+      "id": "DRAFT-T12-B20-MC-P001",
+      "lesson": "ICT12_B20",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết nhiệm vụ quản trị mạng.",
+      "source_reference": "data/lessons/ICT12_B20.js · sec.key · Các mảng nghề quản trị chính",
+      "source_section": "key",
+      "source_topic": "Các mảng nghề quản trị chính",
+      "q": "Nhóm nghề nào tập trung quản lý và duy trì hạ tầng Router, Switch và đường truyền LAN/WAN?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Quản trị mạng."
+        },
+        {
+          "k": "B",
+          "x": "Lập trình ứng dụng."
+        },
+        {
+          "k": "C",
+          "x": "Thiết kế đồ họa số."
+        },
+        {
+          "k": "D",
+          "x": "Biên tập nội dung website."
+        }
+      ],
+      "ans": "A",
+      "exp": "Quản trị mạng phụ trách hạ tầng kết nối và sự thông suốt của đường truyền."
+    },
+    {
+      "id": "DRAFT-T12-B20-MC-P002",
+      "lesson": "ICT12_B20",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Phân biệt phạm vi công việc của hai nghề.",
+      "source_reference": "data/lessons/ICT12_B20.js · sec.key · Phân biệt Quản trị Mạng vs Quản trị Hệ thống",
+      "source_section": "key",
+      "source_topic": "Phân biệt Quản trị Mạng vs Quản trị Hệ thống",
+      "q": "Hoạt động nào đặc trưng hơn cho quản trị hệ thống so với quản trị mạng?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Cấu hình cổng kết nối trên switch."
+        },
+        {
+          "k": "B",
+          "x": "Kiểm tra phân vùng VLAN của mạng LAN."
+        },
+        {
+          "k": "C",
+          "x": "Đo chất lượng kết nối Wi-Fi giữa các phòng."
+        },
+        {
+          "k": "D",
+          "x": "Cấu hình và duy trì dịch vụ, tài khoản trên hệ điều hành máy chủ."
+        }
+      ],
+      "ans": "D",
+      "exp": "Quản trị hệ thống tập trung vào máy chủ, hệ điều hành, ứng dụng và tài khoản; các việc còn lại thuộc hạ tầng mạng."
+    },
+    {
+      "id": "DRAFT-T12-B20-MC-P003",
+      "lesson": "ICT12_B20",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Chọn tác vụ ứng cứu phù hợp khi có dấu hiệu sự cố.",
+      "source_reference": "data/lessons/ICT12_B20.js · sec.key · Bảo mật hệ thống thông tin",
+      "source_section": "key",
+      "source_topic": "Bảo mật hệ thống thông tin",
+      "q": "Hệ thống của trường ghi nhận nhiều lần đăng nhập thất bại bất thường vào tài khoản quản trị. Nhân sự phụ trách bảo mật nên ưu tiên việc nào?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Tắt ghi nhật ký để máy chủ bớt tải."
+        },
+        {
+          "k": "B",
+          "x": "Mở rộng quyền quản trị cho mọi tài khoản để giảm số lần thất bại."
+        },
+        {
+          "k": "C",
+          "x": "Kiểm tra nhật ký, đánh giá nguy cơ và phối hợp bảo vệ tài khoản theo quy trình ứng cứu."
+        },
+        {
+          "k": "D",
+          "x": "Sửa giao diện website trước khi tìm nguyên nhân sự cố."
+        }
+      ],
+      "ans": "C",
+      "exp": "Xem nhật ký và áp dụng biện pháp bảo vệ tài khoản là bước phù hợp để nhận diện và khống chế sự cố; không vô hiệu hóa kiểm soát."
+    },
+    {
+      "id": "DRAFT-T12-B21-MC-P001",
+      "lesson": "ICT12_B21",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết một ứng dụng CNTT trong y tế.",
+      "source_reference": "data/lessons/ICT12_B21.js · sec.key · Ứng dụng CNTT trong các ngành nghề xã hội",
+      "source_section": "key",
+      "source_topic": "Ứng dụng CNTT trong các ngành nghề xã hội",
+      "q": "Ví dụ nào thuộc ứng dụng CNTT trong lĩnh vực y tế?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Điều khiển tự động dây chuyền đóng gói."
+        },
+        {
+          "k": "B",
+          "x": "Quản lý bệnh án điện tử."
+        },
+        {
+          "k": "C",
+          "x": "Tính toán đơn hàng thương mại điện tử."
+        },
+        {
+          "k": "D",
+          "x": "Quản lý giao dịch tài khoản ngân hàng."
+        }
+      ],
+      "ans": "B",
+      "exp": "Bệnh án điện tử hỗ trợ quản lý thông tin y tế và quá trình khám chữa bệnh."
+    },
+    {
+      "id": "DRAFT-T12-B21-MC-P002",
+      "lesson": "ICT12_B21",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Liên hệ tốc độ thay đổi công nghệ với yêu cầu nghề nghiệp.",
+      "source_reference": "data/lessons/ICT12_B21.js · sec.key · Kỹ năng cốt lõi & Xu hướng tương lai",
+      "source_section": "key",
+      "source_topic": "Kỹ năng cốt lõi & Xu hướng tương lai",
+      "q": "Vì sao năng lực tự học và cập nhật kiến thức là quan trọng với người làm nghề CNTT?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Công nghệ, công cụ và yêu cầu an toàn thay đổi nhanh, khiến kiến thức cần được bổ sung liên tục."
+        },
+        {
+          "k": "B",
+          "x": "Mọi nghề CNTT đều chỉ sử dụng một công cụ trong suốt quá trình làm việc."
+        },
+        {
+          "k": "C",
+          "x": "Kỹ năng chuyên môn không cần thiết nếu đã có bằng cấp."
+        },
+        {
+          "k": "D",
+          "x": "Khi đã biết lập trình thì không cần tìm hiểu lĩnh vực ứng dụng."
+        }
+      ],
+      "ans": "A",
+      "exp": "Sự phát triển của công nghệ và thay đổi yêu cầu thực tiễn đòi hỏi năng lực học hỏi suốt đời."
+    },
+    {
+      "id": "DRAFT-T12-B21-MC-P003",
+      "lesson": "ICT12_B21",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Ứng dụng khuyến nghị trình bày vào nhiệm vụ hội thảo hướng nghiệp.",
+      "source_reference": "data/lessons/ICT12_B21.js · sec.err · Lỗi Slide quá nhiều chữ, nói vượt quá thời lượng quy định",
+      "source_section": "err",
+      "source_topic": "Lỗi Slide quá nhiều chữ, nói vượt quá thời lượng quy định",
+      "q": "Nhóm có 5 phút báo cáo nghề CNTT, nhưng bản nháp gồm 12 slide văn bản dài. Cách chỉnh sửa nào phù hợp nhất?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Giữ tất cả nội dung và tăng tốc độ đọc từng dòng."
+        },
+        {
+          "k": "B",
+          "x": "Bỏ phần kỹ năng và đào tạo, chỉ tăng kích thước tiêu đề."
+        },
+        {
+          "k": "C",
+          "x": "Chèn thêm chữ nhỏ để toàn bộ nội dung chi tiết nằm trong 3 slide."
+        },
+        {
+          "k": "D",
+          "x": "Chọn các ý trọng tâm về nhiệm vụ, kỹ năng và đào tạo; dùng từ khóa, sơ đồ và luyện thời gian."
+        }
+      ],
+      "ans": "D",
+      "exp": "Tóm tắt bằng từ khóa/sơ đồ và luyện phân bổ thời gian giúp trình bày đủ nội dung cốt lõi, vẫn dễ theo dõi."
+    },
+    {
+      "id": "DRAFT-T12-B22-MC-P001",
+      "lesson": "ICT12_B22",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết đặc trưng các cổng kết nối.",
+      "source_reference": "data/lessons/ICT12_B22.js · sec.key · Thiết bị hiển thị & Cổng kết nối",
+      "source_section": "key",
+      "source_topic": "Thiết bị hiển thị & Cổng kết nối",
+      "q": "Cổng nào có thể truyền đồng thời hình ảnh số và âm thanh số đến màn hình hỗ trợ chỉ bằng một cáp?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "VGA."
+        },
+        {
+          "k": "B",
+          "x": "Cổng audio 3,5 mm analog."
+        },
+        {
+          "k": "C",
+          "x": "HDMI."
+        },
+        {
+          "k": "D",
+          "x": "Cổng PS/2."
+        }
+      ],
+      "ans": "C",
+      "exp": "HDMI hỗ trợ cả hình ảnh và âm thanh số; VGA chỉ truyền hình ảnh analog."
+    },
+    {
+      "id": "DRAFT-T12-B22-MC-P002",
+      "lesson": "ICT12_B22",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Phân biệt sao chép và mở rộng hiển thị.",
+      "source_reference": "data/lessons/ICT12_B22.js · sec.key · Các chế độ hiển thị màn hình mở rộng",
+      "source_section": "key",
+      "source_topic": "Các chế độ hiển thị màn hình mở rộng",
+      "q": "Điểm khác nhau chính giữa chế độ Duplicate và Extend khi dùng hai màn hình là gì?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Duplicate hiện nội dung khác nhau; Extend luôn tắt màn hình máy tính."
+        },
+        {
+          "k": "B",
+          "x": "Duplicate hiện cùng nội dung; Extend mở rộng không gian để hiển thị nội dung khác nhau."
+        },
+        {
+          "k": "C",
+          "x": "Duplicate chỉ hiện ở máy chiếu; Extend chỉ hiện ở máy tính."
+        },
+        {
+          "k": "D",
+          "x": "Duplicate và Extend giống nhau, chỉ khác độ sáng màn hình."
+        }
+      ],
+      "ans": "B",
+      "exp": "Duplicate nhân bản một màn hình, Extend tạo không gian làm việc mở rộng có thể bố trí nội dung khác nhau."
+    },
+    {
+      "id": "DRAFT-T12-B22-MC-P003",
+      "lesson": "ICT12_B22",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Áp dụng quy trình kết nối tự nguyện và không cần mạng Internet.",
+      "source_reference": "data/lessons/ICT12_B22.js · sec.key · Kết nối không dây Bluetooth",
+      "source_section": "key",
+      "source_topic": "Kết nối không dây Bluetooth",
+      "q": "Hai máy tính hỗ trợ Bluetooth và nằm gần nhau, Internet đang mất kết nối. Muốn truyền một tệp trực tiếp qua Bluetooth, cách nào phù hợp?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Bật Bluetooth ở hai máy, ghép đôi đúng thiết bị, thực hiện gửi và chấp nhận ở máy nhận."
+        },
+        {
+          "k": "B",
+          "x": "Đăng ký cả hai máy lên dịch vụ đám mây trước khi bật Bluetooth."
+        },
+        {
+          "k": "C",
+          "x": "Chỉ mở Bluetooth ở máy gửi và chuyển tệp khi máy nhận còn tắt Bluetooth."
+        },
+        {
+          "k": "D",
+          "x": "Sử dụng cáp HDMI thay cho bước ghép đôi Bluetooth."
+        }
+      ],
+      "ans": "A",
+      "exp": "Bluetooth là kết nối tầm ngắn không cần Internet; cần bật, ghép đôi thích hợp và xác nhận truyền tệp."
+    },
+    {
+      "id": "DRAFT-T12-B23-MC-P001",
+      "lesson": "ICT12_B23",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết khu vực bố cục.",
+      "source_reference": "data/lessons/ICT12_B23.js · sec.key · Cấu trúc 3 phần cơ bản của trang web",
+      "source_section": "key",
+      "source_topic": "Cấu trúc 3 phần cơ bản của trang web",
+      "q": "Trong bố cục trang web, khu vực footer thường chứa nội dung gì?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Tiêu đề chính của từng bài viết dài."
+        },
+        {
+          "k": "B",
+          "x": "Danh sách các trường nhập bắt buộc của mọi biểu mẫu."
+        },
+        {
+          "k": "C",
+          "x": "Nội dung chính của tất cả trang con."
+        },
+        {
+          "k": "D",
+          "x": "Thông tin liên hệ và bản quyền."
+        }
+      ],
+      "ans": "D",
+      "exp": "Footer là chân trang, thường chứa thông tin liên hệ, bản quyền và liên kết chung."
+    },
+    {
+      "id": "DRAFT-T12-B23-MC-P002",
+      "lesson": "ICT12_B23",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Giải thích vai trò của bước định hình ý tưởng.",
+      "source_reference": "data/lessons/ICT12_B23.js · sec.key · Quy trình 3 bước chuẩn bị xây dựng trang web",
+      "source_section": "key",
+      "source_topic": "Quy trình 3 bước chuẩn bị xây dựng trang web",
+      "q": "Vì sao cần xác định đối tượng người dùng trước khi chọn bố cục và nội dung trang web?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Để website tự sinh đầy đủ nội dung mà không cần biên soạn."
+        },
+        {
+          "k": "B",
+          "x": "Để chọn tên tệp hình ảnh mà không phải xem chủ đề."
+        },
+        {
+          "k": "C",
+          "x": "Để cấu trúc và cách trình bày đáp ứng nhu cầu người xem."
+        },
+        {
+          "k": "D",
+          "x": "Để bỏ qua bước kiểm tra và nghiệm thu sau khi xây dựng."
+        }
+      ],
+      "ans": "C",
+      "exp": "Đối tượng phục vụ ảnh hưởng đến loại thông tin cần cung cấp, ngôn ngữ và bố cục nên dùng."
+    },
+    {
+      "id": "DRAFT-T12-B23-MC-P003",
+      "lesson": "ICT12_B23",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Sắp xếp quy trình phù hợp với dự án thực tế.",
+      "source_reference": "data/lessons/ICT12_B23.js · sec.err · Lỗi bắt tay ngay vào làm trang web khi chưa chuẩn bị tư liệu",
+      "source_section": "err",
+      "source_topic": "Lỗi bắt tay ngay vào làm trang web khi chưa chuẩn bị tư liệu",
+      "q": "Lớp muốn xây dựng website giới thiệu đọc sách cho học sinh. Nhóm chưa xác định nội dung và chưa có tư liệu. Trình tự chuẩn bị nào phù hợp nhất?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Đăng công khai website trống → chọn bảng màu → xác định người xem."
+        },
+        {
+          "k": "B",
+          "x": "Xác định mục tiêu/đối tượng → phác sơ đồ trang và bố cục → chuẩn bị ảnh, bài viết, biểu tượng và chọn công cụ."
+        },
+        {
+          "k": "C",
+          "x": "Chọn ngẫu nhiên nhiều ảnh → chèn mọi ảnh vào trang → xác định mục tiêu."
+        },
+        {
+          "k": "D",
+          "x": "Chọn một công cụ → công bố ngay → lập dàn ý và tìm tư liệu sau."
+        }
+      ],
+      "ans": "B",
+      "exp": "Việc xác định mục đích, thiết kế và chuẩn bị tư liệu trước khi làm giảm thiếu nội dung và bố cục rối."
+    },
+    {
+      "id": "DRAFT-T12-B25-MC-P001",
+      "lesson": "ICT12_B25",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết nhóm công cụ chèn văn bản.",
+      "source_reference": "data/lessons/ICT12_B25.js · sec.key · Các nhóm lệnh trong Tab Chèn (Insert) ở khung bên phải",
+      "source_section": "key",
+      "source_topic": "Các nhóm lệnh trong Tab Chèn (Insert) ở khung bên phải",
+      "q": "Trong Google Sites, đối tượng nào dùng để chèn một đoạn văn bản trực tiếp vào phần thân trang?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Hộp văn bản (Text box)."
+        },
+        {
+          "k": "B",
+          "x": "Băng chuyền hình ảnh (Image carousel)."
+        },
+        {
+          "k": "C",
+          "x": "Bản đồ (Maps)."
+        },
+        {
+          "k": "D",
+          "x": "Nút bấm (Button)."
+        }
+      ],
+      "ans": "A",
+      "exp": "Text box dùng để soạn, định dạng văn bản trên trang."
+    },
+    {
+      "id": "DRAFT-T12-B25-MC-P002",
+      "lesson": "ICT12_B25",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Hiểu tác dụng đồng bộ thông tin chung.",
+      "source_reference": "data/lessons/ICT12_B25.js · sec.key · Xây dựng Phần chân trang (Footer)",
+      "source_section": "key",
+      "source_topic": "Xây dựng Phần chân trang (Footer)",
+      "q": "Vì sao nên đặt thông tin liên hệ chung của website vào khu vực chân trang dùng chung, thay vì nhập lại vào từng phần thân trang?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Mỗi trang sẽ tự động nhận một địa chỉ liên hệ khác nhau."
+        },
+        {
+          "k": "B",
+          "x": "Chân trang làm cho toàn bộ nội dung trên website không thể chỉnh sửa."
+        },
+        {
+          "k": "C",
+          "x": "Website sẽ loại bỏ các liên kết trong thanh điều hướng."
+        },
+        {
+          "k": "D",
+          "x": "Có thể giữ thông tin liên hệ nhất quán trên các trang con và chỉnh sửa tập trung."
+        }
+      ],
+      "ans": "D",
+      "exp": "Footer dùng chung giúp tránh lặp lại công việc và duy trì sự nhất quán giữa các trang."
+    },
+    {
+      "id": "DRAFT-T12-B25-MC-P003",
+      "lesson": "ICT12_B25",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Áp dụng kiểm thử quyền chia sẻ với đối tượng cho phép.",
+      "source_reference": "data/lessons/ICT12_B25.js · sec.err · Lỗi video YouTube hoặc tệp Google Drive nhúng không xem được từ máy người khác",
+      "source_section": "err",
+      "source_topic": "Lỗi video YouTube hoặc tệp Google Drive nhúng không xem được từ máy người khác",
+      "q": "Một tài liệu Drive nhúng trên Google Sites xem được bằng tài khoản chủ sở hữu nhưng các thành viên được phép xem website lại không mở được. Cách xử lý đúng là gì?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Đổi tên tệp Drive và giữ nguyên mọi quyền truy cập."
+        },
+        {
+          "k": "B",
+          "x": "Cho mọi người quyền chỉnh sửa tệp bất kể phạm vi người xem dự kiến."
+        },
+        {
+          "k": "C",
+          "x": "Kiểm tra và cấp quyền xem tệp Drive cho đúng nhóm người dùng được phép, rồi thử lại bằng tài khoản thành viên."
+        },
+        {
+          "k": "D",
+          "x": "Chuyển thanh điều hướng sang menu bên cạnh."
+        }
+      ],
+      "ans": "C",
+      "exp": "Quyền xem website và tệp nhúng có thể khác nhau; cần cấp quyền tối thiểu phù hợp cho tệp và kiểm tra từ tài khoản người xem."
+    },
+    {
+      "id": "DRAFT-T12-B26-MC-P001",
+      "lesson": "ICT12_B26",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết thuật ngữ trang chủ.",
+      "source_reference": "data/lessons/ICT12_B26.js · sec.key · Mô hình Cấu trúc Cây (Tree Structure) của Website",
+      "source_section": "key",
+      "source_topic": "Mô hình Cấu trúc Cây (Tree Structure) của Website",
+      "q": "Trong mô hình cây của một website, trang nào đóng vai trò điểm vào tổng quan cho các nhóm trang con?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Trang lỗi 404."
+        },
+        {
+          "k": "B",
+          "x": "Trang chủ (Homepage)."
+        },
+        {
+          "k": "C",
+          "x": "Một trang con cấp hai."
+        },
+        {
+          "k": "D",
+          "x": "Một tài liệu được nhúng."
+        }
+      ],
+      "ans": "B",
+      "exp": "Trang chủ là điểm vào tổng quan, thường dẫn đến các nhóm trang con."
+    },
+    {
+      "id": "DRAFT-T12-B26-MC-P002",
+      "lesson": "ICT12_B26",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Phân biệt liên kết nội bộ và ngoại bộ.",
+      "source_reference": "data/lessons/ICT12_B26.js · sec.key · Tạo Liên kết (Links) cho văn bản/nút bấm",
+      "source_section": "key",
+      "source_topic": "Tạo Liên kết (Links) cho văn bản/nút bấm",
+      "q": "Khi một nút trên trang “Giới thiệu” mở trang “Hoạt động” thuộc cùng website, đây là loại liên kết nào?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Liên kết nội bộ."
+        },
+        {
+          "k": "B",
+          "x": "Liên kết tải tệp ngoại tuyến."
+        },
+        {
+          "k": "C",
+          "x": "Liên kết ngoại bộ tới website khác."
+        },
+        {
+          "k": "D",
+          "x": "Khung nhúng một ứng dụng bên ngoài."
+        }
+      ],
+      "ans": "A",
+      "exp": "Liên kết nội bộ dẫn đến một trang thuộc cùng website, không phải tài nguyên nhúng."
+    },
+    {
+      "id": "DRAFT-T12-B26-MC-P003",
+      "lesson": "ICT12_B26",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Vận dụng phương án bố trí khi lượng trang làm menu ngang chật.",
+      "source_reference": "data/lessons/ICT12_B26.js · sec.key · Cấu hình Thanh điều hướng (Navigation Bar)",
+      "source_section": "key",
+      "source_topic": "Cấu hình Thanh điều hướng (Navigation Bar)",
+      "q": "Một website Google Sites có nhiều mục cấp cao, thanh menu ngang quá chật; nhóm đã rút gọn tên nhưng vẫn khó sử dụng. Cách thử nghiệm nào hợp lý để giữ các mục điều hướng?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Xóa toàn bộ trang con chỉ để thanh menu ngắn hơn."
+        },
+        {
+          "k": "B",
+          "x": "Đổi thông tin chân trang, giữ nguyên cách điều hướng."
+        },
+        {
+          "k": "C",
+          "x": "Đặt tất cả URL thành liên kết ngoại bộ."
+        },
+        {
+          "k": "D",
+          "x": "Chuyển chế độ điều hướng sang Bên cạnh (Side), kiểm tra khả năng mở menu trên màn hình nhỏ."
+        }
+      ],
+      "ans": "D",
+      "exp": "Menu bên cạnh giúp bố trí danh sách mục theo chiều dọc hoặc thu gọn; vẫn cần xem trước và kiểm tra tính dễ dùng."
+    },
+    {
+      "id": "DRAFT-T12-B28-MC-P001",
+      "lesson": "ICT12_B28",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "NB",
+      "level_rationale": "Nhận biết chức năng xem trước.",
+      "source_reference": "data/lessons/ICT12_B28.js · sec.key · Nghiệm thu & Xuất bản Trang web",
+      "source_section": "key",
+      "source_topic": "Nghiệm thu & Xuất bản Trang web",
+      "q": "Trong Google Sites, chức năng nào được dùng để kiểm tra bố cục ở các kích thước màn hình trước khi xuất bản?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Công bố (Publish)."
+        },
+        {
+          "k": "B",
+          "x": "Thêm trang con (Add subpage)."
+        },
+        {
+          "k": "C",
+          "x": "Xem trước (Preview)."
+        },
+        {
+          "k": "D",
+          "x": "Sao chép phần (Duplicate section)."
+        }
+      ],
+      "ans": "C",
+      "exp": "Preview cung cấp cách xem bố cục trên các dạng thiết bị trước khi công bố."
+    },
+    {
+      "id": "DRAFT-T12-B28-MC-P002",
+      "lesson": "ICT12_B28",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "TH",
+      "level_rationale": "Phân tích mối quan hệ giữa phương tiện minh họa và chất lượng nội dung.",
+      "source_reference": "data/lessons/ICT12_B28.js · sec.key · Tiêu chí Đánh giá Sản phẩm Website hoàn chỉnh",
+      "source_section": "key",
+      "source_topic": "Tiêu chí Đánh giá Sản phẩm Website hoàn chỉnh",
+      "q": "Một website giới thiệu câu lạc bộ có ảnh rất đẹp nhưng thông tin lịch sinh hoạt sai và ảnh không rõ quyền sử dụng. Nhận xét nào phù hợp với tiêu chí đánh giá sản phẩm?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Chỉ cần ảnh đẹp và bố cục khoa học là đủ đạt mọi tiêu chí."
+        },
+        {
+          "k": "B",
+          "x": "Hình thức tốt chưa đủ; phải chỉnh thông tin cho chính xác và sử dụng tư liệu hợp lệ."
+        },
+        {
+          "k": "C",
+          "x": "Nếu ảnh có chất lượng cao thì không cần kiểm tra nguồn."
+        },
+        {
+          "k": "D",
+          "x": "Thông tin sai vẫn chấp nhận được miễn website có thanh điều hướng."
+        }
+      ],
+      "ans": "B",
+      "exp": "Đánh giá website bao gồm nội dung chính xác, hình thức, cấu trúc, tương tác và quyền sử dụng tư liệu."
+    },
+    {
+      "id": "DRAFT-T12-B28-MC-P003",
+      "lesson": "ICT12_B28",
+      "grade": 12,
+      "type": "mcq",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "orientation": "ICT (dự kiến)",
+      "cognitive_level": "VD",
+      "level_rationale": "Đề xuất điều chỉnh và kiểm thử lại khi bố cục di động có lỗi.",
+      "source_reference": "data/lessons/ICT12_B28.js · sec.err · Lỗi văn bản trên điện thoại bị tràn hoặc ảnh quá bé",
+      "source_section": "err",
+      "source_topic": "Lỗi văn bản trên điện thoại bị tràn hoặc ảnh quá bé",
+      "q": "Nhóm xem trước website trên máy tính thấy hợp lý, nhưng trên điện thoại văn bản bị tràn và ảnh quá nhỏ. Biện pháp phù hợp trước khi công bố là gì?",
+      "opts": [
+        {
+          "k": "A",
+          "x": "Sắp xếp lại các khối nội dung, chỉnh kích thước phù hợp, rồi xem trước trên các thiết bị và kiểm tra lại."
+        },
+        {
+          "k": "B",
+          "x": "Chỉ xem trước trên máy tính rồi công bố ngay vì nội dung không đổi."
+        },
+        {
+          "k": "C",
+          "x": "Cố định mọi ảnh ở chiều rộng lớn như trên máy tính."
+        },
+        {
+          "k": "D",
+          "x": "Ẩn thanh điều hướng và giữ nguyên các khối đang bị tràn."
+        }
+      ],
+      "ans": "A",
+      "exp": "Sử dụng bố cục phù hợp và thử xem trước trên nhiều dạng thiết bị giúp phát hiện và khắc phục lỗi trình bày."
+    }
+  ]
+}
