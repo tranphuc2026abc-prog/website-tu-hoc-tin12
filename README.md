@@ -117,3 +117,5 @@ Tổ Toán–Tin, trường THCS & THPT Phạm Kiệt.
 Sau khi staging áp dụng migration `202612270001_class_assignments.sql` và quản trị viên cấu hình lớp theo PPCT, giáo viên có nút **Giao bài**, học sinh có nút **Bài được giao** trên trang học. Xác nhận hoàn thành là tự báo cáo, không phải điểm kiểm tra. Tất cả bài giao và báo cáo chỉ tải khi trực tuyến. Xem [luồng nghiệp vụ và checklist staging](docs/audit/PHASE4_ASSIGNMENTS.md). Không chạy migration trên production trước khi nghiệm thu.
 
 Công cụ nội bộ [thẩm định đúng/sai và tự luận](docs/tools/review-non-mcq.html) hỗ trợ 84 câu nháp, yêu cầu ghi rõ yêu cầu cần đạt, mức độ từng ý và rubric tự luận. Không phát hành tự động; xem [quy trình](docs/audit/MCQ_REVIEW_WORKFLOW.md).
+
+Kiểm thử [Supabase cô lập](docs/audit/SUPABASE_ISOLATED_INTEGRATION.md) chạy 7 kịch bản trên Auth/PostgREST/Postgres local của GitHub Actions, không sử dụng project hoặc khóa production. Kết quả chỉ được công nhận sau khi workflow tương ứng hoàn tất.

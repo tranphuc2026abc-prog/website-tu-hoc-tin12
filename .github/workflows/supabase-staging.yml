@@ -1,0 +1,58 @@
+name: Supabase isolated integration
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'supabase/**'
+      - 'tests/test_supabase_integration.mjs'
+      - '.github/workflows/supabase-staging.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: supabase-local-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  local-integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: supabase/setup-cli@v3
+        with:
+          version: v2.stable
+      - name: Prepare disposable Supabase project (no remote linking)
+        shell: bash
+        run: |
+          set -euo pipefail
+          dir=$(mktemp -d "$RUNNER_TEMP/pks-supabase.XXXXXX")
+          echo "PKS_LOCAL_DIR=$dir" >> "$GITHUB_ENV"
+          cd "$dir"
+          supabase init
+          mkdir -p supabase/migrations
+          cp "$GITHUB_WORKSPACE"/supabase/migrations/*.sql supabase/migrations/
+      - name: Start local Auth/Postgres/PostgREST and apply real migrations
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$PKS_LOCAL_DIR"
+          docker network create -o 'com.docker.network.bridge.host_binding_ipv4=127.0.0.1' pks-local-testing
+          supabase start --network-id pks-local-testing -x realtime,storage-api,imgproxy,studio,edge-runtime,logflare,vector,supavisor,postgres-meta > "$RUNNER_TEMP/pks-supabase-start.log" 2>&1 || { echo 'Supabase start failed; inspect container health.'; docker ps -a --format '{{.Names}} {{.Status}}'; exit 1; }
+          umask 077
+          supabase status -o json > "$PKS_LOCAL_DIR/status.json"
+          echo "PKS_SUPABASE_STATUS=$PKS_LOCAL_DIR/status.json" >> "$GITHUB_ENV"
+      - name: Actual JWT, REST, role and assignment integration
+        run: node tests/test_supabase_integration.mjs
+      - name: Stop disposable Supabase services
+        if: always()
+        shell: bash
+        run: |
+          if [ -n "${PKS_LOCAL_DIR:-}" ] && [ -d "$PKS_LOCAL_DIR" ]; then
+            (cd "$PKS_LOCAL_DIR" && supabase stop --no-backup >/dev/null 2>&1) || true
+            rm -rf "$PKS_LOCAL_DIR"
+          fi
+          docker network rm pks-local-testing >/dev/null 2>&1 || true
+          rm -f "$RUNNER_TEMP/pks-supabase-start.log"
