@@ -9,11 +9,9 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'deploy' }}
+  group: pages-${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && 'deploy' || github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -74,6 +72,12 @@ jobs:
           PW: ${{ github.workspace }}/node_modules/playwright
         run: node tests/e2e.js http
 
+      - name: Run PKS content, progress and account security regression tests
+        run: |
+          python -B tests/test_question_quality.py
+          node --test tests/progress-sync.test.cjs
+          node --test tests/create-student-account.test.mjs
+
       - name: Validate graduation PDFs and browser flow
         env:
           PW: ${{ github.workspace }}/node_modules/playwright
@@ -96,7 +100,11 @@ jobs:
           path: _site
 
   deploy:
-    if: github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

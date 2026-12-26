@@ -1,6 +1,6 @@
 # Tự học Tin học THPT
 
-Website hỗ trợ học Tin học cho học sinh THPT khối 10, 11 và 12. Kho dữ liệu hiện có 93 bài học và 2.830 câu hỏi thuộc bốn dạng trắc nghiệm, đúng/sai, trả lời ngắn và tự luận. Học sinh có thể đọc bài, ôn tập, luyện câu hỏi và theo dõi tiến độ lưu trong trình duyệt. Nội dung học tập chính nằm trong các tệp tĩnh; một số mã đăng nhập/đồng bộ Supabase cũng đang có trong repository nên cần Internet khi dùng chức năng đó.
+Website hỗ trợ học Tin học cho học sinh THPT khối 10, 11 và 12. Nhánh PKS-DL giai đoạn 1 có 93 bài học và 2.746 câu hỏi thuộc bốn dạng trắc nghiệm, đúng/sai, trả lời ngắn và tự luận. Học sinh có thể đọc bài, ôn tập, luyện câu hỏi và theo dõi tiến độ lưu trong trình duyệt. Nội dung học tập chính nằm trong các tệp tĩnh; một số mã đăng nhập/đồng bộ Supabase cũng đang có trong repository nên cần Internet khi dùng chức năng đó.
 
 **Bản demo:** [Tự học Tin học THPT](https://tranphuc2026abc-prog.github.io/website-tu-hoc-tin12/)
 
@@ -10,10 +10,10 @@ Website hỗ trợ học Tin học cho học sinh THPT khối 10, 11 và 12. Kho
 |---|---:|---:|---:|---:|---:|---:|
 | 10 | 34 | 720 | 165 | 114 | 118 | 1.117 |
 | 11 | 31 | 620 | 155 | 157 | 94 | 1.026 |
-| 12 | 28 | 595 | 33 | 0 | 59 | 687 |
-| **Tổng** | **93** | **1.935** | **353** | **271** | **271** | **2.830** |
+| 12 | 28 | 595 | 5 | 0 | 3 | 603 |
+| **Tổng** | **93** | **1.935** | **325** | **271** | **215** | **2.746** |
 
-Tổng số trên là câu hỏi luyện tập theo bài. Kho thi thử tốt nghiệp có 96 mã đề với dữ liệu chấm điểm riêng.
+Tổng số trên là câu hỏi luyện tập theo bài ở nhánh giai đoạn 1. Đã cách ly 84 câu mẫu Tin 12 (28 nhóm Đ/S, 56 tự luận), giữ nguyên nguồn. Các câu còn lại chưa được coi là đã duyệt chuyên môn chỉ vì trạng thái kỹ thuật ok. Website sản xuất chỉ thay đổi sau CI và phát hành. Kho thi thử tốt nghiệp có 96 mã đề với dữ liệu chấm điểm riêng.
 
 ## Tính năng
 
@@ -38,11 +38,11 @@ Tải ZIP của repository, giải nén toàn bộ thư mục rồi mở `index.
 
 ### Trên điện thoại
 
-Dùng bản web GitHub Pages. `Tin12_MotFile.html` là bản gộp riêng của khối 12, không chứa khối 10 và 11; không có bản một tệp gộp cả ba khối.
+Dùng bản web GitHub Pages. `Tin12_MotFile.html` là bản gộp riêng của khối 12, không chứa khối 10 và 11; không có bản một tệp gộp cả ba khối. Tệp HTML gộp được lưu trong Git có thể cũ hơn mã nguồn; phải chạy lại lệnh build bên dưới trước khi sử dụng hoặc tải bản do Pages dựng sau nghiệm thu.
 
 ## Tiến độ và dữ liệu trên thiết bị
 
-Tiến độ cục bộ lưu trong `localStorage` của từng trình duyệt/thiết bị và được tách theo khối (`tin10.v1`, `tin11.v1`, `tin12.v1`). Dữ liệu này không tự đồng bộ giữa các thiết bị. Vào **Tiến độ → Sao lưu tiến độ (JSON)** để lưu bản sao; dùng **Khôi phục từ tệp** để nạp lại. Xóa dữ liệu trình duyệt hoặc đổi thiết bị có thể làm mất tiến độ chưa sao lưu. Mã Supabase có cơ chế riêng cho phiên đăng nhập và đồng bộ trực tuyến.
+Tiến độ cục bộ lưu trong `localStorage` của từng trình duyệt/thiết bị, theo khối và tài khoản (khách dùng `tin10.v1`, `tin11.v1`, `tin12.v1`). Khi đăng nhập, nhánh này đề xuất đồng bộ tiến độ và lịch sử luyện tập theo khối; đồng bộ thật nhiều thiết bị vẫn cần nghiệm thu staging. Dữ liệu khách, thẻ, chi tiết câu trả lời và lịch sử thi tốt nghiệp vẫn cục bộ. Điểm trên trình duyệt là điểm luyện tập, không phải điểm kiểm tra chính thức. Vào **Tiến độ → Sao lưu tiến độ (JSON)** để lưu bản sao; dùng **Khôi phục từ tệp** để nạp lại. Xóa dữ liệu trình duyệt hoặc đổi thiết bị có thể làm mất tiến độ chưa sao lưu. Mã Supabase có cơ chế riêng cho phiên đăng nhập và đồng bộ trực tuyến.
 
 ## Cấu trúc repository
 
@@ -86,7 +86,7 @@ Nhánh đề xuất thống nhất tên thương hiệu, thêm lối tiếp tụ
 
 ## Tình trạng và hạn chế đã xác minh
 
-- Có đủ catalog 34 bài khối 10, 31 bài khối 11 và 28 bài khối 12; ngân hàng website có 2.830 câu luyện tập.
+- Có đủ catalog 34 bài khối 10, 31 bài khối 11 và 28 bài khối 12; ngân hàng nhánh giai đoạn 1 có 2.746 câu luyện tập.
 - 14/34 bài khối 10 đang được catalog xếp vào “Chủ đề chưa phân loại”.
 - Trên nhánh giao diện này, nhãn chế độ ôn theo học kỳ lấy khoảng bài từ catalog của khối hiện chọn: khối 10 (1–17/18–34), khối 11 (1–16/17–31), khối 12 (1–14/15–28).
 - Repository có cấu hình Supabase và mã xác thực/đồng bộ. Cần quyết định rõ phạm vi vận hành ngoại tuyến và trực tuyến trước khi giới thiệu tính năng “không tài khoản, không server”.

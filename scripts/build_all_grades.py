@@ -2,6 +2,7 @@
 """Build data for Tin học 10, 11 and 12 in the multi-file website."""
 import os, subprocess, sys
 from pathlib import Path
+from question_quality import validate_question_bank
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = sys.argv[1] if len(sys.argv) > 1 else "nguon"
@@ -27,4 +28,6 @@ else:
                    cwd=ROOT, check=True, env=ENV)
 subprocess.run([sys.executable, str(ROOT / "scripts" / "build_grade11_new.py")], cwd=ROOT, check=True, env=ENV)
 subprocess.run([sys.executable, str(ROOT / "scripts" / "build_grade10_knowledge.py")], cwd=ROOT, check=True, env=ENV)
+print("Kiểm tra dữ liệu phát hành:", validate_question_bank(ROOT / "data"))
 print("Đã dựng dữ liệu cho Tin học 10, 11 và 12.")
+

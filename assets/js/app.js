@@ -14,17 +14,33 @@ let C, S, mem = false, run = null, rv = { mode: 'lesson', p: '' }, codes = [];
 const blank = () => ({ v: 1, les: {}, ans: {}, cards: {}, hist: [], quizSeen: {}, last: null, th: null, tfm: 0 });
 function loadS() {
   try { const r = localStorage.getItem(KEY); S = r ? JSON.parse(r) : blank(); } catch (e) { S = blank(); mem = true; }
-  if (!S || typeof S !== 'object') S = blank();
-  const b = blank(); for (const k in b) if (S[k] === undefined) S[k] = b[k];
-  for (const k of ['les', 'ans', 'cards']) if (!S[k] || typeof S[k] !== 'object') S[k] = {};
-  if (!Array.isArray(S.hist)) S.hist = [];
-  if (!S.quizSeen || typeof S.quizSeen !== 'object' || Array.isArray(S.quizSeen)) S.quizSeen = {};
+  normalizeState();
   if (mem) $('#warn').hidden = false;
 }
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { mem = true; $('#warn').hidden = false; } try { window.dispatchEvent(new Event('tin12:progress-changed')); } catch (_) {} };
+function normalizeState() {
+  if (!S || typeof S !== 'object' || Array.isArray(S)) S = blank();
+  const b = blank(); for (const k in b) if (S[k] === undefined) S[k] = b[k];
+  const map = v => v && typeof v === 'object' && !Array.isArray(v) ? v : {};
+  S.les = Object.fromEntries(Object.entries(map(S.les)).filter(([id,l])=>L(id) && l && typeof l==='object' && !Array.isArray(l)).map(([id,l])=>[id,{s:Array.from({length:7},(_,i)=>Array.isArray(l.s)&&l.s[i]?1:0),d:!!l.d,r:!!l.r,o:Number.isFinite(Number(l.o))&&Math.abs(Number(l.o))<8640000000000000?Number(l.o):0,changed:!!l.changed}]));
+  S.ans=map(S.ans); S.cards=map(S.cards); S.quizSeen=map(S.quizSeen);
+  S.hist=(Array.isArray(S.hist)?S.hist:[]).filter(h=>h&&h.sc!=null&&Number.isFinite(Number(h.t))&&Math.abs(Number(h.t))<8640000000000000&&Number.isInteger(Number(h.n))&&Number(h.n)>0&&Number.isFinite(Number(h.sc))&&Number(h.sc)>=0&&Number(h.sc)<=10).map(h=>({
+    t:Number(h.t),title:String(h.title||''),n:Number(h.n),sc:Number(h.sc),type:h.type==='practice'?'practice':'exam',
+    ...(/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(String(h.cloud_id||''))?{cloud_id:h.cloud_id}:{})
+  }));
+  if(!L(S.last))S.last=null;
+}
+function activeUserId() {
+  try { return JSON.parse(localStorage.getItem('tin12.supabase.session') || 'null')?.user?.id || null; } catch (_) { return null; }
+}
+let storageUser = null;
+const save = () => {
+  if (activeUserId() !== storageUser) { location.reload(); return; }
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { mem = true; $('#warn').hidden = false; return; }
+  try { document.dispatchEvent(new Event('tin12:progress-changed')); } catch (_) {}
+};
 
 /* ---------- tiện ích dữ liệu ---------- */
-const L = id => C.lessons.find(l => l.id === id);
+const L = id => C?.lessons?.find(l => l.id === id);
 const ls = id => S.les[id] || { s: [] };
 const mk = id => S.les[id] || (S.les[id] = { s: [0, 0, 0, 0, 0, 0, 0] });
 const status = id => { const l = ls(id); return l.d ? 'done' : (l.o || (l.s || []).some(Boolean)) ? 'doing' : 'todo'; };
@@ -98,7 +114,9 @@ function lessonList() {
 }
 function lesson(id) {
   const m = L(id); if (!m || !T.L[id]) return `<h1>Không tìm thấy bài</h1><p>Mã bài “${esc(id)}” không có trong danh mục. <a href="#/lessons">Về danh mục bài học</a>.</p>`;
-  const d = T.L[id], l = mk(id); l.o = Date.now(); S.last = id; save(); codes = [];
+  const d = T.L[id], l = mk(id);
+  // Merely viewing a cached lesson must not overwrite newer progress from another device.
+  if (!l.o || S.last !== id) { if (!l.o) l.o = Date.now(); S.last = id; save(); } codes = [];
   const i = m.n - 1, pv = C.lessons[i - 1], nx = C.lessons[i + 1], r = C.rel[id], nq = qOf(id).length;
   const isGrade10 = C.grade === 10;
   const sectionTitles = isGrade10 ? { ...SECT, terms: 'Thuật ngữ, cú pháp và ví dụ', ex: 'Ví dụ và bài tập', steps: 'Thực hành và vận dụng', rem: 'Tổng kết và tự kiểm tra' } : SECT;
@@ -191,7 +209,11 @@ function finish() {
   const g = run.list.filter(gradable);
   run.list.forEach(q => { const r = run.r[q.id] || (run.r[q.id] = {}); if (!r.done) { r.done = 1; if (gradable(q)) record(q, r); } });
   const sum = g.reduce((a, q) => a + (run.r[q.id].pt || 0), 0), sc = g.length ? Math.round(sum / g.length * 100) / 10 : null;
-  if (run.ex && g.length) { S.hist.push({ t: Date.now(), title: run.title, sc, n: g.length }); save(); }
+  if (g.length && !run.finished) {
+    const h = { t: Date.now(), title: run.title, sc, n: g.length, type: run.ex ? 'exam' : 'practice' };
+    if (globalThis.crypto?.randomUUID) h.cloud_id = globalThis.crypto.randomUUID();
+    S.hist.push(h); run.finished = true; save();
+  }
   const bad = run.list.filter(q => gradable(q) && (run.r[q.id].pt || 0) < 1);
   app.innerHTML = `<h1>Kết quả</h1><div class="stats"><div><b>${sc === null ? '–' : sc}</b>điểm / 10</div><div><b>${g.length - bad.length}/${g.length}</b>câu đúng hoàn toàn</div><div><b>${run.list.length - g.length}</b>${(C.grade === 10 || C.grade === 11) ? 'câu tự đánh giá (trả lời ngắn/tự luận)' : 'câu tự luận (tự đánh giá)'}</div></div>
 <div class="row">${bad.length ? '<button class="btn pri" data-act="redo">Làm lại câu sai (' + bad.length + ')</button>' : ''}<button class="btn" data-act="again">Làm lại cả bộ</button><a class="btn" href="#/practice">Về trang luyện tập</a></div>
@@ -234,10 +256,10 @@ function cardShow() {
 /* ---------- tiến độ, sao lưu ---------- */
 function progress() {
   const rows = C.lessons.map(l => { const q = qOf(l.id).filter(gradable), a = q.filter(x => S.ans[x.id]), ok = a.filter(x => S.ans[x.id].ok); return `<tr><td>${l.n}</td><td>${lnk(l.id)}</td><td>${ST[status(l.id)]} (${pct(l.id)}%)</td><td>${q.length ? ok.length + '/' + a.length + ' đúng · ' + q.length + ' câu' : 'chưa có câu hỏi'}</td></tr>`; }).join('');
-  const last = ls(S.last).o;
-  return `<h1>Tiến độ học tập</h1><p class="mut">Học gần nhất: ${S.last ? lnk(S.last) + ' lúc ' + new Date(last).toLocaleString('vi-VN') : 'chưa có'}. Dữ liệu chỉ nằm trên thiết bị này và trình duyệt này, không đồng bộ giữa các máy.</p>
+  const last = S.last && L(S.last) ? ls(S.last).o : null;
+  return `<h1>Tiến độ học tập</h1><p class="mut">Học gần nhất: ${last ? lnk(S.last) + ' · ' + new Date(last).toLocaleString('vi-VN') : 'chưa có'}. ${storageUser ? 'Tiến độ bài học và lịch sử lượt luyện tập/kiểm tra đã hoàn tất có thể đồng bộ; câu trả lời chi tiết và thẻ ghi nhớ vẫn lưu cục bộ.' : 'Dữ liệu khách chỉ lưu trên thiết bị này. Đăng nhập để đồng bộ tiến độ của tài khoản.'}</p>
 <div class="row"><button class="btn pri" data-act="exp">Sao lưu tiến độ (JSON)</button><label class="btn">Khôi phục từ tệp<input type="file" id="imp" accept=".json,application/json" hidden></label><button class="btn" data-act="rst">Xóa toàn bộ dữ liệu học tập</button></div><p id="msg" class="mut" role="status"></p>
-<h2>Kết quả các lần kiểm tra</h2>${S.hist.length ? '<table><tr><th>Thời điểm</th><th>Phạm vi</th><th>Số câu chấm</th><th>Điểm /10</th></tr>' + S.hist.slice().reverse().map(h => `<tr><td>${new Date(h.t).toLocaleString('vi-VN')}</td><td>${esc(h.title)}</td><td>${h.n}</td><td>${h.sc}</td></tr>`).join('') + '</table>' : '<p>Chưa có bài kiểm tra nào. <a href="#/practice">Làm bài kiểm tra</a>.</p>'}
+<h2>Kết quả luyện tập và kiểm tra</h2>${S.hist.length ? '<table><tr><th>Thời điểm</th><th>Dạng</th><th>Phạm vi</th><th>Số câu chấm</th><th>Điểm /10</th></tr>' + S.hist.slice().reverse().map(h => `<tr><td>${new Date(h.t).toLocaleString('vi-VN')}</td><td>${h.type === 'practice' ? 'Luyện tập' : 'Kiểm tra'}</td><td>${esc(h.title)}</td><td>${esc(h.n)}</td><td>${esc(h.sc)}</td></tr>`).join('') + '</table>' : '<p>Chưa có bài kiểm tra nào. <a href="#/practice">Làm bài kiểm tra</a>.</p>'}
 <h2>Chi tiết từng bài</h2><table><tr><th>Bài</th><th>Tên bài</th><th>Trạng thái</th><th>Câu hỏi</th></tr>${rows}</table>`;
 }
 function search(q) {
@@ -261,8 +283,8 @@ document.addEventListener('click', e => {
   const b = e.target.closest('[data-act]'); if (!b) return; const a = b.dataset.act, id = (location.hash.split('/')[2] || '');
   if (a === 'go') { e.preventDefault(); const el = $('#s-' + b.dataset.k); el && el.scrollIntoView(); }
   else if (a === 'run') { const f = document.createElement('iframe'); f.className = 'pv'; f.setAttribute('sandbox', ''); f.title = 'Kết quả hiển thị'; f.srcdoc = codes[+b.dataset.i]; b.parentNode.after(f); b.disabled = true; }
-  else if (a === 'done') { const l = mk(id); l.d = !l.d; l.s = l.s.map(() => l.d ? 1 : 0); save(); route(); }
-  else if (a === 'flag') { const l = mk(id); l.r = !l.r; save(); route(); }
+  else if (a === 'done') { const l = mk(id); l.d = !l.d; l.s = Array.from({length:7}, () => l.d ? 1 : 0); l.o = Date.now(); l.changed = 1; save(); route(); }
+  else if (a === 'flag') { const l = mk(id); l.r = !l.r; l.o = Date.now(); l.changed = 1; save(); route(); }
   else if (a === 'all' || a === 'none') document.querySelectorAll('#pk input:not(:disabled)').forEach(x => x.checked = a === 'all');
   else if (a === 'start') {
     const ids = [...document.querySelectorAll('#pk input:checked')].map(x => x.value), ty = [...document.querySelectorAll('.ty:checked')].map(x => x.value), sh = $('#sh').checked;
@@ -292,18 +314,17 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('change', e => {
   const t = e.target;
-  if (t.dataset.act === 'sec') { const l = mk(location.hash.split('/')[2]); l.s[+t.dataset.j] = t.checked ? 1 : 0; if (l.s.some(x => !x)) l.d = 0; save(); const p = $('.bar i'); p && (p.style.width = pct(location.hash.split('/')[2]) + '%'); }
+  if (t.dataset.act === 'sec') { const l = mk(location.hash.split('/')[2]); l.s[+t.dataset.j] = t.checked ? 1 : 0; if (l.s.some(x => !x)) l.d = 0; l.o = Date.now(); l.changed = 1; save(); const p = $('.bar i'); p && (p.style.width = pct(location.hash.split('/')[2]) + '%'); }
   else if (t.id === 'sf') lessonList();
   else if (t.id === 'rm') { rv.mode = t.value; rv.p = ''; app.innerHTML = review(); reviewBtns(); }
   else if (t.id === 'rpv') { rv.p = t.value; reviewBtns(); }
   else if (t.closest('#rp')) reviewBtns();
   else if (t.id === 'imp' && t.files[0]) {
     const f = new FileReader();
-    f.onload = () => { try { const j = JSON.parse(f.result), d = j.data; if (j.app !== 'tin12' || (j.grade && j.grade !== (C.grade || 12)) || !d || typeof d.les !== 'object' || typeof d.ans !== 'object') throw 0; if (!confirm('Khôi phục sẽ thay thế tiến độ hiện tại bằng nội dung trong tệp. Tiếp tục?')) return; S = d; loadS2(); save(); route(); } catch (x) { $('#msg').textContent = 'Tệp không hợp lệ: cần tệp sao lưu do website này tạo ra.'; } };
+    f.onload = () => { try { const j = JSON.parse(f.result), d = j.data; if (j.app !== 'tin12' || (Number(j.grade || 12) !== (C.grade || 12)) || !d || typeof d.les !== 'object' || typeof d.ans !== 'object') throw 0; if (!confirm('Khôi phục sẽ thay thế tiến độ hiện tại bằng nội dung trong tệp. Tiếp tục?')) return; S = d; normalizeState(); save(); route(); } catch (x) { $('#msg').textContent = 'Tệp không hợp lệ: cần tệp sao lưu do website này tạo ra.'; } };
     f.readAsText(t.files[0]);
   }
 });
-function loadS2() { const b = blank(); for (const k in b) if (S[k] === undefined) S[k] = b[k]; if (!Array.isArray(S.hist)) S.hist = []; if (!S.cards || typeof S.cards !== 'object') S.cards = {}; if (!S.quizSeen || typeof S.quizSeen !== 'object' || Array.isArray(S.quizSeen)) S.quizSeen = {}; }
 document.addEventListener('input', e => {
   const t = e.target;
   if (t.id === 'lf') lessonList();
@@ -316,16 +337,30 @@ const themeButton = $('#th'); if (themeButton) themeButton.onclick = () => { S.t
 const ld = u => new Promise(r => { const s = document.createElement('script'); s.src = u; s.onload = () => r(1); s.onerror = () => r(0); document.head.append(s); });
 (async () => {
   C = T.cat;
-  let userId = null;
-  try { const session = JSON.parse(localStorage.getItem('tin12.supabase.session') || 'null'); userId = session && session.user && session.user.id || null; } catch (_) {}
-  KEY = `tin${C && C.grade || 12}.v1` + (userId ? `.user.${userId}` : '');
+  storageUser = activeUserId();
+  KEY = `tin${C && C.grade || 12}.v1` + (storageUser ? `.user.${storageUser}` : '');
   loadS();
   document.documentElement.dataset.th = S.th || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light');
   if (!C) { app.innerHTML = '<h1>Không tải được dữ liệu</h1><p>Thiếu tệp <code>data/catalog.js</code>. Hãy giải nén đầy đủ thư mục website rồi mở lại <code>index.html</code>.</p>'; return; }
+  let ready = false;
+  // Cloud merge is saved before this event. Keep the running quiz and unrelated local-only data.
+  document.addEventListener('tin12:cloud-merged', () => {
+    if (activeUserId() !== storageUser) { location.reload(); return; }
+    try {
+      const merged = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (!merged) return;
+      S.les = merged.les; S.hist = merged.hist; normalizeState();
+      if (ready && !run && !location.hash.startsWith('#/review')) route();
+    } catch (_) {}
+  });
+  window.addEventListener('storage', e => {
+    if (e.key === 'tin12.supabase.session' && activeUserId() !== storageUser) location.reload();
+  });
   const dataQuery = '?v=' + encodeURIComponent(C.dataVersion || '1');
   await Promise.all([...C.lessons.filter(l => !T.L[l.id]).map(l => ld('data/lessons/' + l.id + '.js' + dataQuery)), ...C.qfiles.filter(i => !T.Q[i]).map(i => ld('data/questions/' + i + '.js' + dataQuery))]);
   const miss = C.lessons.filter(l => !T.L[l.id]).map(l => l.id).concat(C.qfiles.filter(i => !T.Q[i]));
   if (miss.length) { app.innerHTML = `<h1>Thiếu tệp dữ liệu</h1><p>Không nạp được: ${miss.map(esc).join(', ')}. Hãy giải nén đầy đủ thư mục website.</p>`; return; }
+  ready = true;
   addEventListener('hashchange', route); route();
 })();
 })();

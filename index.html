@@ -29,18 +29,23 @@
 (() => {
   const card = document.getElementById('continue-card');
   const grades = ['10', '11', '12'];
+  let userId=null;
+  try{userId=JSON.parse(localStorage.getItem('tin12.supabase.session')||'null')?.user?.id||null;}catch(_){}
+  const candidates=[];
   for (const grade of grades) {
     try {
-      const saved = JSON.parse(localStorage.getItem('tin' + grade + '.v1') || 'null');
-      if (!saved || !saved.last) continue;
-      const link = document.createElement('a');
-      link.className = 'continue-link';
-      link.href = 'course.html?grade=' + grade + '#/lesson/' + encodeURIComponent(saved.last);
-      link.innerHTML = '<span class="continue-mark" aria-hidden="true">▶</span><span><strong>Tiếp tục học · Khối ' + grade + '</strong><small>Mở bài học gần nhất trên thiết bị này</small></span><span aria-hidden="true">→</span>';
-      card.append(link);
-      card.hidden = false;
-      break;
+      const saved=JSON.parse(localStorage.getItem('tin'+grade+'.v1'+(userId?'.user.'+userId:''))||'null');
+      if(!saved?.last || !new RegExp('^(ICT|CS)'+grade+'_B\\d+$').test(saved.last))continue;
+      candidates.push({grade,id:saved.last,time:Number(saved.les?.[saved.last]?.o)||0});
     } catch (_) {}
+  }
+  const recent=candidates.sort((a,b)=>b.time-a.time)[0];
+  if(recent){
+      const link=document.createElement('a');
+      link.className='continue-link';
+      link.href='course.html?grade='+recent.grade+'#/lesson/'+encodeURIComponent(recent.id);
+      link.innerHTML='<span class="continue-mark" aria-hidden="true">▶</span><span><strong>Tiếp tục học · Khối '+recent.grade+'</strong><small>Mở bài học gần nhất của tài khoản trên thiết bị này</small></span><span aria-hidden="true">→</span>';
+      card.append(link);card.hidden=false;
   }
 })();
 </script>
