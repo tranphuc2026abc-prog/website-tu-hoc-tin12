@@ -115,7 +115,8 @@
       const t=M.tracks(c,grade);
       el.track.replaceChildren(option('all',trackLabels.all),...t.map(x=>option(x.id,trackLabels[x.id])));
       el.track.disabled=t.length===0;
-      el.track.value=t.some(x=>x.id==='ICT')?'ICT':(t[0]?.id||'all');
+      const requested=id===1?new URLSearchParams(location.search).get('track'):null;
+      el.track.value=t.some(x=>x.id===requested)?requested:t.some(x=>x.id==='ICT')?'ICT':(t[0]?.id||'all');
       el.semester.disabled=!c.curriculum||!c.lessons.every(l=>Array.isArray(l.semesters));
       el.bankStatus.textContent='Đã tải đầy đủ '+c.qfiles.length+' tệp câu hỏi · '+number(bank.total)+' bản ghi của khối '+grade+'. Phiên bản: '+String(c.dataVersion||'chưa gán')+'.';
       for(const k of ['addRow','preset10','presetGrad','presetRatio'])el[k].disabled=false;

@@ -64,7 +64,7 @@ jobs:
 
       - name: Install Playwright
         run: |
-          npm install --no-save playwright pyodide@0.26.4 sql.js@1.11.0
+          npm install --no-save playwright pyodide@0.26.4 sql.js@1.11.0 @electric-sql/pglite@0.3.14
           npx playwright install --with-deps chromium
           node scripts/build_lab_runtime.cjs
 
@@ -77,6 +77,10 @@ jobs:
         run: |
           python -B tests/test_question_quality.py
           python -B tests/test_mc_draft_pilot.py
+          python -B tests/test_mc_full_draft_bank.py
+          python -B tests/test_lesson_corrections.py
+          python -B tests/test_review_receipt.py
+          node --test tests/test_rls_engine.cjs
           python -B tests/test_curriculum.py
           python -B tests/test_offline_manifest.py
           node --test tests/test_matrix_core.js
@@ -90,6 +94,8 @@ jobs:
         run: |
           node tests/test_matrix_e2e.js
           node tests/test_curriculum_e2e.js
+          node tests/test_track_e2e.js
+          node tests/test_review_e2e.js
           node tests/test_lab_e2e.js
 
       - name: Validate graduation PDFs and browser flow

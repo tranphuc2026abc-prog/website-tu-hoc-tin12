@@ -50,13 +50,14 @@ function fixture() {
 test('allowlist: normalizes only approved grade and asset-version URLs', () => {
   assert.deepEqual(classify(request(''), scope), { path:'index.html', grade:null, version:null });
   assert.deepEqual(classify(request('course.html?grade=10'), scope), { path:'course.html', grade:'10', version:null });
+  for (const track of ['ICT','CS']) assert.deepEqual(classify(request('course.html?grade=10&track='+track), scope), { path:'course.html', grade:'10', version:null });
   assert.deepEqual(classify(request('data/lessons/ICT12_B01.js?v=v1'), scope), { path:'data/lessons/ICT12_B01.js', grade:'12', version:'v1' });
   assert.equal(classify(request('assets/js/app.js?v=v1'), scope).version, 'v1');
 });
 test('deny auth, private/config/exam assets, external URLs, non-GET, arbitrary queries and path traversal', () => {
   const forbidden = [
     'assets/js/supabase-config.js', 'assets/js/supabase-cloud.js', 'assets/js/teacher-dashboard.js', 'rest/v1/student', 'data/exams/manifest.json',
-    'course.html?grade=12&token=x', 'course.html?grade=99', 'course.html?grade=10&grade=12',
+    'course.html?grade=12&track=CS', 'course.html?grade=10&track=ICT&token=x','course.html?grade=12&token=x', 'course.html?grade=99', 'course.html?grade=10&grade=12',
     'data/questions/ICT12_B01.js?token=x', 'assets/js/app.js?v=v1&x=y',
     'data/questions/%49CT12_B01.js?v=v1', 'data/questions/ICT12_B01.js?v=%41',
     '../index.html', 'https://example.test/another/project2/index.html', 'https://private.test/index.html',

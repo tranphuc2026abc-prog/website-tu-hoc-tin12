@@ -1,6 +1,6 @@
 # Tự học Tin học THPT
 
-Website hỗ trợ học Tin học cho học sinh THPT khối 10, 11 và 12. Nhánh PKS-DL giai đoạn 2 có 93 bài học và 2.186 câu hỏi thuộc bốn dạng trắc nghiệm, đúng/sai, trả lời ngắn và tự luận. Học sinh có thể đọc bài, ôn tập, luyện câu hỏi và theo dõi tiến độ lưu trong trình duyệt. Nội dung học tập chính nằm trong các tệp tĩnh; một số mã đăng nhập/đồng bộ Supabase cũng đang có trong repository nên cần Internet khi dùng chức năng đó.
+Website hỗ trợ học Tin học cho học sinh THPT khối 10, 11 và 12. Nhánh PKS-DL giai đoạn 3 có 93 bài học và 2.186 câu hỏi thuộc bốn dạng trắc nghiệm, đúng/sai, trả lời ngắn và tự luận. Học sinh có thể đọc bài, ôn tập, luyện câu hỏi và theo dõi tiến độ lưu trong trình duyệt. Nội dung học tập chính nằm trong các tệp tĩnh; một số mã đăng nhập/đồng bộ Supabase cũng đang có trong repository nên cần Internet khi dùng chức năng đó.
 
 **Bản demo:** [Tự học Tin học THPT](https://tranphuc2026abc-prog.github.io/website-tu-hoc-tin12/)
 
@@ -13,12 +13,12 @@ Website hỗ trợ học Tin học cho học sinh THPT khối 10, 11 và 12. Nh�
 | 12 | 28 | 35 | 5 | 0 | 3 | 43 |
 | **Tổng** | **93** | **1.375** | **325** | **271** | **215** | **2.186** |
 
-Tổng số trên là câu hỏi luyện tập theo bài ở nhánh giai đoạn 2. Đã cách ly 644 câu mẫu Tin 12 (560 trắc nghiệm bổ sung, 28 nhóm Đ/S, 56 tự luận), giữ nguyên nguồn. Còn 43 câu trong 10 bài Tin 12; 18 bài chưa có câu khả dụng. 54 câu trắc nghiệm thí điểm (3 câu mỗi bài trống) lưu riêng trong docs/audit, chưa phát hành. Đây là thiếu hụt nghiêm trọng cần biên soạn lại và duyệt chuyên môn, không được tính câu mẫu vào quy mô học liệu. Các câu còn lại chưa được coi là đã duyệt chuyên môn chỉ vì trạng thái kỹ thuật ok. Website sản xuất chỉ thay đổi sau CI và phát hành. Kho thi thử tốt nghiệp có 96 mã đề với dữ liệu chấm điểm riêng.
+Tổng số trên là câu hỏi luyện tập theo bài ở nhánh giai đoạn 3. Đã cách ly 644 câu mẫu Tin 12 (560 trắc nghiệm bổ sung, 28 nhóm Đ/S, 56 tự luận), giữ nguyên nguồn. Còn 43 câu trong 10 bài Tin 12; 18 bài chưa có câu khả dụng. Đã biên soạn 560 MCQ nháp mới (20/bài, cơ cấu dự kiến 8 NB/6 TH/4 VD/2 VDC) và lưu riêng trong docs/audit, chưa phát hành; có công cụ thẩm định cục bộ trong docs/tools. Đây là thiếu hụt nghiêm trọng cần duyệt chuyên môn và đưa nguồn đã duyệt vào build, không được tính câu mẫu vào quy mô học liệu. Các câu còn lại chưa được coi là đã duyệt chuyên môn chỉ vì trạng thái kỹ thuật ok. Website sản xuất chỉ thay đổi sau CI và phát hành. Kho thi thử tốt nghiệp có 96 mã đề với dữ liệu chấm điểm riêng.
 
 ## Tính năng
 
 - Chọn khối học, xem bản đồ và danh sách bài theo chủ đề.
-- Tra cứu PPCT 2026–2027 (Tin 10 CS/ICT, Tin 11–12 ICT), lọc học kỳ; bản đối chiếu chờ tổ xác nhận.
+- Tra cứu PPCT 2026–2027 (Tin 10 CS/ICT, Tin 11–12 ICT), lọc học kỳ; bản đối chiếu chờ tổ xác nhận. Khối 10 chọn ICT/CS để lọc bản đồ, học, ôn, luyện tập, tìm kiếm và chi tiết tiến độ; lịch sử và sao lưu vẫn theo khối.
 - Phòng thực hành HTML/CSS, Python và SQL bằng runtime tự phục vụ, không nối vào cơ sở dữ liệu thật.
 - Tạo đề nháp theo ma trận loại câu/mức độ; chỉ chọn đủ đúng nhóm, báo thiếu thay vì tự bịa mức độ.
 - Lưu học liệu công khai theo khối để học ngoại tuyến khi đồng ý tải; không lưu dữ liệu cloud, đề tốt nghiệp hay lab trong gói ngoại tuyến.
@@ -69,7 +69,7 @@ Sửa học liệu trong `nguon/`, giữ nguyên cấu trúc JSON/Markdown mà b
 ```sh
 python scripts/build_all_grades.py nguon
 python scripts/build_single.py
-npm install --no-save playwright pyodide@0.26.4 sql.js@1.11.0
+npm install --no-save playwright pyodide@0.26.4 sql.js@1.11.0 @electric-sql/pglite@0.3.14
 node scripts/build_lab_runtime.cjs
 bash scripts/package_pages.sh _site
 ```

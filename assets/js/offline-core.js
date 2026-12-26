@@ -55,8 +55,8 @@
     if (path === 'course.html') {
       if (!url.search) grade = '12';
       else {
-        const match = /^\?grade=(10|11|12)$/.exec(url.search);
-        if (!match) return null;
+        const match = /^\?grade=(10|11|12)(?:&track=(ICT|CS))?$/.exec(url.search);
+        if (!match || (match[2] && match[1]!=='10')) return null;
         grade = match[1];
       }
     } else if (url.search) {

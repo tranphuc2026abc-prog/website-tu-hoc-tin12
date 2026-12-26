@@ -10,7 +10,7 @@
 ## II. KIẾN THỨC TRỌNG TÂM
 1. **Phân loại Phần tử Khối (Block) và Nội tuyến (Inline):**
    - *Phần tử khối (Block-level):* Mặc định bắt đầu từ đầu hàng mới và kéo dài hết chiều rộng trang web (ví dụ `<div>`, `<p>`, `<h1>`-`<h6>`, `<ul>`, `<li>`). Thiết lập được đầy đủ kích thước chiều rộng, chiều cao, margin, padding.
-   - *Phần tử nội tuyến (Inline-level):* Nhúng nằm trên cùng dòng với văn bản, chỉ chiếm độ rộng vừa đủ chứa nội dung (ví dụ `<span>`, `<a>`, `<b>`, `<i>`, `<img>`). Không thiết lập được `width` và `height`.
+   - *Phần tử nội tuyến (Inline-level):* Nằm trong luồng nội tuyến (ví dụ `<span>`, `<a>`, `<b>`, `<i>`). Với phần tử nội tuyến không thay thế, width/height không xác định kích thước hộp như khối. Phần tử thay thế nội tuyến như `<img>` vẫn có thể đặt width/height.
    - *Thuộc tính `display`:* Thay đổi kiểu phần tử.
      + `display: block;`: Chuyển thành phần tử khối.
      + `display: inline;`: Chuyển thành phần tử nội tuyến.
@@ -79,6 +79,7 @@ input[type="submit"] {
 ---
 
 ## VII. NỘI DUNG CỐT LÕI CẦN GHI NHỚ
-1. Khối Block chiếm nguyên dòng, chỉnh được `width`/`height`; Khối Inline chỉ chiếm vừa đủ chữ. Dùng `display` để chuyển đổi.
+1. Khối Block chiếm nguyên dòng, chỉnh được `width`/`height`; Phần tử nội tuyến thường đi theo luồng dòng chữ; phần tử thay thế như ảnh vẫn có chiều rộng/cao riêng. Dùng `display` để chuyển đổi.
 2. Class dùng dấu chấm `.`, áp dụng cho nhiều phần tử; ID dùng dấu thăng `#`, duy nhất cho 1 phần tử.
 3. `padding` đệm trong viền, `margin` lề ngoài viền; `border-radius` bo góc khung.
+

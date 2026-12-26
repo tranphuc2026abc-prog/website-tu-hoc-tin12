@@ -4,6 +4,7 @@ Chay: python scripts/build_data.py nguon"""
 import csv, hashlib, json, re, sys, os, unicodedata
 from pathlib import Path
 from question_quality import quarantine_templates
+from lesson_corrections import correct_tree, correct_text
 SRC = sys.argv[1] if len(sys.argv) > 1 else 'nguon'
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
 rd = lambda f: open(os.path.join(SRC, f), encoding='utf-8').read()
@@ -120,14 +121,14 @@ for n in range(1, 29):
     lid = 'ICT12_B%02d' % n
     path = os.path.join(SRC, 'kien-thuc-chuan-hoa', 'BAI_%02d.md' % n)
     assert os.path.exists(path), 'Thieu hoc lieu chuan hoa: ' + path
-    text = open(path, encoding='utf-8').read()
+    text = correct_text(lid, open(path, encoding='utf-8').read())
     heads = list(re.finditer(r'^##\s+(I{1,3}|IV|V|VI|VII)\.\s+(.+)$', text, re.M))
     sections = {}
     for j, h in enumerate(heads):
         end = heads[j + 1].start() if j + 1 < len(heads) else len(text)
         sections[h.group(1)] = {'title': h.group(2).strip(), 'blocks': blocks(text[h.end():end].splitlines())}
     assert set(sections) == set(ROMAN), 'Bai %d phai co du 7 muc I-VII' % n
-    old = old_lesson(lid)
+    old = correct_tree(lid, old_lesson(lid))
     old_sec = old.get('sec', {})
     sec = {k: [] for k in ('obj', 'key', 'terms', 'ex', 'steps', 'err', 'rem')}
     for roman, key in ROMAN.items(): sec[key].extend(sections[roman]['blocks'])
@@ -324,10 +325,11 @@ for lid, L in lessons.items():
     # Otherwise a stale bank containing placeholders remains on disk.
     open(os.path.join(OUT, 'questions', lid + '.js'), 'w', encoding='utf-8').write(reg % ('Q', '["%s"]' % lid, js(Q[lid])))
 
-version_files = [Path(__file__), Path(__file__).with_name('question_quality.py')] + [p for p in Path(SRC).rglob('*') if p.is_file() and p.suffix.lower() in ('.md', '.csv', '.json')]
+builder_files = [Path(__file__), Path(__file__).with_name('question_quality.py'), Path(__file__).with_name('lesson_corrections.py')]
+version_files = [('scripts/'+p.name,p) for p in builder_files] + [('nguon/'+p.relative_to(Path(SRC)).as_posix(),p) for p in Path(SRC).rglob('*') if p.is_file() and p.suffix.lower() in ('.md', '.csv', '.json')]
 version_hash = hashlib.sha256()
-for version_file in sorted(version_files, key=lambda p: p.as_posix()):
-    version_hash.update(version_file.as_posix().encode('utf-8'))
+for name,version_file in sorted(version_files):
+    version_hash.update(name.encode('utf-8'))
     version_hash.update(version_file.read_bytes())
 data_version = version_hash.hexdigest()[:16]
 cat = {'dataVersion': data_version, 'topics': topics, 'rel': R, 'hk': {'HK1': [1, 14], 'HK2': [15, 28]}, 'qfiles': [i for i in ids if Q[i]],

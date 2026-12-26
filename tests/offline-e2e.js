@@ -67,7 +67,7 @@ const good = msg => console.log('PASS: '+msg);
     await offline.waitForSelector('.sheet');
     assert.match(await offline.textContent('button[data-act=done]'), /Bỏ/);
     good('grade 12 fresh offline navigation and hard reload; progress persists locally');
-    await offline.goto(base + 'course.html?grade=10#/lesson/ICT10_B01');
+    await offline.goto(base + 'course.html?grade=10&track=CS#/lesson/ICT10_B03');
     await offline.waitForSelector('.sheet');
     assert.equal(await offline.locator('.sheet').count(),7);
     good('second saved grade remains usable offline');
@@ -86,7 +86,7 @@ const good = msg => console.log('PASS: '+msg);
     assert.ok(await offline.evaluate(()=> JSON.parse(localStorage.getItem('tin12.v1') || '{}').les?.ICT12_B13?.d === true));
     await offline.goto(base + 'course.html?grade=12');
     await offline.waitForSelector('h1:has-text("Chưa mở được học liệu")');
-    await offline.goto(base + 'course.html?grade=10#/lesson/ICT10_B01');
+    await offline.goto(base + 'course.html?grade=10&track=CS#/lesson/ICT10_B03');
     await offline.waitForSelector('.sheet');
     good('offline clear deletes only selected grade, preserves other grade and progress');
   } finally {

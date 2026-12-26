@@ -41,6 +41,10 @@ const save = () => {
 
 /* ---------- tiện ích dữ liệu ---------- */
 const L = id => C?.lessons?.find(l => l.id === id);
+const scopedLessons = () => T.viewTrack && T.viewTrack!=='all' && C.curriculum?.tracks?.[T.viewTrack] ? C.lessons.filter(l=>C.curriculum.tracks[T.viewTrack].lessons.includes(l.id)) : C.lessons;
+const scopeHas = id => scopedLessons().some(l=>l.id===id);
+const scopeText = () => C.grade===10 ? (T.viewTrack==='ICT'?'Phạm vi: Tin học ứng dụng (ICT) – PPCT 2026–2027.':T.viewTrack==='CS'?'Phạm vi: Khoa học máy tính (CS) – PPCT 2026–2027.':'Phạm vi: kho tham khảo gộp hai định hướng; chọn ICT hoặc CS để theo PPCT.') : '';
+
 const ls = id => S.les[id] || { s: [] };
 const mk = id => S.les[id] || (S.les[id] = { s: [0, 0, 0, 0, 0, 0, 0] });
 const status = id => { const l = ls(id); return l.d ? 'done' : (l.o || (l.s || []).some(Boolean)) ? 'doing' : 'todo'; };
@@ -48,7 +52,7 @@ const pct = id => { const l = ls(id); return l.d ? 100 : Math.round((l.s || []).
 const ST = { todo: 'Chưa học', doing: 'Đang học', done: 'Đã hoàn thành' };
 // st=ok reflects technical usability, not human curriculum approval.
 const isApprovedQuestion = q => q && q.st === 'ok';
-const allQuestions = () => C.qfiles.flatMap(i => T.Q[i] || []);
+const allQuestions = () => C.qfiles.filter(scopeHas).flatMap(i => T.Q[i] || []);
 const QS = () => allQuestions().filter(isApprovedQuestion);
 const qOf = id => (T.Q[id] || []).filter(isApprovedQuestion);
 const pendingQuestions = () => allQuestions().filter(q => q && q.st === 'review');
@@ -75,15 +79,15 @@ const chip = id => { const s = status(id); return `<span class="chip ${s}">${ST[
 
 /* ---------- các trang ---------- */
 function home() {
-  const n=C.lessons.length,d=C.lessons.filter(l=>status(l.id)==='done').length,g=C.lessons.filter(l=>status(l.id)==='doing').length;
-  const nxt=C.lessons.find(l=>status(l.id)!=='done'),last=S.last&&L(S.last);
-  const terms=C.lessons.reduce((a,l)=>a+T.L[l.id].terms.length,0),pctAll=Math.round(d/n*100);
-  const continueLink=last?'<a class="btn pri" href="#/lesson/'+last.id+'">▶ Tiếp tục học</a>':'<a class="btn pri" href="#/lesson/'+C.lessons[0].id+'">▶ Bắt đầu học ngay</a>';
+  const n=scopedLessons().length,d=scopedLessons().filter(l=>status(l.id)==='done').length,g=scopedLessons().filter(l=>status(l.id)==='doing').length;
+  const nxt=scopedLessons().find(l=>status(l.id)!=='done'),last=S.last&&scopeHas(S.last)&&L(S.last);
+  const terms=scopedLessons().reduce((a,l)=>a+T.L[l.id].terms.length,0),pctAll=Math.round(d/n*100);
+  const continueLink=last?'<a class="btn pri" href="#/lesson/'+last.id+'">▶ Tiếp tục học</a>':'<a class="btn pri" href="#/lesson/'+scopedLessons()[0].id+'">▶ Bắt đầu học ngay</a>';
   const nextLink=nxt?'<a class="btn" href="#/lesson/'+nxt.id+'">Bài tiếp theo: '+esc(nxt.title)+'</a>':'';
   return `<section class="hero">
     <span class="eyebrow">✦ DIGITAL LEARNING HUB · TIN HỌC ${C.grade || 12}</span>
     <h1>Chạm công nghệ.<br>Kiến tạo tương lai.</h1>
-    <p class="sub">Không gian học tập số – Kết nối tri thức với cuộc sống</p>
+    <p class="sub">Không gian học tập số – Kết nối tri thức với cuộc sống</p>${scopeText()?'<p>'+esc(scopeText())+'</p>':''}
     <p>Khám phá ${n} bài học, hệ thống kiến thức, luyện tập tương tác và theo dõi hành trình chinh phục ${esc(C.courseTitle || `Tin học ${C.grade || 12}`)} của em.</p>
     <div class="row">${continueLink}${nextLink}</div>
   </section>
@@ -103,7 +107,7 @@ function home() {
     <a class="quick-card" href="#/progress"><span class="quick-icon green">◴</span><span><b>Hồ sơ tiến độ</b><small>Xem kết quả và sao lưu dữ liệu</small></span><span class="quick-arrow">↗</span></a>
   </div>
   <div class="section-head"><div><span class="topic">LEARNING ROADMAP</span><h2>🧭 Bản đồ ${n} bài học</h2><p class="mut">Chọn một bài để bắt đầu hoặc tiếp tục hành trình.</p></div><a class="btn sm" href="#/lessons">Xem toàn bộ bài học →</a></div>
-  ${C.topics.map((t,i)=>'<div class="topic">'+esc(t)+'</div><div class="map">'+C.lessons.filter(l=>l.topic===i).map(l=>'<a class="cell '+status(l.id)+'" href="#/lesson/'+l.id+'" title="'+esc(l.title)+' – '+ST[status(l.id)]+'">'+l.n+'</a>').join('')+'</div>').join('')}
+  ${C.topics.map((t,i)=>scopedLessons().some(l=>l.topic===i)?'<div class="topic">'+esc(t)+'</div><div class="map">'+scopedLessons().filter(l=>l.topic===i).map(l=>'<a class="cell '+status(l.id)+'" href="#/lesson/'+l.id+'" title="'+esc(l.title)+' – '+ST[status(l.id)]+'">'+l.n+'</a>').join('')+'</div>':'').join('')}
   <section class="bottom-banner"><span class="bottom-code">&lt;learn /&gt;</span><div><b>Mỗi ngày một bước tiến công nghệ</b><p>Học chủ động · Thực hành thường xuyên · Sáng tạo không giới hạn</p></div><a class="btn pri" href="#/practice">Thử thách bản thân →</a></section>`;
 }
 function lessons() {
@@ -111,14 +115,14 @@ function lessons() {
 }
 function lessonList() {
   const q = norm($('#lf').value), s = $('#sf').value;
-  $('#ll').innerHTML = C.topics.map((t, i) => { const r = C.lessons.filter(l => l.topic === i && (!s || status(l.id) === s) && norm(l.title + ' ' + l.id).includes(q)); return r.length ? `<div class="topic">${esc(t)}</div>` + r.map(l => `<a class="les" href="#/lesson/${l.id}"><span class="n">${l.n}</span><span class="t">${esc(l.title)}<br><span class="mut">${l.id} · ${l.tiet} tiết · ${qOf(l.id).length} câu hỏi nguồn</span></span>${chip(l.id)}</a>`).join('') : ''; }).join('') || '<p>Không có bài nào khớp. Hãy xóa bộ lọc.</p>';
+  $('#ll').innerHTML = C.topics.map((t, i) => { const r = scopedLessons().filter(l => l.topic === i && (!s || status(l.id) === s) && norm(l.title + ' ' + l.id).includes(q)); return r.length ? `<div class="topic">${esc(t)}</div>` + r.map(l => `<a class="les" href="#/lesson/${l.id}"><span class="n">${l.n}</span><span class="t">${esc(l.title)}<br><span class="mut">${l.id} · ${l.tiet} tiết · ${qOf(l.id).length} câu hỏi nguồn</span></span>${chip(l.id)}</a>`).join('') : ''; }).join('') || '<p>Không có bài nào khớp. Hãy xóa bộ lọc.</p>';
 }
 function lesson(id) {
-  const m = L(id); if (!m || !T.L[id]) return `<h1>Không tìm thấy bài</h1><p>Mã bài “${esc(id)}” không có trong danh mục. <a href="#/lessons">Về danh mục bài học</a>.</p>`;
+  const m = L(id); if(m&&!scopeHas(id)) return `<h1>Bài ngoài phạm vi định hướng</h1><p>Chọn định hướng phù hợp hoặc mở kho tham khảo để xem bài này. <a href="#/lessons">Về danh mục</a>.</p>`; if (!m || !T.L[id]) return `<h1>Không tìm thấy bài</h1><p>Mã bài “${esc(id)}” không có trong danh mục. <a href="#/lessons">Về danh mục bài học</a>.</p>`;
   const d = T.L[id], l = mk(id);
   // Merely viewing a cached lesson must not overwrite newer progress from another device.
   if (!l.o || S.last !== id) { if (!l.o) l.o = Date.now(); S.last = id; save(); } codes = [];
-  const i = m.n - 1, pv = C.lessons[i - 1], nx = C.lessons[i + 1], r = C.rel[id], nq = qOf(id).length;
+  const scoped=scopedLessons(), i = scoped.findIndex(l=>l.id===id), pv = scoped[i - 1], nx = scoped[i + 1], relation=C.rel[id], r={pre:relation.pre.filter(scopeHas),rel:relation.rel.filter(scopeHas)}, nq = qOf(id).length;
   const isGrade10 = C.grade === 10;
   const sectionTitles = isGrade10 ? { ...SECT, terms: 'Thuật ngữ, cú pháp và ví dụ', ex: 'Ví dụ và bài tập', steps: 'Thực hành và vận dụng', rem: 'Tổng kết và tự kiểm tra' } : SECT;
   const rl = (a, t) => a.length ? `<p><b>${t}:</b> ${a.map(lnk).join(' · ')}</p>` : '';
@@ -133,7 +137,7 @@ ${nq ? `<a class="btn" href="#/practice/${id}">Luyện tập bài này (${nq} c�
 
 /* ---------- luyện tập / kiểm tra ---------- */
 function practice(pre) {
-  const byL = C.lessons.map(l => ({ l, n: qOf(l.id).length }));
+  const byL = scopedLessons().map(l => ({ l, n: qOf(l.id).length }));
   const pending = pendingQuestions().length;
   return `<h1>Luyện tập và kiểm tra</h1><p>Ngân hàng hiện có <b>${QS().length}</b> câu đủ điều kiện kỹ thuật để tự luyện (chưa xác nhận duyệt chuyên môn toàn bộ): ${QS().filter(q => q.type === 'mcq').length} trắc nghiệm bốn lựa chọn, ${QS().filter(q => q.type === 'tf').length} đúng/sai (nhiều ý), ${(C.grade === 10 || C.grade === 11) ? QS().filter(q => q.type === 'short').length + ' trả lời ngắn, ' : ''}${QS().filter(q => q.type === 'essay').length} luyện tập/vận dụng. Bài chưa có câu hỏi đạt cổng kỹ thuật sẽ không chọn được; có thể học bài và ôn bằng thẻ ghi nhớ.</p>${pending ? `<p class="mut">Có ${pending} câu đang chờ giáo viên rà soát; hệ thống tạm thời không đưa các câu này vào luyện tập hoặc kiểm tra.</p>` : ''}
 <p class="mut">Mỗi lượt bắt đầu, hệ thống chọn câu hỏi ngẫu nhiên và ưu tiên câu chưa xuất hiện ở các lượt gần đây của cùng phạm vi. Khi đã dùng hết ngân hàng, hệ thống tự mở chu kỳ mới.</p>
@@ -225,20 +229,20 @@ function finish() {
 /* ---------- ôn tập ---------- */
 const MODES = { lesson: 'Theo từng bài', topic: 'Theo chủ đề', multi: 'Nhiều bài được chọn', all: 'Toàn bộ phạm vi', terms: 'Theo thuật ngữ', wrong: 'Các câu từng trả lời sai', flag: 'Nội dung đã đánh dấu cần ghi nhớ', random: 'Ngẫu nhiên nhanh', hk: 'Theo học kì (phạm vi kho tham khảo)' };
 function pool() {
-  const ids = C.lessons.map(l => l.id); let sel = ids;
+  const ids = scopedLessons().map(l => l.id); let sel = ids;
   const m = rv.mode, p = rv.p;
-  if (m === 'lesson') sel = [p || ids[0]]; else if (m === 'topic') sel = C.lessons.filter(l => l.topic === +(p || 0)).map(l => l.id);
+  if (m === 'lesson') sel = [ids.includes(p)?p:ids[0]]; else if (m === 'topic') sel = scopedLessons().filter(l => l.topic === +(p || 0)).map(l => l.id);
   else if (m === 'multi') sel = [...document.querySelectorAll('#rp input:checked')].map(x => x.value);
-  else if (m === 'flag') sel = ids.filter(i => ls(i).r); else if (m === 'hk') { const term = p || 'HK1'; const [a, b] = C.hk[term]; sel = C.lessons.filter(l => Array.isArray(l.semesters) ? l.semesters.includes(term) : l.n >= a && l.n <= b).map(l => l.id); }
+  else if (m === 'flag') sel = ids.filter(i => ls(i).r); else if (m === 'hk') { const term = p || 'HK1'; const [a, b] = C.hk[term]; sel = scopedLessons().filter(l => T.viewTrack && T.viewTrack!=='all' && l.periodsByTrack?.[T.viewTrack] ? l.periodsByTrack[T.viewTrack].some(p=>term==='HK1'?p<=36:p>36) : Array.isArray(l.semesters) ? l.semesters.includes(term) : l.n >= a && l.n <= b).map(l => l.id); }
   let cards = m === 'terms' ? termCards(sel) : cardsOf(sel), qs = QS().filter(q => sel.includes(q.lesson));
   if (m === 'wrong') { cards = []; qs = QS().filter(q => S.ans[q.id] && S.ans[q.id].ok === false); }
   if (m === 'random') { cards = shuf(cardsOf(ids)).slice(0, 10); qs = shuf(QS()).slice(0, 10); }
   return { cards, qs };
 }
 function review(pre) {
-  if (pre) { rv.mode = 'lesson'; rv.p = pre; }
+  if (pre && scopeHas(pre)) { rv.mode = 'lesson'; rv.p = pre; }
   const opt = (a, v) => a.map(([k, t]) => `<option value="${k}" ${String(v) === String(k) ? 'selected' : ''}>${esc(t)}</option>`).join('');
-  const par = rv.mode === 'lesson' ? `<select id="rpv">${opt(C.lessons.map(l => [l.id, l.title]), rv.p || C.lessons[0].id)}</select>` : rv.mode === 'topic' ? `<select id="rpv">${opt(C.topics.map((t, i) => [i, t]), rv.p || 0)}</select>` : rv.mode === 'hk' ? `<select id="rpv">${opt([['HK1', 'Học kì 1 (Bài ' + C.hk.HK1.join('–') + ')'], ['HK2', 'Học kì 2 (Bài ' + C.hk.HK2.join('–') + ')']], rv.p || 'HK1')}</select>` : rv.mode === 'multi' ? `<div class="pick" id="rp">${C.lessons.map(l => `<label><input type="checkbox" value="${l.id}"> ${l.n}. ${esc(l.title.replace(/^Bài \d+\.\s*/, ''))}</label>`).join('')}</div>` : '';
+  const par = rv.mode === 'lesson' ? `<select id="rpv">${opt(scopedLessons().map(l => [l.id, l.title]), rv.p || scopedLessons()[0].id)}</select>` : rv.mode === 'topic' ? `<select id="rpv">${opt(C.topics.map((t, i) => [i, t]).filter(([i])=>scopedLessons().some(l=>l.topic===i)), rv.p || 0)}</select>` : rv.mode === 'hk' ? `<select id="rpv">${opt([['HK1', 'Học kì 1 (Bài ' + C.hk.HK1.join('–') + ')'], ['HK2', 'Học kì 2 (Bài ' + C.hk.HK2.join('–') + ')']], rv.p || 'HK1')}</select>` : rv.mode === 'multi' ? `<div class="pick" id="rp">${scopedLessons().map(l => `<label><input type="checkbox" value="${l.id}"> ${l.n}. ${esc(l.title.replace(/^Bài \d+\.\s*/, ''))}</label>`).join('')}</div>` : '';
   return `<h1>Ôn tập kiến thức</h1><div class="card"><div class="row"><label>Chế độ ôn tập <select id="rm">${opt(Object.entries(MODES), rv.mode)}</select></label>${rv.mode === 'multi' ? '' : par}</div>${rv.mode === 'multi' ? par : ''}<div class="row" id="rb"></div></div>
 <p class="mut">Thẻ ghi nhớ gồm thuật ngữ và nội dung cần ghi nhớ của từng bài (lấy nguyên văn từ kho kiến thức). Câu hỏi ôn tập lấy từ ngân hàng câu hỏi nguồn; bài chưa có câu hỏi trong nguồn vẫn ôn được bằng thẻ.</p>`;
 }
@@ -256,9 +260,9 @@ function cardShow() {
 
 /* ---------- tiến độ, sao lưu ---------- */
 function progress() {
-  const rows = C.lessons.map(l => { const q = qOf(l.id).filter(gradable), a = q.filter(x => S.ans[x.id]), ok = a.filter(x => S.ans[x.id].ok); return `<tr><td>${l.n}</td><td>${lnk(l.id)}</td><td>${ST[status(l.id)]} (${pct(l.id)}%)</td><td>${q.length ? ok.length + '/' + a.length + ' đúng · ' + q.length + ' câu' : 'chưa có câu hỏi'}</td></tr>`; }).join('');
-  const last = S.last && L(S.last) ? ls(S.last).o : null;
-  return `<h1>Tiến độ học tập</h1><p class="mut">Học gần nhất: ${last ? lnk(S.last) + ' · ' + new Date(last).toLocaleString('vi-VN') : 'chưa có'}. ${storageUser ? 'Tiến độ bài học và lịch sử lượt luyện tập/kiểm tra đã hoàn tất có thể đồng bộ; câu trả lời chi tiết và thẻ ghi nhớ vẫn lưu cục bộ.' : 'Dữ liệu khách chỉ lưu trên thiết bị này. Đăng nhập để đồng bộ tiến độ của tài khoản.'}</p>
+  const rows = scopedLessons().map(l => { const q = qOf(l.id).filter(gradable), a = q.filter(x => S.ans[x.id]), ok = a.filter(x => S.ans[x.id].ok); return `<tr><td>${l.n}</td><td>${lnk(l.id)}</td><td>${ST[status(l.id)]} (${pct(l.id)}%)</td><td>${q.length ? ok.length + '/' + a.length + ' đúng · ' + q.length + ' câu' : 'chưa có câu hỏi'}</td></tr>`; }).join('');
+  const last = S.last && scopeHas(S.last) && L(S.last) ? ls(S.last).o : null;
+  return `<h1>Tiến độ học tập</h1>${scopeText()?'<p class="mut">'+esc(scopeText())+' Lịch sử lượt và tệp sao lưu/xóa áp dụng toàn khối, kể cả định hướng khác.</p>':''}<p class="mut">Học gần nhất: ${last ? lnk(S.last) + ' · ' + new Date(last).toLocaleString('vi-VN') : 'chưa có'}. ${storageUser ? 'Tiến độ bài học và lịch sử lượt luyện tập/kiểm tra đã hoàn tất có thể đồng bộ; câu trả lời chi tiết và thẻ ghi nhớ vẫn lưu cục bộ.' : 'Dữ liệu khách chỉ lưu trên thiết bị này. Đăng nhập để đồng bộ tiến độ của tài khoản.'}</p>
 <div class="row"><button class="btn pri" data-act="exp">Sao lưu tiến độ (JSON)</button><label class="btn">Khôi phục từ tệp<input type="file" id="imp" accept=".json,application/json" hidden></label><button class="btn" data-act="rst">Xóa toàn bộ dữ liệu học tập</button></div><p id="msg" class="mut" role="status"></p>
 <h2>Kết quả luyện tập và kiểm tra</h2>${S.hist.length ? '<table><tr><th>Thời điểm</th><th>Dạng</th><th>Phạm vi</th><th>Số câu chấm</th><th>Điểm /10</th></tr>' + S.hist.slice().reverse().map(h => `<tr><td>${new Date(h.t).toLocaleString('vi-VN')}</td><td>${h.type === 'practice' ? 'Luyện tập' : 'Kiểm tra'}</td><td>${esc(h.title)}</td><td>${esc(h.n)}</td><td>${esc(h.sc)}</td></tr>`).join('') + '</table>' : '<p>Chưa có bài kiểm tra nào. <a href="#/practice">Làm bài kiểm tra</a>.</p>'}
 <h2>Chi tiết từng bài</h2><table><tr><th>Bài</th><th>Tên bài</th><th>Trạng thái</th><th>Câu hỏi</th></tr>${rows}</table>`;
@@ -266,7 +270,7 @@ function progress() {
 function search(q) {
   const k = norm(q || '').trim(); if (!k) return '<h1>Tìm kiếm</h1><p>Nhập từ khóa vào ô tìm kiếm phía trên.</p>';
   const out = [];
-  C.lessons.forEach(l => { const d = T.L[l.id], tm = d.terms.filter(t => norm(t.t + ' ' + t.d).includes(k)), ti = norm(l.title).includes(k), tx = norm(d.txt), p = tx.indexOf(k); if (ti || tm.length || p >= 0) out.push({ l, tm, p, d, ti }); });
+  scopedLessons().forEach(l => { const d = T.L[l.id], tm = d.terms.filter(t => norm(t.t + ' ' + t.d).includes(k)), ti = norm(l.title).includes(k), tx = norm(d.txt), p = tx.indexOf(k); if (ti || tm.length || p >= 0) out.push({ l, tm, p, d, ti }); });
   return `<h1>Kết quả cho “${esc(q)}”</h1><p class="mut">${out.length} bài có nội dung khớp.</p>` + out.map(({ l, tm, p, d }) => `<div class="card"><h3>${lnk(l.id)}</h3>${tm.map(t => `<p><code>${esc(t.t)}</code>: ${inl(t.d)}</p>`).join('')}${p >= 0 ? `<p class="mut">…${esc(d.txt.slice(Math.max(0, p - 50), p + 90))}…</p>` : ''}</div>`).join('');
 }
 
@@ -288,7 +292,7 @@ document.addEventListener('click', e => {
   else if (a === 'flag') { const l = mk(id); l.r = !l.r; l.o = Date.now(); l.changed = 1; save(); route(); }
   else if (a === 'all' || a === 'none') document.querySelectorAll('#pk input:not(:disabled)').forEach(x => x.checked = a === 'all');
   else if (a === 'start') {
-    const ids = [...document.querySelectorAll('#pk input:checked:not(:disabled)')].map(x => x.value), ty = [...document.querySelectorAll('.ty:checked')].map(x => x.value), sh = $('#sh').checked;
+    const ids = [...document.querySelectorAll('#pk input:checked:not(:disabled)')].map(x => x.value).filter(scopeHas), ty = [...document.querySelectorAll('.ty:checked')].map(x => x.value), sh = $('#sh').checked;
     S.tfm = $('#tfm').checked ? 1 : 0; save();
     if (!ids.length) { alert('Hãy chọn ít nhất một bài có câu hỏi.'); return; }
     const l = QS().filter(q => ids.includes(q.lesson) && ty.includes(q.type));

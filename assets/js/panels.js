@@ -53,9 +53,10 @@
     const app = document.querySelector('#app');
     if (!app || !window.T || !window.T.cat) return;
     const path = location.hash || '#/';
+    const track=window.T.viewTrack;const displayLessons=track && track!=='all'?window.T.cat.lessons.filter(l=>l.tracks?.includes(track)):window.T.cat.lessons;const displayTopics=new Set(displayLessons.map(l=>l.topic)).size;
     if (path.startsWith('#/lesson/')) {
       const id = path.split('/')[2], lesson = window.T.cat.lessons.find(x=>x.id===id);
-      if (!lesson || app.querySelector('.learning-panel.lesson-panel')) return;
+      if (!lesson || (window.T.viewTrack && window.T.viewTrack!=='all' && !lesson.tracks?.includes(window.T.viewTrack)) || app.querySelector('.learning-panel.lesson-panel')) return;
       const grade = Number(window.T.cat.grade || 12);
       const t = grade === 12
         ? (lessonThemes[lesson.n] || ['✦','LESSON','Cùng khám phá kiến thức và thực hành Tin học 12'])
@@ -70,7 +71,7 @@
       if (app.querySelector('.learning-panel.topic-panel')) return;
       const node = app.querySelector('h1');
       if (!node) return;
-      node.insertAdjacentHTML('beforebegin', panel({kind:'topic-panel',title:'Bản đồ tri thức '+window.T.cat.courseTitle,desc:window.T.cat.lessons.length+' bài học · '+window.T.cat.topics.length+' chủ đề · Học có lộ trình, thực hành có mục tiêu, theo dõi tiến bộ của chính mình.',icon:'🧭',mark:'LEARNING ROADMAP',theme:['#101b4c','#315cf5','#48d8e8'],meta:[window.T.cat.topics.length+' CHỦ ĐỀ',window.T.cat.lessons.length+' BÀI HỌC','HỌC TẬP SỐ']}));
+      node.insertAdjacentHTML('beforebegin', panel({kind:'topic-panel',title:'Bản đồ tri thức '+window.T.cat.courseTitle,desc:displayLessons.length+' bài học · '+displayTopics+' chủ đề · Học có lộ trình, thực hành có mục tiêu, theo dõi tiến bộ của chính mình.',icon:'🧭',mark:'LEARNING ROADMAP',theme:['#101b4c','#315cf5','#48d8e8'],meta:[displayTopics+' CHỦ ĐỀ',displayLessons.length+' BÀI HỌC','HỌC TẬP SỐ']}));
       return;
     }
     if (path.startsWith('#/practice') && app.querySelector('#pk')) {

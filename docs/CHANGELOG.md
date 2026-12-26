@@ -1,3 +1,11 @@
+# Giai đoạn 3 — 26/12/2026
+
+- Đủ 560 MCQ nháp nguyên bản theo 28 bài Tin12 và 4:3:2:1; không phát hành/không gán duyệt thật. Công cụ thẩm định file HTML, biên bản có SHA-256, CLI staging an toàn.
+- Chọn ICT hoặc CS tại lớp 10: learner, bài tiếp theo, luyện/ôn, tìm kiếm, tiến độ; lọc PPCT/ma trận và học offline theo định hướng. Giữ storage toàn khối.
+- Sửa diễn giải HTML/CSS B12/14/16/17, điều chỉnh nguồn và chặn legacy tái xuất hiện; hash nguồn không phụ thuộc đường dẫn tuyệt đối.
+- Kiểm thử RLS/grant SQL thực trên PostgreSQL WASM cô lập, hai lớp, hai GV, hai HS giả với auth.uid shim; không JWT, không Supabase production.
+- Hai CI GĐ2 đã xanh, deploy skipped; bổ sung các kiểm thử GĐ3. Không merge hoặc deploy thật.
+
 # Giai đoạn 2 — 26/12/2026
 
 - Đối chiếu PPCT 4 hướng/khối có nguồn; catalog chủ đề, tiết/học kỳ, trang tra cứu.

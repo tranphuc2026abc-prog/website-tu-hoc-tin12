@@ -17,7 +17,7 @@
       const row=document.createElement('article');row.className='curr-row';
       const n=document.createElement('span');n.className='curr-n';n.textContent='Bài '+l.n;
       const block=document.createElement('div');
-      const a=document.createElement('a');a.href='course.html?grade='+grade.value+'#/lesson/'+encodeURIComponent(l.id);a.textContent=l.title.replace(/^Bài \d+\.\s*/,'');
+      const a=document.createElement('a');a.href='course.html?grade='+grade.value+(grade.value==='10'?'&track='+track.value:'')+'#/lesson/'+encodeURIComponent(l.id);a.textContent=l.title.replace(/^Bài \d+\.\s*/,'');
       const small=document.createElement('small');small.textContent=cat.topics[l.topic];block.append(a,small);
       const ps=document.createElement('span');ps.className='curr-period';ps.textContent='Tiết '+t.periods[l.id].filter(included).join(', ');
       row.append(n,block,ps);list.append(row);
@@ -34,6 +34,7 @@
       const next=JSON.parse(match[1]);if(!next.curriculum?.tracks)throw Error('missing PPCT');
       if(token!==generation)return;cat=next;
       for(const t of Object.keys(cat.curriculum.tracks)){const opt=document.createElement('option');opt.value=t;opt.textContent=label[t];track.append(opt);}
+      const requested=new URLSearchParams(location.search).get('track');if(grade.value==='10' && cat.curriculum.tracks[requested])track.value=requested;
       render();
     }catch(e){if(token===generation) status.textContent='Không tải được PPCT. Hãy mở bằng website hoặc máy chủ HTTP và kiểm tra kết nối.';}
   }

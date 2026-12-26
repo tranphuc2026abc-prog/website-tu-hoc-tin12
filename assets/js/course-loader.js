@@ -8,21 +8,32 @@ document.title = 'Tự học Tin học ' + grade;
 const load = src => new Promise((resolve,reject) => { const s=document.createElement('script'); s.src=src; s.onload=resolve; s.onerror=()=>reject(new Error(src)); document.head.append(s); });
 (async () => {
  try {
-   await load(grade === '12' ? 'data/catalog.js?v=20261226-pks-dl-phase2' : 'data/catalog-' + grade + '.js?v=20261226-pks-dl-phase2');
+   await load(grade === '12' ? 'data/catalog.js?v=20261226-pks-dl-phase3' : 'data/catalog-' + grade + '.js?v=20261226-pks-dl-phase3');
    const T = window.T;
    if (!T || !T.cat) throw new Error('catalog');
    T.cat.grade = Number(grade);
    T.cat.courseTitle = 'Tin học ' + grade;
    document.getElementById('course-name').textContent = 'TIN HỌC ' + grade;
    document.title = 'Tự học Tin học ' + grade;
-   for(const [id,page] of [['pks-curriculum-link','curriculum.html'],['pks-matrix-link','matrix.html']]) { const link=document.getElementById(id); if(link) link.href=page+'?grade='+grade; }
-   await load('assets/js/app.js?v=20261226-pks-dl-phase2');
-   await load('assets/js/panels.js?v=20261226-pks-dl-phase2');
+   const track = grade==='10' && ['ICT','CS'].includes(params.get('track')) && T.cat.curriculum?.tracks?.[params.get('track')] ? params.get('track') : 'all';
+   T.viewTrack=track;
+   const trackControl=document.getElementById('pks-track-control'), trackSelect=document.getElementById('pks-track');
+   if(grade==='10' && T.cat.curriculum?.tracks?.ICT && T.cat.curriculum?.tracks?.CS && trackControl && trackSelect){
+     trackControl.hidden=false;trackSelect.value=track;
+     trackSelect.addEventListener('change',()=>{
+       const chosen=trackSelect.value;
+       if(document.querySelector('#app [data-question-id]') && !confirm('Đổi định hướng sẽ thoát lượt luyện tập hiện tại. Tiếp tục?')){trackSelect.value=track;return;}
+       location.href='course.html?grade=10'+(chosen==='all'?'':'&track='+chosen)+'#/';
+     });
+   }
+   for(const [id,page] of [['pks-curriculum-link','curriculum.html'],['pks-matrix-link','matrix.html']]) { const link=document.getElementById(id); if(link) link.href=page+'?grade='+grade+(track==='all'?'':'&track='+track); }
+   await load('assets/js/app.js?v=20261226-pks-dl-phase3');
+   await load('assets/js/panels.js?v=20261226-pks-dl-phase3');
    if(navigator.onLine !== false) {
      try {
        await load('assets/js/supabase-config.js');
-       await load('assets/js/supabase-cloud.js?v=20261226-pks-dl-phase2');
-       await load('assets/js/teacher-dashboard.js?v=20261226-pks-dl-phase2');
+       await load('assets/js/supabase-cloud.js?v=20261226-pks-dl-phase3');
+       await load('assets/js/teacher-dashboard.js?v=20261226-pks-dl-phase3');
      } catch(error) { console.warn('Chức năng trực tuyến chưa tải được; học liệu cục bộ vẫn khả dụng.',error); }
    }
  } catch (error) {
