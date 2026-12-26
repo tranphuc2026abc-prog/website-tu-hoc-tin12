@@ -14,3 +14,13 @@ Minh chứng: python -B tests/test_review_receipt.py PASS 5/5; node tests/test_r
 ## Quy mô nháp đã xác minh
 
 PILOT 54 + PART_A 168 + PART_B 162 + PART_C 176 = **560 câu**. Mỗi bài 20: 8 NB, 6 TH, 4 VD, 2 VDC. Tổng 224/168/112/56. Test full bank 4/4 PASS: ID, quota, stem độc nhất, đáp án/options, digest, nguồn trong lesson, không xuất hiện public bank. Đây là mức độ đề xuất, chưa xác nhận độ khó/độ phân biệt hoặc độ tương đương. Còn 84 TF/tự luận nháp GĐ1 riêng.
+
+## G4 bổ sung — 84 câu đúng/sai và tự luận
+
+Dùng `docs/tools/review-non-mcq.html` (offline, không gửi dữ liệu ra ngoài) và nạp `TIN12_DRAFT_REPLACEMENTS.json`. Gồm 28 câu đúng/sai × 4 ý, 56 tự luận. Với mỗi câu, giáo viên phải đối chiếu nội dung và nguồn, khai báo yêu cầu cần đạt cụ thể; với đúng/sai chọn mức nhận thức **từng ý**, với tự luận chọn mức và ít nhất hai tiêu chí chấm (điểm bội số 0,25, tổng không vượt 10). Gợi ý đáp án không phải rubric. Chưa xác định trọng số đề chính thức; giáo viên cần điều chỉnh theo ma trận đã duyệt. Không duyệt hàng loạt. Biên bản schema 2 riêng cho đúng/sai và tự luận, digest bao phủ nội dung, lời giải, gợi ý, nguồn và metadata bản nháp. Không phải chữ ký số; phải kiểm tra người duyệt, thẩm quyền và biên bản.
+
+```sh
+python scripts/prepare_reviewed_non_mcq.py --draft docs/audit/TIN12_DRAFT_REPLACEMENTS.json --receipt review.json --out review-staging/non-mcq.json
+```
+
+Script kiểm tra digest và metadata, chỉ tạo tệp staging, không cho ghi vào dữ liệu website. Tất cả 84 bản nháp vẫn `needs-review`; không cộng vào ngân hàng chính thức. Test tự động dùng dữ liệu thẩm định giả, không phải duyệt thật.

@@ -20,6 +20,10 @@ values ('TEST-10-ICT',10,'ICT'), ('TEST-10-CS',10,'CS');
 
 Dùng URL và anon/publishable key staging trong bản chạy cục bộ, không ghi service role key trong frontend/commit. Không sửa `supabase-config.js` production ở PR này. Kiểm tra 2 tài khoản giáo viên, 3 học sinh, đổi phiên, truy cập chéo lớp, giao sai định hướng, thời điểm nộp, hủy, thu hồi quyền, hết phiên JWT, kết nối mạng gián đoạn. Nếu không có migration hoặc chưa cấu hình lớp, UI hiển thị trạng thái và không cho giao bài. Nếu triển khai thật cần sao lưu, phê duyệt schema và chính sách bảo lưu dữ liệu; rollback frontend không xóa bảng/lịch sử.
 
+## Bảng tiến độ theo định hướng
+
+Dashboard giáo viên dùng cấu hình lớp để chọn đúng danh mục bài ICT/CS; lớp đã truy vấn cấu hình nhưng chưa được khai báo không tính phần trăm. Nếu migration chưa có hoặc chưa truy vấn được, dashboard giữ toàn kho theo khối để tham khảo và ghi rõ, không đánh đồng với PPCT. Điểm gần nhất vẫn là dữ liệu tự gửi theo khối, chưa có metadata định hướng của lần làm bài. CSV có cột định hướng/phạm vi.
+
 ## Kiểm thử
 
 `tests/test_assignments_rls.cjs`: PostgreSQL PGlite thật với claim giả lập, đúng 119 bản ghi so với catalog, kiểm thử anon, quyền giáo viên, FK lớp/định hướng, thời hạn, quyền học sinh, chống giả mạo thời điểm/chủ sở hữu, chống ghi đè/nộp trùng, hủy và thu hồi quyền. Không phải kiểm thử PostgREST/JWT thật.

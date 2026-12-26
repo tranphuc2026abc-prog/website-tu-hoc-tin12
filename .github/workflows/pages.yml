@@ -80,6 +80,7 @@ jobs:
           python -B tests/test_mc_full_draft_bank.py
           python -B tests/test_lesson_corrections.py
           python -B tests/test_review_receipt.py
+          python -B tests/test_non_mcq_review.py
           node --test tests/test_rls_engine.cjs
           node --test tests/test_assignments_rls.cjs
           python -B tests/test_curriculum.py
@@ -98,6 +99,7 @@ jobs:
           node tests/test_track_e2e.js
           node tests/test_assignments_e2e.js
           node tests/test_review_e2e.js
+          node tests/test_non_mcq_review_e2e.js
           node tests/test_lab_e2e.js
 
       - name: Validate graduation PDFs and browser flow

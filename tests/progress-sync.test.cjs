@@ -89,6 +89,14 @@ test('dashboard uses actual 34/31/28 catalogs; unique in-scope lessons only',()=
  assert.equal(a.summarize({id:'x',class_name:'Chưa rõ'},[],[],scopes).pct,null);
  assert.equal(a.classGrade('Khối 11A'),11);
 });
+test('teacher progress uses explicit class track and excludes out-of-track lessons',()=>{
+ const a=expose(context(),'teacher-dashboard.js',['summarize']);
+ const scopes=new Map([[10,new Set(['ICT10_B01','ICT10_B03','ICT10_B12'])],['10:ICT',new Set(['ICT10_B01','ICT10_B12'])],['10:CS',new Set(['ICT10_B01','ICT10_B03'])]]);
+ const student={id:'alice',class_name:'Lop khong suy dien'};const rows=[{user_id:'alice',lesson_id:'ICT10_B03',status:'done'},{user_id:'alice',lesson_id:'ICT10_B01',status:'done'}];
+ const ict=a.summarize(student,rows,[],scopes,new Map([[student.class_name,{grade:10,track:'ICT'}]]));assert.equal(ict.total,2);assert.equal(ict.done,1);assert.equal(ict.pct,50);
+ const cs=a.summarize(student,rows,[],scopes,new Map([[student.class_name,{grade:10,track:'CS'}]]));assert.equal(cs.total,2);assert.equal(cs.done,2);assert.equal(cs.pct,100);
+ assert.equal(a.summarize({id:'alice',class_name:'10A'},rows,[],scopes,new Map()).pct,null);
+});
 test('CSV export neutralizes formula injection and quotes values',()=>{
  const a=expose(context(),'teacher-dashboard.js',['csvCell']);
  for(const x of ['=1+1',' +cmd','-2','@SUM(1)','\tname','\rname','\nname'])assert.match(a.csvCell(x),/^"'/);
