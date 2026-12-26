@@ -64,8 +64,9 @@ jobs:
 
       - name: Install Playwright
         run: |
-          npm install --no-save playwright
+          npm install --no-save playwright pyodide@0.26.4 sql.js@1.11.0
           npx playwright install --with-deps chromium
+          node scripts/build_lab_runtime.cjs
 
       - name: Run browser end-to-end tests over HTTP
         env:
@@ -75,8 +76,20 @@ jobs:
       - name: Run PKS content, progress and account security regression tests
         run: |
           python -B tests/test_question_quality.py
+          python -B tests/test_curriculum.py
+          python -B tests/test_offline_manifest.py
+          node --test tests/test_matrix_core.js
+          node --test tests/offline-core.test.cjs
           node --test tests/progress-sync.test.cjs
           node --test tests/create-student-account.test.mjs
+
+      - name: Verify matrix generator and lab in browser
+        env:
+          PW: ${{ github.workspace }}/node_modules/playwright
+        run: |
+          node tests/test_matrix_e2e.js
+          node tests/test_curriculum_e2e.js
+          node tests/test_lab_e2e.js
 
       - name: Validate graduation PDFs and browser flow
         env:
@@ -93,6 +106,11 @@ jobs:
 
       - name: Stage public website files
         run: bash scripts/package_pages.sh _site
+
+      - name: Test offline packs from the staged website
+        env:
+          PW: ${{ github.workspace }}/node_modules/playwright
+        run: node tests/offline-e2e.js _site
 
       - name: Prepare GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3

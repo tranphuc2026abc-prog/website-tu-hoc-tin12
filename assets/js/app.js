@@ -46,6 +46,7 @@ const mk = id => S.les[id] || (S.les[id] = { s: [0, 0, 0, 0, 0, 0, 0] });
 const status = id => { const l = ls(id); return l.d ? 'done' : (l.o || (l.s || []).some(Boolean)) ? 'doing' : 'todo'; };
 const pct = id => { const l = ls(id); return l.d ? 100 : Math.round((l.s || []).filter(Boolean).length / 7 * 100); };
 const ST = { todo: 'Chưa học', doing: 'Đang học', done: 'Đã hoàn thành' };
+// st=ok reflects technical usability, not human curriculum approval.
 const isApprovedQuestion = q => q && q.st === 'ok';
 const allQuestions = () => C.qfiles.flatMap(i => T.Q[i] || []);
 const QS = () => allQuestions().filter(isApprovedQuestion);
@@ -126,7 +127,7 @@ function lesson(id) {
 ${KEYS.map((k, j) => `<section class="sheet ${k}" id="s-${k}"><h2>${j + 1}. ${esc(C.grade === 11 && k === 'steps' ? 'Nội dung học tập chi tiết' : sectionTitles[k])}</h2>${d.sec[k].map(blk).join('')}<label class="chk"><input type="checkbox" data-act="sec" data-j="${j}" ${l.s[j] ? 'checked' : ''}> Đã nắm phần này</label></section>`).join('')}
 ${!r.pre.length && !r.rel.length ? '' : `<div class="card"><h3>Kiến thức liên quan</h3>${r.pre.length ? `<a class="btn" href="#/lesson/${r.pre[r.pre.length - 1]}">Ôn lại kiến thức nền</a>` : ''}${rl(r.pre, 'Cần học trước')}${rl(r.rel, 'Bài có nội dung liên quan')}</div>`}
 <div class="row"><button class="btn pri" data-act="done">${l.d ? 'Bỏ đánh dấu đã học' : 'Đánh dấu đã học'}</button><button class="btn" data-act="flag">${l.r ? 'Bỏ đánh dấu cần ôn lại' : 'Đánh dấu cần ôn lại'}</button>
-${nq ? `<a class="btn" href="#/practice/${id}">Luyện tập bài này (${nq} câu)</a>` : '<span class="mut">Nguồn chưa có câu hỏi cho bài này – hãy ôn bằng thẻ ghi nhớ.</span>'}<a class="btn" href="#/review/${id}">Ôn bằng thẻ ghi nhớ</a></div>
+${nq ? `<a class="btn" href="#/practice/${id}">Luyện tập bài này (${nq} câu)</a>` : '<span class="mut">Chưa có câu hỏi đủ điều kiện kỹ thuật cho bài này – hãy ôn bằng thẻ ghi nhớ.</span>'}<a class="btn" href="#/review/${id}">Ôn bằng thẻ ghi nhớ</a></div>
 <div class="row">${pv ? `<a class="btn" href="#/lesson/${pv.id}">← ${esc(pv.title)}</a>` : ''}<a class="btn" href="#/lessons">Danh mục</a>${nx ? `<a class="btn" href="#/lesson/${nx.id}">${esc(nx.title)} →</a>` : ''}</div>`;
 }
 
@@ -134,9 +135,9 @@ ${nq ? `<a class="btn" href="#/practice/${id}">Luyện tập bài này (${nq} c�
 function practice(pre) {
   const byL = C.lessons.map(l => ({ l, n: qOf(l.id).length }));
   const pending = pendingQuestions().length;
-  return `<h1>Luyện tập và kiểm tra</h1><p>Ngân hàng hiện có <b>${QS().length}</b> câu đã duyệt: ${QS().filter(q => q.type === 'mcq').length} trắc nghiệm bốn lựa chọn, ${QS().filter(q => q.type === 'tf').length} đúng/sai (nhiều ý), ${(C.grade === 10 || C.grade === 11) ? QS().filter(q => q.type === 'short').length + ' trả lời ngắn, ' : ''}${QS().filter(q => q.type === 'essay').length} luyện tập/vận dụng. Bài nào chưa có câu hỏi trong nguồn sẽ không chọn được.</p>${pending ? `<p class="mut">Có ${pending} câu đang chờ giáo viên rà soát; hệ thống tạm thời không đưa các câu này vào luyện tập hoặc kiểm tra.</p>` : ''}
+  return `<h1>Luyện tập và kiểm tra</h1><p>Ngân hàng hiện có <b>${QS().length}</b> câu đủ điều kiện kỹ thuật để tự luyện (chưa xác nhận duyệt chuyên môn toàn bộ): ${QS().filter(q => q.type === 'mcq').length} trắc nghiệm bốn lựa chọn, ${QS().filter(q => q.type === 'tf').length} đúng/sai (nhiều ý), ${(C.grade === 10 || C.grade === 11) ? QS().filter(q => q.type === 'short').length + ' trả lời ngắn, ' : ''}${QS().filter(q => q.type === 'essay').length} luyện tập/vận dụng. Bài chưa có câu hỏi đạt cổng kỹ thuật sẽ không chọn được; có thể học bài và ôn bằng thẻ ghi nhớ.</p>${pending ? `<p class="mut">Có ${pending} câu đang chờ giáo viên rà soát; hệ thống tạm thời không đưa các câu này vào luyện tập hoặc kiểm tra.</p>` : ''}
 <p class="mut">Mỗi lượt bắt đầu, hệ thống chọn câu hỏi ngẫu nhiên và ưu tiên câu chưa xuất hiện ở các lượt gần đây của cùng phạm vi. Khi đã dùng hết ngân hàng, hệ thống tự mở chu kỳ mới.</p>
-<div class="card"><h3>1. Chọn bài</h3><div class="row"><button class="btn sm" data-act="all">Chọn tất cả</button><button class="btn sm" data-act="none">Bỏ chọn</button></div><div class="pick" id="pk">${byL.map(({ l, n }) => `<label><input type="checkbox" value="${l.id}" ${n ? '' : 'disabled'} ${pre === l.id ? 'checked' : ''}> ${l.n}. ${esc(l.title.replace(/^Bài \d+\.\s*/, ''))} <span class="mut">(${n})</span></label>`).join('')}</div></div>
+<div class="card"><h3>1. Chọn bài</h3><div class="row"><button class="btn sm" data-act="all">Chọn tất cả</button><button class="btn sm" data-act="none">Bỏ chọn</button></div><div class="pick" id="pk">${byL.map(({ l, n }) => `<label><input type="checkbox" value="${l.id}" ${n ? '' : 'disabled'} ${n && pre === l.id ? 'checked' : ''}> ${l.n}. ${esc(l.title.replace(/^Bài \d+\.\s*/, ''))} <span class="mut">(${n})</span></label>`).join('')}</div></div>
 <div class="card"><h3>2. Dạng câu hỏi và cách làm</h3><div class="row">${[['mcq', 'Trắc nghiệm 4 lựa chọn'], ['tf', 'Đúng/Sai'], ...((C.grade === 10 || C.grade === 11) ? [['short', 'Trả lời ngắn (tự đánh giá)']] : []), ['essay', 'Luyện tập / Vận dụng']].map(([k, v]) => `<label><input type="checkbox" class="ty" value="${k}" checked> ${v}</label>`).join('')}</div>
 <p class="mut">Mỗi lượt lấy tối đa 10 câu ngẫu nhiên từ các bài và dạng đã chọn; nếu ngân hàng phù hợp có ít hơn 10 câu, hệ thống dùng tất cả câu phù hợp.</p><div class="row"><label><input type="checkbox" id="sh" checked> Trộn thứ tự câu và phương án</label></div>
 <div class="row"><label><input type="radio" name="md" value="p" checked> Luyện tập: có đáp án ngay sau mỗi câu</label><label><input type="radio" name="md" value="e"> Kiểm tra: chấm khi nộp bài</label></div>
@@ -222,13 +223,13 @@ function finish() {
 }
 
 /* ---------- ôn tập ---------- */
-const MODES = { lesson: 'Theo từng bài', topic: 'Theo chủ đề', multi: 'Nhiều bài được chọn', all: 'Toàn bộ phạm vi', terms: 'Theo thuật ngữ', wrong: 'Các câu từng trả lời sai', flag: 'Nội dung đã đánh dấu cần ghi nhớ', random: 'Ngẫu nhiên nhanh', hk: 'Theo học kì (theo BAO_CAO_KIEM_KE.md)' };
+const MODES = { lesson: 'Theo từng bài', topic: 'Theo chủ đề', multi: 'Nhiều bài được chọn', all: 'Toàn bộ phạm vi', terms: 'Theo thuật ngữ', wrong: 'Các câu từng trả lời sai', flag: 'Nội dung đã đánh dấu cần ghi nhớ', random: 'Ngẫu nhiên nhanh', hk: 'Theo học kì (phạm vi kho tham khảo)' };
 function pool() {
   const ids = C.lessons.map(l => l.id); let sel = ids;
   const m = rv.mode, p = rv.p;
   if (m === 'lesson') sel = [p || ids[0]]; else if (m === 'topic') sel = C.lessons.filter(l => l.topic === +(p || 0)).map(l => l.id);
   else if (m === 'multi') sel = [...document.querySelectorAll('#rp input:checked')].map(x => x.value);
-  else if (m === 'flag') sel = ids.filter(i => ls(i).r); else if (m === 'hk') { const [a, b] = C.hk[p || 'HK1']; sel = C.lessons.filter(l => l.n >= a && l.n <= b).map(l => l.id); }
+  else if (m === 'flag') sel = ids.filter(i => ls(i).r); else if (m === 'hk') { const term = p || 'HK1'; const [a, b] = C.hk[term]; sel = C.lessons.filter(l => Array.isArray(l.semesters) ? l.semesters.includes(term) : l.n >= a && l.n <= b).map(l => l.id); }
   let cards = m === 'terms' ? termCards(sel) : cardsOf(sel), qs = QS().filter(q => sel.includes(q.lesson));
   if (m === 'wrong') { cards = []; qs = QS().filter(q => S.ans[q.id] && S.ans[q.id].ok === false); }
   if (m === 'random') { cards = shuf(cardsOf(ids)).slice(0, 10); qs = shuf(QS()).slice(0, 10); }
@@ -287,7 +288,7 @@ document.addEventListener('click', e => {
   else if (a === 'flag') { const l = mk(id); l.r = !l.r; l.o = Date.now(); l.changed = 1; save(); route(); }
   else if (a === 'all' || a === 'none') document.querySelectorAll('#pk input:not(:disabled)').forEach(x => x.checked = a === 'all');
   else if (a === 'start') {
-    const ids = [...document.querySelectorAll('#pk input:checked')].map(x => x.value), ty = [...document.querySelectorAll('.ty:checked')].map(x => x.value), sh = $('#sh').checked;
+    const ids = [...document.querySelectorAll('#pk input:checked:not(:disabled)')].map(x => x.value), ty = [...document.querySelectorAll('.ty:checked')].map(x => x.value), sh = $('#sh').checked;
     S.tfm = $('#tfm').checked ? 1 : 0; save();
     if (!ids.length) { alert('Hãy chọn ít nhất một bài có câu hỏi.'); return; }
     const l = QS().filter(q => ids.includes(q.lesson) && ty.includes(q.type));

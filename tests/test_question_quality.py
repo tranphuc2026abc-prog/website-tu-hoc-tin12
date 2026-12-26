@@ -16,6 +16,26 @@ class QuestionQualityTests(unittest.TestCase):
              "opts": [{"x": "Phương án nhiễu 1"}]}
         self.assertEqual(placeholder_reason(q), "mcq-template")
 
+    def test_supplement_mcq_template_and_legitimate_question(self):
+        synthetic = {"type": "mcq", "q": "Câu hỏi 1 bổ sung (Nhận biết): Nội dung trắc nghiệm 4 lựa chọn chuẩn hóa về HTML.",
+                     "opts": [{"x": "Phương án A đúng chuẩn kiến thức cho câu 1"}, {"x": "Phương án B nhiễu 2"}]}
+        self.assertEqual(placeholder_reason(synthetic), "mcq-supplement-template")
+        legitimate = {"type": "mcq", "q": "Câu hỏi 1 bổ sung (Nhận biết): Nội dung trắc nghiệm 4 lựa chọn chuẩn hóa về HTML.",
+                      "opts": [{"x": "Thẻ p"}, {"x": "Thẻ h1"}]}
+        self.assertIsNone(placeholder_reason(legitimate))
+
+    def test_empty_bank_is_valid(self):
+        # An intentionally empty generated bank is safe, unlike a missing or stale file.
+        with tempfile.TemporaryDirectory() as temp:
+            data = Path(temp)
+            (data / "questions").mkdir()
+            for grade, count in ((10, 34), (11, 31), (12, 28)):
+                for n in range(1, count + 1):
+                    lid = f"ICT{grade}_B{n:02d}"
+                    path = data / "questions" / f"{lid}.js"
+                    path.write_text(f'(window.T=window.T||{{L:{{}},Q:{{}}}}).Q["{lid}"]=[];', encoding="utf-8")
+            self.assertEqual(validate_question_bank(data), {"files": 93, "questions": 0})
+
     def test_known_tf_template(self):
         q = {"type": "tf", "q": "Xét tính Đúng/Sai của các mệnh đề liên quan đến bài 1: AI:",
              "sts": [{"x": "Mệnh đề a mô tả chính xác về nguyên lý của AI.",

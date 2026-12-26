@@ -1,6 +1,6 @@
 # Tự học Tin học THPT
 
-Website hỗ trợ học Tin học cho học sinh THPT khối 10, 11 và 12. Nhánh PKS-DL giai đoạn 1 có 93 bài học và 2.746 câu hỏi thuộc bốn dạng trắc nghiệm, đúng/sai, trả lời ngắn và tự luận. Học sinh có thể đọc bài, ôn tập, luyện câu hỏi và theo dõi tiến độ lưu trong trình duyệt. Nội dung học tập chính nằm trong các tệp tĩnh; một số mã đăng nhập/đồng bộ Supabase cũng đang có trong repository nên cần Internet khi dùng chức năng đó.
+Website hỗ trợ học Tin học cho học sinh THPT khối 10, 11 và 12. Nhánh PKS-DL giai đoạn 2 có 93 bài học và 2.186 câu hỏi thuộc bốn dạng trắc nghiệm, đúng/sai, trả lời ngắn và tự luận. Học sinh có thể đọc bài, ôn tập, luyện câu hỏi và theo dõi tiến độ lưu trong trình duyệt. Nội dung học tập chính nằm trong các tệp tĩnh; một số mã đăng nhập/đồng bộ Supabase cũng đang có trong repository nên cần Internet khi dùng chức năng đó.
 
 **Bản demo:** [Tự học Tin học THPT](https://tranphuc2026abc-prog.github.io/website-tu-hoc-tin12/)
 
@@ -10,14 +10,18 @@ Website hỗ trợ học Tin học cho học sinh THPT khối 10, 11 và 12. Nh�
 |---|---:|---:|---:|---:|---:|---:|
 | 10 | 34 | 720 | 165 | 114 | 118 | 1.117 |
 | 11 | 31 | 620 | 155 | 157 | 94 | 1.026 |
-| 12 | 28 | 595 | 5 | 0 | 3 | 603 |
-| **Tổng** | **93** | **1.935** | **325** | **271** | **215** | **2.746** |
+| 12 | 28 | 35 | 5 | 0 | 3 | 43 |
+| **Tổng** | **93** | **1.375** | **325** | **271** | **215** | **2.186** |
 
-Tổng số trên là câu hỏi luyện tập theo bài ở nhánh giai đoạn 1. Đã cách ly 84 câu mẫu Tin 12 (28 nhóm Đ/S, 56 tự luận), giữ nguyên nguồn. Các câu còn lại chưa được coi là đã duyệt chuyên môn chỉ vì trạng thái kỹ thuật ok. Website sản xuất chỉ thay đổi sau CI và phát hành. Kho thi thử tốt nghiệp có 96 mã đề với dữ liệu chấm điểm riêng.
+Tổng số trên là câu hỏi luyện tập theo bài ở nhánh giai đoạn 2. Đã cách ly 644 câu mẫu Tin 12 (560 trắc nghiệm bổ sung, 28 nhóm Đ/S, 56 tự luận), giữ nguyên nguồn. Còn 43 câu trong 10 bài Tin 12; 18 bài chưa có câu khả dụng. Đây là thiếu hụt nghiêm trọng cần biên soạn lại và duyệt chuyên môn, không được tính câu mẫu vào quy mô học liệu. Các câu còn lại chưa được coi là đã duyệt chuyên môn chỉ vì trạng thái kỹ thuật ok. Website sản xuất chỉ thay đổi sau CI và phát hành. Kho thi thử tốt nghiệp có 96 mã đề với dữ liệu chấm điểm riêng.
 
 ## Tính năng
 
 - Chọn khối học, xem bản đồ và danh sách bài theo chủ đề.
+- Tra cứu PPCT 2026–2027 (Tin 10 CS/ICT, Tin 11–12 ICT), lọc học kỳ; bản đối chiếu chờ tổ xác nhận.
+- Phòng thực hành HTML/CSS, Python và SQL bằng runtime tự phục vụ, không nối vào cơ sở dữ liệu thật.
+- Tạo đề nháp theo ma trận loại câu/mức độ; chỉ chọn đủ đúng nhóm, báo thiếu thay vì tự bịa mức độ.
+- Lưu học liệu công khai theo khối để học ngoại tuyến khi đồng ý tải; không lưu dữ liệu cloud, đề tốt nghiệp hay lab trong gói ngoại tuyến.
 - Đọc nội dung bài học, tìm kiếm bài và thuật ngữ.
 - Ôn bằng thẻ ghi nhớ hoặc câu hỏi theo bài, chủ đề, nhiều bài, toàn bộ phạm vi, thuật ngữ, câu từng làm sai, nội dung đã đánh dấu, lượt ngẫu nhiên hoặc học kỳ.
 - Luyện tập theo bài và dạng câu hỏi; lượt luyện chọn tối đa 10 câu, có chấm điểm, xem đáp án/giải thích và làm lại câu sai.
@@ -30,7 +34,7 @@ Tổng số trên là câu hỏi luyện tập theo bài ở nhánh giai đoạn
 
 ### Trên web
 
-Mở [bản demo GitHub Pages](https://tranphuc2026abc-prog.github.io/website-tu-hoc-tin12/), chọn khối rồi chọn chức năng. Truy cập Pages cần Internet để tải trang và dữ liệu. Muốn học ngoại tuyến, tải và giải nén đầy đủ ZIP về máy trước; đăng nhập/đồng bộ Supabase luôn cần Internet.
+Mở [bản demo GitHub Pages](https://tranphuc2026abc-prog.github.io/website-tu-hoc-tin12/), chọn khối rồi chọn chức năng. Truy cập Pages cần Internet để tải trang và dữ liệu. Dùng mục **Học ngoại tuyến** trên Pages để lưu từng khối khi có mạng; đăng nhập/đồng bộ Supabase luôn cần Internet. Gói ngoại tuyến chỉ gồm học liệu công khai, không gồm chức năng trực tuyến. Có thể dùng bản HTML gộp riêng cho Tin 12.
 
 ### Trên máy tính
 
@@ -65,6 +69,9 @@ Sửa học liệu trong `nguon/`, giữ nguyên cấu trúc JSON/Markdown mà b
 ```sh
 python scripts/build_all_grades.py nguon
 python scripts/build_single.py
+npm install --no-save playwright pyodide@0.26.4 sql.js@1.11.0
+node scripts/build_lab_runtime.cjs
+bash scripts/package_pages.sh _site
 ```
 
 Lệnh thứ nhất dựng dữ liệu ba khối; lệnh thứ hai tạo lại `Tin12_MotFile.html`. Quy trình GitHub Actions trên commit `8da565d63e90e23f9e75019ac3b5f8c66fcf806d` đã chạy hai lệnh này thành công.

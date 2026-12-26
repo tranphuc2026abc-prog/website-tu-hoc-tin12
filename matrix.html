@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101f49">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="description" content="Công cụ tạo đề nháp Tin học theo ma trận, kiểm tra số câu khả dụng, tạo mã đề và đáp án.">
+  <title>Tạo đề theo ma trận · Tin học THPT</title>
+  <link rel="stylesheet" href="assets/css/matrix.css?v=20261226-pks-dl-phase2">
+</head>
+<body>
+<header class="site-head">
+  <div class="shell head-inner">
+    <a class="home" href="index.html" aria-label="Về trang chủ"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span> Tin học THPT <small>PKS Digital Learning</small></span></a>
+    <nav aria-label="Điều hướng"><a href="index.html">Trang chủ</a><a href="course.html?grade=12">Học liệu</a></nav>
+  </div>
+</header>
+<main class="shell">
+  <section class="intro">
+    <div class="intro-copy"><p class="kicker">CÔNG CỤ SOẠN ĐỀ</p><h1>Tạo đề theo ma trận</h1><p>Chọn đúng phạm vi bài học, định hướng và số câu. Tạo các mã đề, in đề và đáp án từ học liệu đã qua lọc kỹ thuật.</p></div>
+  </section>
+  <aside class="notice" role="note"><strong>Đề nháp, không phải đề kiểm tra chính thức.</strong> Trạng thái kỹ thuật <code>ok</code> không đồng nghĩa với thẩm định chuyên môn. Giáo viên cần rà soát độ chính xác, PPCT, ma trận và thang điểm trước khi sử dụng. Công cụ không đăng nhập, không lưu hoặc gửi dữ liệu học sinh.</aside>
+  <section class="card bank" aria-labelledby="bank-heading">
+    <div><h2 id="bank-heading">Phạm vi học liệu</h2><p class="muted" id="bankStatus" role="status" aria-live="polite">Đang tải danh mục…</p></div>
+    <div class="bank-fields">
+      <label>Khối lớp<select id="grade"><option value="10">Tin học 10</option><option value="11">Tin học 11</option><option value="12" selected>Tin học 12</option></select></label>
+      <label>Định hướng PPCT<select id="track" disabled><option value="all">Tất cả trong kho</option></select></label>
+      <label>Học kỳ<select id="semester" disabled><option value="all">Cả năm</option><option value="HK1">Học kỳ I</option><option value="HK2">Học kỳ II</option></select></label>
+    </div>
+    <p id="curriculum" class="muted"></p>
+    <div class="counts" id="bankCounts" aria-label="Số lượng câu có thể dùng"></div>
+    <p class="muted" id="bankExcluded"></p>
+  </section>
+  <section class="card controls" aria-labelledby="matrix-heading">
+    <div class="section-head">
+      <div><h2 id="matrix-heading">Ma trận đề</h2><p class="muted">Mỗi dòng là một hạn ngạch chính xác. Công cụ không sử dụng lại một câu trong cùng mã đề.</p></div>
+      <button id="addRow" type="button" disabled>+ Thêm dòng</button>
+    </div>
+    <div class="presets" aria-label="Ma trận tham khảo">
+      <button id="preset10" type="button" disabled>10 câu trắc nghiệm</button>
+      <button id="presetGrad" type="button" disabled>24 TN + 4 nhóm Đ/S</button>
+      <button id="presetRatio" type="button" disabled>10 câu theo 4:3:2:1</button>
+    </div>
+    <div class="matrix-rows" id="rows"></div>
+    <p class="muted subtle">Một câu Đúng/Sai là <strong>một nhóm 4 ý</strong>, không phải 4 câu riêng. Mức độ chưa được gán sẽ không bị tự động suy đoán; tỉ lệ theo mức độ chỉ khả thi khi kho có đủ metadata.</p>
+    <div class="totals" id="totals" aria-live="polite"></div>
+    <div class="variant-fields">
+      <label>Số mã đề<input id="variantCount" type="number" min="1" max="10" value="4"></label>
+      <label>Phương thức<select id="variantMode"><option value="same">Cùng câu hỏi, đảo thứ tự trong từng dòng</option><option value="independent">Rút độc lập theo ma trận</option></select></label>
+      <label>Hạt giống (tái tạo đề)<input id="seed" maxlength="100" autocomplete="off"></label>
+      <button id="newSeed" type="button" title="Tạo hạt giống khác">Hạt giống mới</button>
+    </div>
+    <label class="check"><input type="checkbox" id="shuffle"> Đảo thứ tự phương án trắc nghiệm nếu không phát hiện tham chiếu vị trí/nhãn (vẫn cần giáo viên kiểm tra).</label>
+    <div class="actions">
+      <button id="generate" class="primary" type="button" disabled>Tạo đề nháp</button>
+      <button id="check" type="button" disabled>Kiểm tra hạn ngạch</button>
+    </div>
+    <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+  </section>
+  <section class="output" id="output" hidden aria-labelledby="output-heading">
+    <div class="card results-toolbar">
+      <div><h2 id="output-heading">Mã đề nháp</h2><p id="generatedMeta" class="muted"></p></div>
+      <div class="export-actions">
+        <label>Mã đề<select id="variantSelect"></select></label>
+        <button id="printExam" type="button" class="primary">In đề</button>
+        <button id="printKey" type="button">In đáp án</button>
+        <button id="printMatrix" type="button">In ma trận</button>
+      </div>
+    </div>
+    <div class="print-paper" id="matrixPrint"></div>
+    <article class="print-paper" id="examPrint"></article>
+    <article class="print-paper" id="keyPrint"></article>
+  </section>
+  <footer>Trường THCS &amp; THPT Phạm Kiệt · Công cụ tạo đề nháp hỗ trợ giáo viên.</footer>
+</main>
+<script src="assets/js/matrix-core.js?v=20261226-pks-dl-phase2" defer></script>
+<script src="assets/js/matrix-app.js?v=20261226-pks-dl-phase2" defer></script>
+</body>
+</html>

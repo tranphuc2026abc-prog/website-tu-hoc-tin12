@@ -73,13 +73,13 @@
       node.insertAdjacentHTML('beforebegin', panel({kind:'topic-panel',title:'Bản đồ tri thức '+window.T.cat.courseTitle,desc:window.T.cat.lessons.length+' bài học · '+window.T.cat.topics.length+' chủ đề · Học có lộ trình, thực hành có mục tiêu, theo dõi tiến bộ của chính mình.',icon:'🧭',mark:'LEARNING ROADMAP',theme:['#101b4c','#315cf5','#48d8e8'],meta:[window.T.cat.topics.length+' CHỦ ĐỀ',window.T.cat.lessons.length+' BÀI HỌC','HỌC TẬP SỐ']}));
       return;
     }
-    if (path.startsWith('#/practice')) {
+    if (path.startsWith('#/practice') && app.querySelector('#pk')) {
       if (app.querySelector('.learning-panel.topic-panel')) return;
       const node = app.querySelector('h1'); if (!node) return;
       node.insertAdjacentHTML('beforebegin', panel({kind:'topic-panel',title:'Phòng luyện tập công nghệ',desc:'Luyện kiến thức theo bài học, kiểm tra mức độ hiểu và củng cố kỹ năng trước mỗi thử thách.',icon:'⌘',mark:'PRACTICE LAB',theme:['#0a2548','#087eaa','#58f0dc'],meta:['TỰ LUYỆN','PHẢN HỒI','TIẾN BỘ']}));
       return;
     }
-    if (path.startsWith('#/review')) {
+    if (path.startsWith('#/review') && app.querySelector('#rm')) {
       if (app.querySelector('.learning-panel.topic-panel')) return;
       const node = app.querySelector('h1'); if (!node) return;
       node.insertAdjacentHTML('beforebegin', panel({kind:'topic-panel',title:'Trạm ôn tập thông minh',desc:'Ôn nhanh thuật ngữ, hệ thống hóa kiến thức trọng tâm và ghi nhớ bằng những lượt học ngắn.',icon:'◈',mark:'SMART REVIEW',theme:['#29134d','#7044d6','#ff9ed0'],meta:['THẺ GHI NHỚ','KIẾN THỨC CỐT LÕI']}));

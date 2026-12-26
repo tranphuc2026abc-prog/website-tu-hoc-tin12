@@ -16,6 +16,13 @@ def placeholder_reason(question):
         if any(re.fullmatch(r"Phương án nhiễu [0-9]+", option.get("x", ""))
                for option in question.get("opts", [])):
             return "mcq-template"
+    if kind == "mcq" and re.match(
+        r"Câu hỏi [0-9]+ bổ sung \((?:Nhận biết|Thông hiểu|Vận dụng|Vận dụng cao)\): Nội dung trắc nghiệm 4 lựa chọn chuẩn hóa về ",
+        stem,
+    ):
+        if any(re.fullmatch(r"Phương án [A-D] (?:đúng chuẩn kiến thức cho câu [0-9]+|nhiễu [0-9]+)", option.get("x", ""))
+               for option in question.get("opts", [])):
+            return "mcq-supplement-template"
     if kind == "tf":
         statements = question.get("sts", [])
         generic_stem = re.match(r"Xét tính Đúng/Sai của các mệnh đề liên quan đến bài \d+:", stem)

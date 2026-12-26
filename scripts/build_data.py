@@ -320,7 +320,9 @@ for d in ('lessons', 'questions'):
 reg = '(window.T=window.T||{L:{},Q:{}}).%s%s=%s;\n'
 for lid, L in lessons.items():
     open(os.path.join(OUT, 'lessons', lid + '.js'), 'w', encoding='utf-8').write(reg % ('L', '["%s"]' % lid, js({'sec': L['sec'], 'terms': L['terms'], 'txt': L['txt']})))
-    if Q[lid]: open(os.path.join(OUT, 'questions', lid + '.js'), 'w', encoding='utf-8').write(reg % ('Q', '["%s"]' % lid, js(Q[lid])))
+    # Always replace the generated file, even when every question was quarantined.
+    # Otherwise a stale bank containing placeholders remains on disk.
+    open(os.path.join(OUT, 'questions', lid + '.js'), 'w', encoding='utf-8').write(reg % ('Q', '["%s"]' % lid, js(Q[lid])))
 
 version_files = [Path(__file__), Path(__file__).with_name('question_quality.py')] + [p for p in Path(SRC).rglob('*') if p.is_file() and p.suffix.lower() in ('.md', '.csv', '.json')]
 version_hash = hashlib.sha256()

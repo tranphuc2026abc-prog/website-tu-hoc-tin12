@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101f49">
+<meta name="description" content="Thực hành HTML/CSS, Python và SQL ngay trên trình duyệt; mọi mã chạy thử được cách ly.">
+<title>Phòng thực hành · PKS Digital Learning</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/lab.css?v=1">
+<script defer src="assets/js/lab.js?v=1"></script>
+</head>
+<body>
+<header class="top"><div class="bar-in"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span class="brand-copy"><strong>PKS DIGITAL LEARNING</strong><small>PHÒNG THỰC HÀNH</small></span></a><a href="index.html" class="btn">Về trang chủ</a></div></header>
+<main class="lab-shell">
+<section class="lab-hero">
+  <div class="lab-eyebrow">TIN HỌC THPT</div>
+  <h1>Phòng thực hành</h1>
+  <p>Viết mã, chạy thử và sửa lỗi ngay trên trình duyệt. Bài thực hành mẫu sử dụng dữ liệu giả lập và không ghi điểm chính thức.</p>
+</section>
+<nav class="lab-mode" aria-label="Chọn ngôn ngữ thực hành">
+  <button data-mode="html" aria-pressed="true">HTML + CSS</button>
+  <button data-mode="python" aria-pressed="false">Python</button>
+  <button data-mode="sql" aria-pressed="false">SQL</button>
+</nav>
+<section class="lab-task" aria-labelledby="task-title">
+  <div><h2 id="task-title">Bài thực hành mẫu</h2><p id="task-description"></p></div>
+  <div class="lab-choose"><label for="examples">Chọn bài</label><select id="examples"></select><button type="button" id="load-example">Nạp bài mẫu</button></div>
+</section>
+<div class="lab-workspace">
+  <section class="lab-panel" aria-labelledby="editor-title">
+    <div class="lab-panel-head"><div><h2 id="editor-title">Trình soạn thảo</h2><span class="lab-subtitle" id="editor-format"></span></div><button id="reset-code" type="button">Đặt lại</button></div>
+    <div class="lab-editor-body">
+      <label for="code" id="code-label">HTML</label>
+      <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" maxlength="20000" rows="15" aria-describedby="code-help"></textarea>
+      <small id="code-help">Tối đa 20.000 ký tự. Mã chỉ được giữ trong phiên trang hiện tại.</small>
+      <div id="css-area">
+        <label for="css-code">CSS</label>
+        <textarea id="css-code" spellcheck="false" autocapitalize="off" autocomplete="off" maxlength="20000" rows="8"></textarea>
+      </div>
+      <div id="stdin-area" hidden>
+        <label for="stdin">Dữ liệu nhập (mỗi dòng cho một lần input())</label>
+        <textarea id="stdin" spellcheck="false" autocapitalize="off" autocomplete="off" maxlength="2000" rows="3"></textarea>
+      </div>
+      <div class="lab-actions">
+        <button id="run-code" class="lab-primary" type="button">▶ Chạy thử</button>
+        <button id="stop-code" type="button" hidden>Dừng</button>
+      </div>
+    </div>
+  </section>
+  <section class="lab-panel" aria-labelledby="result-title">
+    <div class="lab-panel-head"><div><h2 id="result-title">Kết quả</h2><span class="lab-subtitle" id="runtime-name"></span></div><span id="runtime-badge" class="lab-status neutral">Sẵn sàng</span></div>
+    <div class="lab-result-body">
+      <p class="lab-hint" id="runtime-hint"></p>
+      <div id="preview-area"><iframe id="preview" title="Xem trước HTML CSS" sandbox="" referrerpolicy="no-referrer"></iframe></div>
+      <pre id="output" hidden aria-live="polite" tabindex="0"></pre>
+      <div id="check-result" class="lab-check" role="status" hidden></div>
+      <details id="sql-schema" hidden><summary>Dữ liệu mẫu và cấu trúc bảng</summary>
+        <p><code>san_pham(id INTEGER, ten TEXT, gia INTEGER, loai_id INTEGER)</code></p>
+        <p><code>loai(id INTEGER, ten TEXT)</code></p>
+        <p>Mỗi lượt chạy tạo cơ sở dữ liệu mới, gồm 4 sản phẩm và 2 loại.</p>
+      </details>
+    </div>
+  </section>
+</div>
+<section class="lab-info"><h2>An toàn khi thực hành</h2><ul><li>Không nhập mật khẩu, thông tin cá nhân hoặc dữ liệu học sinh thật.</li><li>HTML/CSS xem trước không cho JavaScript, liên kết ngoài hay gửi biểu mẫu hoạt động.</li><li>Python và SQL chạy bằng worker cách ly, giới hạn thời gian và đầu ra. Không truy cập Supabase, không tải gói Python từ mạng.</li><li>Lượt đầu Python/SQL cần tải bộ chạy WebAssembly từ chính website; nếu chưa có bộ chạy, hãy dùng HTML/CSS hoặc thử lại khi có mạng. Bản offline chỉ dùng được những tài nguyên đã có.</li></ul></section>
+<div id="runner-host" hidden></div>
+</main>
+<footer class="lab-footer">PKS Digital Learning · Thực hành tự học</footer>
+</body>
+</html>
