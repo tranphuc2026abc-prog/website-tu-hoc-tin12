@@ -7,7 +7,7 @@ let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log
   let url, srv;
   if (mode === 'http') { srv = http.createServer((q, r) => { const reqPath = decodeURIComponent(q.url.split('?')[0]); const f = path.join(root, reqPath === '/' ? entry : reqPath.substring(1)); fs.readFile(f, (e, d) => { if (e) { console.log('404 PATH:', reqPath, f); r.writeHead(404); r.end(); } else { r.writeHead(200, { 'Content-Type': f.endsWith('.js') ? 'text/javascript' : f.endsWith('.css') ? 'text/css' : 'text/html' }); r.end(d); } }); }).listen(8765); url = 'http://localhost:8765/index.html'; }
   else url = 'file://' + root + '/' + entry;
-  const b = await chromium.launch(); const ctx = await b.newContext({ viewport: { width: 1100, height: 800 }, acceptDownloads: true }); const p = await ctx.newPage();
+  const b = await chromium.launch({executablePath:process.env.CHROMIUM}); const ctx = await b.newContext({ viewport: { width: 1100, height: 800 }, acceptDownloads: true }); const p = await ctx.newPage();
   const errs = [], ext = [];
   p.on('pageerror', e => errs.push(e.stack || e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text()));
   p.on('request', r => { const u = r.url(); if (!u.startsWith('file:') && !u.startsWith('http://localhost') && !u.startsWith('data:') && !u.startsWith('blob:') && !u.startsWith('about:')) ext.push(u); });
@@ -80,9 +80,37 @@ let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log
     total++; if (i < 9) await p.click('[data-act=next]'); }
   ok(total === 10, 'moi luot chon toi da 10 cau; dang cau trong luot: ' + JSON.stringify(seen));
   await p.click('[data-act=end]'); await p.waitForSelector('h1:has-text("Kết quả")'); ok(await p.locator('[data-act=redo]').count() === 1, 'co nut lam lai cau sai');
-  console.log('== Tu luan'); await p.goto(url + '#/practice/ICT12_B01'); await p.uncheck('.ty[value=mcq]'); await p.uncheck('.ty[value=tf]'); await p.uncheck('#sh'); await p.click('[data-act=start]'); await p.waitForSelector('textarea'); const essayQuestion = await p.evaluate(() => { const id = document.querySelector('[data-question-id]').dataset.questionId; return window.T.Q.ICT12_B01.find(q => q.id === id); }); ok(essayQuestion?.type === 'essay' && await p.textContent('.card p b') === essayQuestion.q, 'hien thi dung noi dung cau tu luan nguon'); await p.click('[data-act=hint]'); await p.click('[data-act=self][data-v="1"]'); ok((await p.textContent('#app .card[data-question-id]')).includes('đã làm được'), 'ghi nhan tu danh gia cau tu luan');
-  console.log('== Dap an dung'); await p.goto(url + '#/'); await p.goto(url + '#/practice/ICT12_B01'); await p.uncheck('#sh'); await p.uncheck('.ty[value=tf]'); await p.uncheck('.ty[value=essay]'); await p.click('[data-act=start]'); await p.waitForSelector('.opt');
-  const sourceMc = await p.evaluate(() => { const id = document.querySelector('[data-question-id]').dataset.questionId; return window.T.Q.ICT12_B01.find(q => q.id === id); }); const q1 = await p.textContent('.card p b'); ok(!!sourceMc && q1 === sourceMc.q, 'cau hien thi khop noi dung trong ngan hang'); const opts = await p.locator('.opt').allTextContents(); const correctText = sourceMc.opts.find(o => o.k === sourceMc.ans).x; const j = opts.findIndex(t => t.includes(correctText)); ok(j >= 0, 'phuong an dung co trong giao dien'); if (j >= 0) await p.locator('.opt').nth(j).click(); ok(await p.locator('.opt.ok').count() === 1 && (await p.locator('.fb.ok').count()) === 1, 'chon dap an cua cau dang hien thi -> dung');
+  console.log('== Tu luan'); await p.goto(url + '#/practice/ICT12_B01'); await p.uncheck('.ty[value=mcq]'); await p.uncheck('.ty[value=tf]'); await p.uncheck('#sh'); await p.click('[data-act=start]'); await p.waitForSelector('textarea'); const essayQuestion = await p.evaluate(() => { const id = document.querySelector('[data-question-id]').dataset.questionId; return window.T.Q.ICT12_B01.find(q => q.id === id); }); ok(essayQuestion?.type === 'essay' && await p.textContent('.card p b') === plainInline(essayQuestion.q), 'hien thi dung noi dung cau tu luan nguon'); await p.click('[data-act=hint]'); await p.click('[data-act=self][data-v="1"]'); ok((await p.textContent('#app .card[data-question-id]')).includes('đã làm được'), 'ghi nhan tu danh gia cau tu luan');
+  console.log('== Dap an dung / dinh dang Markdown');
+  // Compare visible text with Markdown text semantics, not raw source markup.
+  // Code spans are atomic: an asterisk inside code must remain a literal asterisk.
+  function plainInline(value) {
+    const parts = String(value).split(/(`[^`]+`)/g);
+    return parts.map((part, i) => i % 2 ? part.slice(1, -1) : part.replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\*([^*]+)\*/g, '$1')).join('');
+  }
+  const observedMc = new Set(); let matchingMc = true, matchingOpts = true, scoringMc = true;
+  const allMc = await p.evaluate(() => window.T.Q.ICT12_B01.filter(q => q.type === 'mcq' && q.st === 'ok').map(q => q.id));
+  const rounds = Math.ceil(allMc.length / 10);
+  for (let round = 0; round < rounds; round++) {
+    await p.goto(url + '#/'); await p.goto(url + '#/practice/ICT12_B01'); await p.uncheck('#sh'); await p.uncheck('.ty[value=tf]'); await p.uncheck('.ty[value=essay]'); await p.click('[data-act=start]'); await p.waitForSelector('.opt');
+    const count = Math.min(allMc.length, 10);
+    for (let step = 0; step < count; step++) {
+      const q = await p.evaluate(() => { const id = document.querySelector('[data-question-id]').dataset.questionId; return window.T.Q.ICT12_B01.find(x => x.id === id); });
+      if (!q || q.type !== 'mcq') throw Error('Expected source MCQ');
+      observedMc.add(q.id);
+      const stem = await p.locator('.card[data-question-id] > p:first-child > b').textContent();
+      if (stem !== plainInline(q.q)) { matchingMc = false; console.log('  STEM MISMATCH:', q.id); }
+      const buttons = await p.locator('.card[data-question-id] button[data-act=pick]').evaluateAll(bs => bs.map(b => ({ k: b.dataset.k, text: b.textContent, label: b.querySelector('b')?.textContent })));
+      if (buttons.length !== 4 || new Set(buttons.map(x => x.k)).size !== 4 || buttons.some((x, i) => x.label !== 'ABCD'[i] + '.' || !q.opts.some(o => o.k === x.k && x.text === x.label + ' ' + plainInline(o.x)))) { matchingOpts = false; console.log('  OPTIONS MISMATCH:', q.id); }
+      await p.locator(`.opt[data-k="${q.ans}"]`).click();
+      if (await p.locator('.opt.ok').count() !== 1 || await p.locator(`.opt.ok[data-k="${q.ans}"]`).count() !== 1 || await p.locator('.fb.ok').count() !== 1) { scoringMc = false; console.log('  SCORING MISMATCH:', q.id); }
+      if (step < count - 1) await p.click('[data-act=next]');
+    }
+    await p.click('[data-act=end]'); await p.waitForSelector('h1:has-text("Kết quả")');
+  }
+  ok(matchingMc && allMc.every(id => observedMc.has(id)), 'cau hien thi khop noi dung trong ngan hang (du ' + allMc.length + ' MCQ, gom Markdown)');
+  ok(matchingOpts, 'du 4 phuong an dung noi dung va ma goc');
+  ok(scoringMc, 'chon dap an theo ma goc -> dung cho tat ca cau');
   console.log('== Dung/Sai cham diem'); await p.goto(url + '#/'); await p.goto(url + '#/practice/ICT12_B01'); await p.uncheck('#sh'); await p.uncheck('.ty[value=mcq]'); await p.uncheck('.ty[value=essay]'); await p.click('[data-act=start]'); await p.waitForSelector('[data-act=tf]');
   const tfQuestion = await p.evaluate(() => { const id = document.querySelector('[data-question-id]').dataset.questionId; return window.T.Q.ICT12_B01.find(q => q.id === id); }); for (const item of tfQuestion.sts) await p.click(`[data-act=tf][data-k=${item.k}][data-v=${item.a}]`); await p.click('[data-act=tfok]'); ok((await p.textContent('#app .card[data-question-id]')).includes('1/1'), 'chon dung ca bon menh de theo JSON nguon -> 1/1 diem');
   console.log('== Sinh de ngau nhien / han che lap cau');
