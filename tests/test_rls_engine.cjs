@@ -18,7 +18,7 @@ test('RLS in isolated PostgreSQL engine with synthetic claims',async t=>{
  GRANT EXECUTE ON FUNCTION auth.uid() TO anon,authenticated;
  `);
  const migrations=fs.readdirSync(path.join(root,'supabase/migrations')).filter(n=>n.endsWith('.sql')).sort();
- assert.deepEqual(migrations,['202610300001_initial_lms.sql','202610300002_optimize_rls_auth_uid.sql','20261101025918_add_student_code_and_birth_date.sql']);
+ assert.deepEqual(migrations,['202610300001_initial_lms.sql','202610300002_optimize_rls_auth_uid.sql','20261101025918_add_student_code_and_birth_date.sql','202612270001_class_assignments.sql']);
  for(const file of migrations){
   let sql=fs.readFileSync(path.join(root,'supabase/migrations',file),'utf8');
   // PGlite lacks extension pgcrypto; equivalent gen_random_uuid() exists in PG core.

@@ -8,7 +8,7 @@ document.title = 'Tự học Tin học ' + grade;
 const load = src => new Promise((resolve,reject) => { const s=document.createElement('script'); s.src=src; s.onload=resolve; s.onerror=()=>reject(new Error(src)); document.head.append(s); });
 (async () => {
  try {
-   await load(grade === '12' ? 'data/catalog.js?v=20261226-pks-dl-phase3' : 'data/catalog-' + grade + '.js?v=20261226-pks-dl-phase3');
+   await load(grade === '12' ? 'data/catalog.js?v=20261227-pks-dl-phase4' : 'data/catalog-' + grade + '.js?v=20261227-pks-dl-phase4');
    const T = window.T;
    if (!T || !T.cat) throw new Error('catalog');
    T.cat.grade = Number(grade);
@@ -27,13 +27,14 @@ const load = src => new Promise((resolve,reject) => { const s=document.createEle
      });
    }
    for(const [id,page] of [['pks-curriculum-link','curriculum.html'],['pks-matrix-link','matrix.html']]) { const link=document.getElementById(id); if(link) link.href=page+'?grade='+grade+(track==='all'?'':'&track='+track); }
-   await load('assets/js/app.js?v=20261226-pks-dl-phase3');
-   await load('assets/js/panels.js?v=20261226-pks-dl-phase3');
+   await load('assets/js/app.js?v=20261227-pks-dl-phase4');
+   await load('assets/js/panels.js?v=20261227-pks-dl-phase4');
    if(navigator.onLine !== false) {
      try {
        await load('assets/js/supabase-config.js');
-       await load('assets/js/supabase-cloud.js?v=20261226-pks-dl-phase3');
-       await load('assets/js/teacher-dashboard.js?v=20261226-pks-dl-phase3');
+       await load('assets/js/supabase-cloud.js?v=20261227-pks-dl-phase4');
+       await load('assets/js/teacher-dashboard.js?v=20261227-pks-dl-phase4');
+       await load('assets/js/assignments.js?v=20261227-pks-dl-phase4');
      } catch(error) { console.warn('Chức năng trực tuyến chưa tải được; học liệu cục bộ vẫn khả dụng.',error); }
    }
  } catch (error) {

@@ -19,3 +19,7 @@ Ngày 26/12/2026. Thang tự kiểm nội bộ 100 điểm theo Master Prompt, *
 | **Tổng điểm sàn** | **100** | **29** | **51** | **+15 điểm so với GĐ1 sau CI; còn 49 điểm cần bằng chứng.** |
 
 Điểm GĐ3 là đánh giá nội bộ phần mã và kiểm thử workspace, chưa phát hành. Nếu CI mới thất bại, không nghiệm thu tính năng liên quan; cập nhật điểm sau khi đủ bằng chứng. Không tự chấm 100. Chi tiết: docs/audit, CHANGELOG, PR #88.
+
+## Giai đoạn 4 — 27/12/2026
+
+Đã xác nhận CI GĐ3 ở `55bea5a0f4c7a8693240942e1e50082b63bc7786` (2 workflow SUCCESS, deploy skipped). Điểm sàn 51/100. GĐ4 bổ sung giao bài có kiểm soát theo lớp/khối/định hướng, xác nhận hoàn thành có thời điểm máy chủ, báo cáo và hủy có lưu lịch sử. **Ứng viên 54/100 nếu CI GĐ4 xanh**: nhóm 7 tăng 2/8 → 4/8 (luồng giao bài/báo cáo có test), nhóm 8 tăng 4/10 → 5/10 (RLS/FK/giới hạn quyền ghi bổ sung). Chưa nghiệm thu Supabase thật, chưa chấm điểm chính thức, không cộng các phần đó. Tham khảo `docs/audit/PHASE4_ASSIGNMENTS.md`. Ngân hàng 560 MCQ và 84 TF/tự luận vẫn ở trạng thái nháp; không tăng điểm học liệu khi chưa hoàn thành thẩm định.

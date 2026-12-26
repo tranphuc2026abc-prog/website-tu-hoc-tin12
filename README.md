@@ -111,3 +111,7 @@ Tổ Toán–Tin, trường THCS & THPT Phạm Kiệt.
 
 **Cập nhật ngày 08/11/2026.**
 
+
+### Giao bài theo lớp (giai đoạn 4 – chưa triển khai)
+
+Sau khi staging áp dụng migration `202612270001_class_assignments.sql` và quản trị viên cấu hình lớp theo PPCT, giáo viên có nút **Giao bài**, học sinh có nút **Bài được giao** trên trang học. Xác nhận hoàn thành là tự báo cáo, không phải điểm kiểm tra. Tất cả bài giao và báo cáo chỉ tải khi trực tuyến. Xem [luồng nghiệp vụ và checklist staging](docs/audit/PHASE4_ASSIGNMENTS.md). Không chạy migration trên production trước khi nghiệm thu.
