@@ -64,7 +64,7 @@ jobs:
 
       - name: Install Playwright
         run: |
-          npm install --no-save playwright pyodide@0.26.4 sql.js@1.11.0 @electric-sql/pglite@0.3.14
+          npm install --no-save playwright axe-core@4.10.3 pyodide@0.26.4 sql.js@1.11.0 @electric-sql/pglite@0.3.14
           npx playwright install --with-deps chromium
           node scripts/build_lab_runtime.cjs
 
@@ -81,6 +81,7 @@ jobs:
           python -B tests/test_lesson_corrections.py
           python -B tests/test_content_quality_g5.py
           python -B tests/test_content_quality_g6.py
+          python -B scripts/assess_g6_drafts.py --check
           python -B tests/test_review_receipt.py
           python -B tests/test_non_mcq_review.py
           node --test tests/test_rls_engine.cjs
@@ -124,6 +125,21 @@ jobs:
         env:
           PW: ${{ github.workspace }}/node_modules/playwright
         run: node tests/offline-e2e.js _site
+
+      - name: G6 staged public artifact security and browser quality
+        env:
+          PW: ${{ github.workspace }}/node_modules/playwright
+        run: |
+          python scripts/check_g6_public_artifact.py _site --report g6-quality/security.json
+          node tests/g6_quality_browser.cjs _site g6-quality/browser.json
+
+      - name: Upload G6 quality evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: g6-quality
+          path: g6-quality/
+          if-no-files-found: ignore
 
       - name: Prepare GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3

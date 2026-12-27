@@ -164,3 +164,13 @@ select,input[type=number]{font:inherit;padding:9px 11px;border:1px solid var(--b
   width: min(100%, 960px);
   height: auto;
 }
+
+/* G6: keyboard navigation and readable status colors. */
+.skip-link{position:fixed;z-index:1000;top:12px;left:12px;padding:12px 18px;background:#101f49;color:#fff;font-weight:750;border:2px solid #fff;border-radius:10px;transform:translateY(calc(-100% - 24px));text-decoration:underline}
+.skip-link:focus{transform:none;outline:3px solid #315cf5;outline-offset:3px;color:#fff}
+:focus-visible{outline-color:var(--primary)}
+:root{--green:#08734f;--danger:#ad2342}
+[data-th=dark]{--green:#4bd6aa;--danger:#ff8097}
+a:hover{color:var(--primary);text-decoration:underline}
+[data-th=dark] .btn.pri{background:linear-gradient(135deg,#3153c7,#6442bb)}
+@media print{.skip-link{display:none!important}}

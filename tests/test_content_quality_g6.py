@@ -84,6 +84,8 @@ class G6(unittest.TestCase):
                 return {p.relative_to(d):hashlib.sha256(p.read_bytes()).hexdigest() for p in d.rglob('*.js')}
             before=snapshots()
             apply(d,QA,SOURCE)
+            from apply_curriculum import apply as curriculum
+            curriculum(d)
             self.assertEqual(snapshots(),before)
             p=d/'questions/ICT10_B01.js'
             prefix,qs=read_js(p)

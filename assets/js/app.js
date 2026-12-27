@@ -74,7 +74,7 @@ function blk(b) {
   const run = b.l === 'html' ? ` <button class="btn sm" data-act="run" data-i="${codes.push(b.x) - 1}">Xem kết quả</button>` : '';
   return `<pre><code>${esc(b.x)}</code></pre>` + (run ? `<div class="row">${run}</div>` : '');
 }
-const prog = p => `<div class="bar" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>`;
+const prog = p => `<div class="bar" role="progressbar" aria-label="Tiến độ hoàn thành" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>`;
 const chip = id => { const s = status(id); return `<span class="chip ${s}">${ST[s]}</span>`; };
 
 /* ---------- các trang ---------- */
@@ -276,9 +276,21 @@ function search(q) {
 
 /* ---------- định tuyến và sự kiện ---------- */
 function route() {
-  const [p, a] = decodeURIComponent(location.hash.slice(2)).split('/'); run = null;
-  document.querySelectorAll('#nav a').forEach(x => x.classList.toggle('on', x.getAttribute('href') === '#/' + p));
-  const v = { '': home, lessons, lesson: () => lesson(a), practice: () => practice(a), review: () => review(a), progress, search: () => search(a) }[p || ''];
+  let p='', a; run = null;
+  try {
+    const raw=location.hash.startsWith('#/')?location.hash.slice(2):'';
+    const i=raw.indexOf('/');
+    p=decodeURIComponent(i<0?raw:raw.slice(0,i));
+    a=i<0?undefined:decodeURIComponent(raw.slice(i+1));
+  } catch (_) { p='invalid'; }
+  const navPage=p==='lesson'?'lessons':p;
+  document.querySelectorAll('#nav a').forEach(x => {
+    const selected=x.getAttribute('href') === '#/' + navPage;
+    x.classList.toggle('on',selected);
+    if(selected)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current');
+  });
+  const routes={ '': home, lessons, lesson: () => lesson(a), practice: () => practice(a), review: () => review(a), progress, search: () => search(a) };
+  const v=Object.prototype.hasOwnProperty.call(routes,p)?routes[p]:null;
   app.innerHTML = v ? v() : '<h1>Không tìm thấy trang</h1><p><a href="#/">Về trang chủ</a></p>';
   if (p === 'lessons') lessonList(); if (p === 'review') reviewBtns();
   document.title = (p === 'lesson' && L(a) ? L(a).title + ' – ' : '') + (C.courseTitle || 'Tự học Tin học 12'); window.scrollTo(0, 0);
@@ -287,7 +299,7 @@ const cur = () => run.list[run.i], rr = () => run.r[cur().id];
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-act]'); if (!b) return; const a = b.dataset.act, id = (location.hash.split('/')[2] || '');
   if (a === 'go') { e.preventDefault(); const el = $('#s-' + b.dataset.k); el && el.scrollIntoView(); }
-  else if (a === 'run') { const f = document.createElement('iframe'); f.className = 'pv'; f.setAttribute('sandbox', ''); f.title = 'Kết quả hiển thị'; f.srcdoc = codes[+b.dataset.i]; b.parentNode.after(f); b.disabled = true; }
+  else if (a === 'run') { const f = document.createElement('iframe'); f.className = 'pv'; f.setAttribute('sandbox', ''); f.title = 'Kết quả hiển thị'; f.srcdoc = "<!doctype html><meta http-equiv='Content-Security-Policy' content=\"default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:; form-action 'none'; base-uri 'none'\">" + String(codes[+b.dataset.i]||'').replace(/^\s*<!doctype[^>]*>/i,''); b.parentNode.after(f); b.disabled = true; }
   else if (a === 'done') { const l = mk(id); l.d = !l.d; l.s = Array.from({length:7}, () => l.d ? 1 : 0); l.o = Date.now(); l.changed = 1; save(); route(); }
   else if (a === 'flag') { const l = mk(id); l.r = !l.r; l.o = Date.now(); l.changed = 1; save(); route(); }
   else if (a === 'all' || a === 'none') document.querySelectorAll('#pk input:not(:disabled)').forEach(x => x.checked = a === 'all');
@@ -366,6 +378,6 @@ const ld = u => new Promise(r => { const s = document.createElement('script'); s
   const miss = C.lessons.filter(l => !T.L[l.id]).map(l => l.id).concat(C.qfiles.filter(i => !T.Q[i]));
   if (miss.length) { app.innerHTML = `<h1>Thiếu tệp dữ liệu</h1><p>Không nạp được: ${miss.map(esc).join(', ')}. Hãy giải nén đầy đủ thư mục website.</p>`; return; }
   ready = true;
-  addEventListener('hashchange', route); route();
+  addEventListener('hashchange', () => { route(); if(!location.hash.startsWith('#/search')) app.focus({preventScroll:true}); }); route();
 })();
 })();

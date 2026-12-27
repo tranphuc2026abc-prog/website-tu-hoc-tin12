@@ -7,3 +7,7 @@
 }
 
 .count-box span{overflow-wrap:anywhere}.row-status{overflow-wrap:anywhere}.matrix-row .scope-field select{max-width:100%;text-overflow:ellipsis}.paper-head{margin-bottom:8px}.paper-meta strong{color:#26344d}.print-draft{font-weight:800}.bank-levels{font-size:13px;color:var(--muted);margin:8px 0}
+
+.skip-link{position:fixed;z-index:1000;top:12px;left:12px;padding:12px 18px;background:#101f49;color:#fff;font-weight:750;border:2px solid #fff;border-radius:10px;transform:translateY(calc(-100% - 24px))}
+.skip-link:focus{transform:none;outline:3px solid #315cf5;outline-offset:3px}
+@media print{.skip-link{display:none!important}}
