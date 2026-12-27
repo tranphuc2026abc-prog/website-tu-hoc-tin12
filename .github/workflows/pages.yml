@@ -81,6 +81,7 @@ jobs:
           python -B tests/test_lesson_corrections.py
           python -B tests/test_content_quality_g5.py
           python -B tests/test_content_quality_g6.py
+          python -B tests/test_public_artifact_guard.py
           python -B scripts/assess_g6_drafts.py --check
           python -B tests/test_review_receipt.py
           python -B tests/test_non_mcq_review.py
