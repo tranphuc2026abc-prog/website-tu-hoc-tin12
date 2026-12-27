@@ -1,0 +1,1720 @@
+{
+  "schema": 1,
+  "review_status": "needs-teacher-review",
+  "questions": {
+    "ICT12_B01": {
+      "ICT12_B01-B01": {
+        "type": "tf",
+        "expected": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Khả năng học là khả năng vận dụng logic và tri thức để đưa ra quyết định hoặc kết luận.",
+              "a": false,
+              "e": "Đây là định nghĩa của Khả năng suy luận, không phải khả năng học"
+            },
+            {
+              "k": "b",
+              "x": "Các dây chuyền lắp ráp tự động hóa cơ khí đều được coi là các hệ thống có ứng dụng AI.",
+              "a": false,
+              "e": "Dây chuyền cố định không có khả năng tự học hay thích nghi nên không được coi là AI"
+            },
+            {
+              "k": "c",
+              "x": "Trí tuệ nhân tạo tổng quát (Strong AI) có khả năng tự học, tự thích nghi và thực hiện nhiều công việc giống như con người.",
+              "a": true,
+              "e": ""
+            },
+            {
+              "k": "d",
+              "x": "Các máy tìm kiếm thông tin trên Internet như Google, Bing có thể hiểu yêu cầu tra cứu của người dùng bằng văn bản hoặc tiếng nói.",
+              "a": true,
+              "e": ""
+            }
+          ],
+          "q": "Xét các phát biểu về mục tiêu và đặc điểm của Trí tuệ nhân tạo:"
+        },
+        "set": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Khả năng học là khả năng vận dụng logic và tri thức để đưa ra quyết định hoặc kết luận.",
+              "a": false,
+              "e": "Mệnh đề mô tả suy luận. Học trong AI là điều chỉnh mô hình hoặc tri thức dựa trên dữ liệu, kinh nghiệm hoặc phản hồi trong quá trình học."
+            },
+            {
+              "k": "b",
+              "x": "Mọi dây chuyền lắp ráp tự động đều có ứng dụng AI.",
+              "a": false,
+              "e": "Một bộ điều khiển theo quy tắc cố định có thể tự động hóa công việc mà không sử dụng AI. Tự động hóa không đồng nghĩa với AI."
+            },
+            {
+              "k": "c",
+              "x": "AI tổng quát (AGI) là khái niệm về AI có năng lực thực hiện nhiều loại nhiệm vụ trí tuệ và thích nghi ở phạm vi rộng.",
+              "a": true,
+              "e": "AGI là mục tiêu/khái niệm nghiên cứu; không nên coi mọi trợ lý AI hiện nay là AGI hoặc khẳng định đã đạt năng lực như con người."
+            },
+            {
+              "k": "d",
+              "x": "Công cụ tìm kiếm có thể xử lý truy vấn bằng văn bản hoặc giọng nói để tìm thông tin.",
+              "a": true,
+              "e": "Hệ thống có thể nhận dạng tiếng nói, xử lý ngôn ngữ và xếp hạng kết quả; điều đó không đồng nghĩa với hiểu biết như con người."
+            }
+          ]
+        }
+      },
+      "ICT12_B01-C01": {
+        "type": "essay",
+        "expected": {
+          "pts": [
+            "**Khả năng hiểu ngôn ngữ tự nhiên:** Nhận dạng giọng nói, xử lý ngữ pháp, từ vựng và ngữ cảnh câu thoại.",
+            "**Khả năng học (Machine Learning):** Tự động cập nhật dữ liệu ngôn ngữ, nâng cao độ chính xác dịch thuật từ tương tác người dùng.",
+            "**Khả năng suy luận và giải quyết vấn đề:** Đưa ra phản hồi thông minh, tìm kiếm thông tin theo yêu cầu người dùng."
+          ],
+          "hint": "",
+          "q": "Những năng lực trí tuệ nào được thể hiện trong các ứng dụng dịch máy và trợ lý ảo?"
+        },
+        "set": {
+          "pts": [
+            "Nêu xử lý ngôn ngữ tự nhiên: chuyển văn bản giữa hai ngôn ngữ, nhận dạng và xử lý truy vấn.",
+            "Nêu vai trò học máy ở giai đoạn huấn luyện từ dữ liệu; không giả định ứng dụng tự cập nhật mô hình sau mỗi tương tác.",
+            "Cho ví dụ suy luận hoặc chọn phản hồi theo ngữ cảnh và nêu một giới hạn (dịch sai từ đa nghĩa, nhận dạng sai)."
+          ],
+          "hint": "Phân tích một ví dụ dịch câu có từ đa nghĩa và một yêu cầu đặt lịch bằng trợ lý ảo. Liên hệ xử lý ngôn ngữ, học máy và phản hồi theo ngữ cảnh."
+        }
+      },
+      "ICT12_B01-C02": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Truy cập Internet tìm hiểu khả năng của các trợ lý ảo Siri, Cortana, Alexa...",
+          "hint": "",
+          "nt": "Bài tập thực hành tự do."
+        },
+        "set": {
+          "pts": [
+            "Chọn hai trợ lý ảo đang được cung cấp và ghi nguồn chính thức, ngày tra cứu.",
+            "So sánh ít nhất ba khả năng: nhập liệu, xử lý yêu cầu và chức năng cụ thể (ví dụ đặt nhắc việc).",
+            "Nêu một hạn chế hoặc rủi ro quyền riêng tư; không đưa dữ liệu cá nhân vào thử nghiệm.",
+            "Trình bày bảng so sánh có ví dụ minh họa và phân biệt kết quả tự thử với mô tả của nhà cung cấp."
+          ],
+          "q": "Tra cứu và so sánh khả năng của hai trợ lý ảo đang được cung cấp tại thời điểm em thực hiện.",
+          "hint": "Sử dụng tài liệu chính thức và ví dụ giả lập không chứa thông tin cá nhân; ghi rõ ngày truy cập.",
+          "nt": "Bài tập nghiên cứu có hướng dẫn; đối chiếu theo tiêu chí."
+        }
+      }
+    },
+    "ICT12_B02": {
+      "ICT12_B02-B01": {
+        "type": "tf",
+        "expected": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Phần mềm IBM Watson for Oncology đã góp phần nâng cao hiệu quả điều trị bệnh gan.",
+              "a": false,
+              "e": "Chuyên điều trị bệnh ung thư nói chung"
+            },
+            {
+              "k": "b",
+              "x": "AI tạo sinh (Generative AI) tập trung vào việc xây dựng các thuật toán tự động tạo ra nội dung mới (hình ảnh, âm thanh, văn bản).",
+              "a": true,
+              "e": ""
+            },
+            {
+              "k": "c",
+              "x": "AI tự động hóa công việc làm tăng mối lo ngại về quyền riêng tư và nguy cơ mất việc làm.",
+              "a": true,
+              "e": ""
+            },
+            {
+              "k": "d",
+              "x": "Trong khoa học xã hội và nhân văn, AI được sử dụng để mô phỏng và mô hình hóa nhiều hiện tượng xã hội.",
+              "a": true,
+              "e": ""
+            }
+          ],
+          "q": "Đánh giá tác động của AI trong khoa học và đời sống:"
+        },
+        "set": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Kết quả gợi ý của AI hỗ trợ chuyên môn y tế luôn chính xác và có thể thay thế hoàn toàn quyết định của bác sĩ.",
+              "a": false,
+              "e": "AI có thể sai hoặc thiếu dữ kiện. Kết quả hỗ trợ cần được người có chuyên môn kiểm tra; không suy ra hiệu quả điều trị từ tên sản phẩm."
+            },
+            {
+              "k": "b",
+              "x": "AI tạo sinh có thể tạo nội dung mới như văn bản, hình ảnh hoặc âm thanh từ đầu vào và mô hình đã học.",
+              "a": true,
+              "e": "Mô hình tạo sinh sinh đầu ra dựa trên mẫu đã học; kết quả có thể sai, thiên lệch hoặc cần kiểm tra nguồn."
+            },
+            {
+              "k": "c",
+              "x": "Việc ứng dụng AI trong tự động hóa có thể phát sinh rủi ro về quyền riêng tư và thay đổi nhu cầu việc làm.",
+              "a": true,
+              "e": "Rủi ro phụ thuộc dữ liệu, cách triển khai và ngành nghề; không phải mọi ứng dụng đều làm mất việc."
+            },
+            {
+              "k": "d",
+              "x": "Trong nghiên cứu xã hội, AI có thể hỗ trợ mô phỏng và xây dựng mô hình hiện tượng xã hội.",
+              "a": true,
+              "e": "Cần nêu giả định, dữ liệu và giới hạn của mô hình; mô phỏng không chứng minh mọi kết luận về xã hội."
+            }
+          ]
+        }
+      },
+      "ICT12_B02-C01": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "hint": "AI thiếu đạo đức, lòng cảm thông và khả năng đánh giá tình huống nhân đạo phức tạp. Giao toàn quyền điều khiển vũ khí sát thương tự động có thể gây ra thảm họa diệt chủng và vi phạm nghiêm trọng luật pháp quốc tế.",
+          "q": "Vì sao cần ngăn cấm việc giao toàn quyền quyết định cho AI điều khiển vũ khí sát thương?"
+        },
+        "set": {
+          "pts": [
+            "Nêu nguy cơ mô hình nhận diện hoặc đánh giá sai tình huống, kể cả khi hoạt động đúng thiết kế.",
+            "Giải thích vì sao quyết định có hậu quả nghiêm trọng cần trách nhiệm và giám sát của con người.",
+            "Đề xuất nguyên tắc giới hạn quyền tự động, kiểm tra độc lập và cơ chế dừng an toàn, không mô tả cách vận hành vũ khí."
+          ],
+          "hint": "Tập trung vào an toàn, trách nhiệm giải trình, hạn chế của mô hình và sự giám sát có ý nghĩa của con người."
+        }
+      }
+    },
+    "ICT12_B03": {
+      "ICT12_B03-B01": {
+        "type": "tf",
+        "expected": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Wi-Fi là chữ viết tắt của Wireless Fidelity.",
+              "a": true,
+              "e": ""
+            },
+            {
+              "k": "b",
+              "x": "Hầu hết máy tính để bàn (Desktop) đều có sẵn khả năng kết nối Wi-Fi như laptop.",
+              "a": false,
+              "e": "Máy tính để bàn thường phải lắp thêm card Wi-Fi hoặc USB Wi-Fi"
+            },
+            {
+              "k": "c",
+              "x": "Để máy tính LAN giao tiếp với Internet chỉ cần cắm cáp UTP vào cổng RJ45.",
+              "a": false,
+              "e": "Phải qua Router/Modem định tuyến ra Internet"
+            },
+            {
+              "k": "d",
+              "x": "Muốn kết nối thiết bị di động vào LAN qua trạm Wi-Fi bảo mật cần gõ đúng mật khẩu.",
+              "a": true,
+              "e": ""
+            }
+          ],
+          "q": "Xét tính đúng/sai về kết nối thiết bị mạng:"
+        },
+        "set": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Wi-Fi là công nghệ kết nối mạng cục bộ không dây dựa trên họ chuẩn IEEE 802.11.",
+              "a": true,
+              "e": "Wi-Fi dùng các chuẩn mạng không dây IEEE 802.11; không học thuộc cách giải thích tên thương mại Wireless Fidelity như một định nghĩa kỹ thuật."
+            },
+            {
+              "k": "b",
+              "x": "Mọi máy tính để bàn đều có sẵn bộ điều hợp Wi-Fi, nên không cần kiểm tra phần cứng trước khi kết nối.",
+              "a": false,
+              "e": "Có máy tích hợp Wi-Fi, có máy cần card hoặc bộ điều hợp USB tương thích; kiểm tra cấu hình thiết bị."
+            },
+            {
+              "k": "c",
+              "x": "Để máy tính LAN giao tiếp với Internet chỉ cần cắm cáp UTP vào cổng RJ45.",
+              "a": false,
+              "e": "Cắm cáp chỉ tạo kết nối vật lý; cần mạng có đường ra Internet, cấu hình IP và cổng mặc định phù hợp; DNS hỗ trợ khi truy cập bằng tên."
+            },
+            {
+              "k": "d",
+              "x": "Nếu điểm truy cập dùng mật khẩu chung WPA2/WPA3-Personal và thiết bị chưa lưu thông tin xác thực, người dùng phải cung cấp đúng thông tin xác thực để kết nối.",
+              "a": true,
+              "e": "Với chế độ Personal, thiết bị cần thông tin xác thực đúng. Mạng doanh nghiệp có thể dùng cách xác thực khác; không phải mọi Wi-Fi đều nhập mật khẩu chung."
+            }
+          ]
+        }
+      }
+    },
+    "ICT12_B04": {
+      "ICT12_B04-B01": {
+        "type": "tf",
+        "expected": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Địa chỉ IP `192.168.1.300` là một địa chỉ IPv4 hợp lệ.",
+              "a": false,
+              "e": "Mỗi octet chỉ có giá trị từ 0 đến 255; số 300 là không hợp lệ"
+            },
+            {
+              "k": "b",
+              "x": "Hệ thống tên miền DNS giúp chuyển đổi tên miền dạng chữ sang địa chỉ IP dạng số.",
+              "a": true,
+              "e": ""
+            },
+            {
+              "k": "c",
+              "x": "VNNIC là tổ chức phụ trách cấp phát tên miền tại Việt Nam.",
+              "a": true,
+              "e": ""
+            },
+            {
+              "k": "d",
+              "x": "Lệnh `ping` sử dụng giao thức ICMP để kiểm tra thông mạng.",
+              "a": true,
+              "e": ""
+            }
+          ],
+          "q": "Xét các mệnh đề về địa chỉ IP và tên miền:"
+        },
+        "set": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Địa chỉ IP `192.168.1.300` là một địa chỉ IPv4 hợp lệ.",
+              "a": false,
+              "e": "IPv4 gồm bốn octet; mỗi octet trong cách viết thập phân từ 0 đến 255, nên 300 không hợp lệ."
+            },
+            {
+              "k": "b",
+              "x": "DNS có thể phân giải tên miền thành địa chỉ IPv4 hoặc IPv6.",
+              "a": true,
+              "e": "Bản ghi A cung cấp IPv4, AAAA cung cấp IPv6. DNS còn chứa các loại bản ghi khác, không chỉ địa chỉ IP."
+            },
+            {
+              "k": "c",
+              "x": "Trung tâm Internet Việt Nam (VNNIC) quản lý tên miền quốc gia Việt Nam .vn.",
+              "a": true,
+              "e": "VNNIC quản lý hệ thống tên miền quốc gia .vn và phối hợp với các nhà đăng ký; không phải tổ chức cấp trực tiếp mọi tên miền trên thế giới."
+            },
+            {
+              "k": "d",
+              "x": "Lệnh `ping` thông thường sử dụng thông điệp ICMP Echo để kiểm tra khả năng trao đổi với đích.",
+              "a": true,
+              "e": "Phản hồi cho biết đích có thể trả lời tại thời điểm thử. Không phản hồi chưa đủ kết luận đích hỏng vì có thể bị lọc ICMP hoặc lỗi đường truyền."
+            }
+          ]
+        }
+      }
+    },
+    "ICT12_B07": {
+      "ICT12_B07-B01": {
+        "type": "tf",
+        "expected": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Phần tử `<meta>` nằm trong phần tử `<body>`.",
+              "a": false,
+              "e": "`<meta>` nằm trong phần tử `<head>`"
+            },
+            {
+              "k": "b",
+              "x": "Trong sơ đồ cây HTML, phần tử `<html>` là phần tử gốc (Root).",
+              "a": true,
+              "e": ""
+            },
+            {
+              "k": "c",
+              "x": "Các thẻ tiêu đề sắp xếp theo thứ tự giảm cấp dần từ `<h1>` đến `<h6>`.",
+              "a": true,
+              "e": ""
+            },
+            {
+              "k": "d",
+              "x": "Phần tử `<title>` dùng để mô tả tên tiêu đề trang web hiển thị trên tab trình duyệt.",
+              "a": true,
+              "e": ""
+            }
+          ],
+          "q": "Xét cấu trúc tệp HTML:"
+        },
+        "set": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Trong cấu trúc HTML thông thường, khai báo `<meta charset=\"utf-8\">` được đặt trong `<body>`.",
+              "a": false,
+              "e": "Khai báo mã hóa ký tự thuộc phần head; không đặt khai báo charset trong body."
+            },
+            {
+              "k": "b",
+              "x": "Trong cây phần tử của tài liệu HTML, phần tử `<html>` là phần tử gốc.",
+              "a": true,
+              "e": "Phần tử html bao gồm head và body; không nhầm nút Document trong DOM với phần tử gốc."
+            },
+            {
+              "k": "c",
+              "x": "Các phần tử `<h1>` đến `<h6>` biểu thị sáu cấp tiêu đề, từ cao đến thấp.",
+              "a": true,
+              "e": "Đây là cấp ngữ nghĩa của tiêu đề; CSS có thể thay đổi kích thước hiển thị. Chọn cấp theo cấu trúc nội dung."
+            },
+            {
+              "k": "d",
+              "x": "Phần tử `<title>` đặt tên tài liệu, thường được trình duyệt hiển thị trên tab.",
+              "a": true,
+              "e": "Title nằm trong head và khác với tiêu đề h1 nhìn thấy bên trong nội dung trang."
+            }
+          ]
+        }
+      }
+    },
+    "ICT10_B07": {
+      "BAI_07_GOC_TLN_01": {
+        "type": "short",
+        "expected": {
+          "pts": [],
+          "q": "Điền từ thích hợp vào chỗ trống:\n(1) Để kết nối máy tính với mạng Internet có dây, bạn cần sử dụng ........................ (cáp mạng, USB, HDMI).\n(2) Thiết bị ...................... (chuột, bàn phím, màn hình) được sử dụng để nhập dữ liệu ký tự vào máy tính."
+        },
+        "set": {
+          "pts": [
+            "(1) Cáp mạng Ethernet phù hợp.",
+            "(2) Bàn phím."
+          ]
+        }
+      },
+      "BAI_07_GOC_TL_01": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Hãy nêu các loại thiết bị số thông dụng mà bạn thường sử dụng trong học tập và công việc, và giải thích chức năng của từng loại?"
+        },
+        "set": {
+          "pts": [
+            "Nêu từ ba loại thiết bị số, ví dụ máy tính, điện thoại, máy quét.",
+            "Ghép mỗi loại với chức năng đúng (soạn bài, học trực tuyến, số hóa...).",
+            "Liên hệ ít nhất một công việc học tập cụ thể."
+          ]
+        }
+      },
+      "BAI_07_GOC_TL_02": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Khi sử dụng máy tính để làm bài tập, em cần lưu ý những điều gì để đảm bảo an toàn thông tin?"
+        },
+        "set": {
+          "pts": [
+            "Khóa màn hình và dùng mật khẩu riêng, mạnh.",
+            "Chỉ tải phần mềm/tệp từ nguồn đáng tin; cập nhật.",
+            "Sao lưu bài, đăng xuất nếu dùng máy chung."
+          ]
+        }
+      },
+      "BAI_07_GOC_TL_03": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Hãy nêu một số ứng dụng phổ biến trên điện thoại thông minh mà bạn sử dụng để hỗ trợ việc học tập và giải trí?"
+        },
+        "set": {
+          "pts": [
+            "Nêu ít nhất hai ứng dụng học tập kèm mục đích.",
+            "Nêu ít nhất hai ứng dụng giải trí kèm mục đích.",
+            "Phân biệt thời gian học với giải trí và lưu ý quyền riêng tư."
+          ]
+        }
+      },
+      "BAI_07_GOC_TL_04": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Nêu quy trình thực hành: chụp ảnh bằng điện thoại thông minh, xem thông tin chi tiết tệp ảnh và sao chép lên dịch vụ lưu trữ đám mây."
+        },
+        "set": {
+          "pts": [
+            "Chụp ảnh mẫu không chứa dữ liệu nhạy cảm.",
+            "Mở thư viện hoặc quản lý tệp, xem thông tin ảnh.",
+            "Tải bản sao lên nơi lưu trữ được phép; kiểm tra mở lại và quyền chia sẻ."
+          ]
+        }
+      },
+      "BAI_07_BS_TLN_01": {
+        "type": "short",
+        "expected": {
+          "pts": [],
+          "q": "Trong các thao tác màn hình cảm ứng, thao tác giữ và kéo ngón tay trên biểu tượng ứng dụng để đưa sang vị trí mới gọi là thao tác gì?"
+        },
+        "set": {
+          "pts": [
+            "Kéo thả (chạm giữ rồi di chuyển đến vị trí mới)."
+          ]
+        }
+      }
+    },
+    "ICT10_B08": {
+      "BAI_08_GOC_TLN_01": {
+        "type": "short",
+        "expected": {
+          "pts": [],
+          "q": "Điền từ còn thiếu vào chỗ trống:\n(1) Để kết nối các máy tính trong một mạng cục bộ, người ta thường sử dụng ......................... (bộ định tuyến, switch, modem).\n(2) Mạng .......................... (LAN, WAN, MAN) thường được sử dụng trong các văn phòng hoặc trường học."
+        },
+        "set": {
+          "pts": [
+            "(1) Switch (bộ chuyển mạch).",
+            "(2) LAN."
+          ]
+        }
+      },
+      "BAI_08_GOC_TL_01": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Mạng máy tính không ảnh hưởng đến việc giao tiếp giữa con người là nhận định đúng hay sai? Tại sao?"
+        },
+        "set": {
+          "pts": [
+            "Kết luận sai.",
+            "Nêu ít nhất hai cách mạng hỗ trợ giao tiếp từ xa, như email và họp video.",
+            "Giải thích giảm trở ngại về khoảng cách nhưng vẫn cần kết nối."
+          ]
+        }
+      },
+      "BAI_08_GOC_TL_02": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Khi sử dụng mạng Wifi công cộng, bạn cần lưu ý những điều gì để bảo vệ thông tin cá nhân?"
+        },
+        "set": {
+          "pts": [
+            "Kiểm tra đúng mạng, tắt tự động kết nối.",
+            "Tránh thao tác nhạy cảm trên mạng không tin cậy, kiểm tra tên miền và HTTPS.",
+            "Không chia sẻ OTP; đăng xuất hoặc quên mạng sau khi dùng."
+          ]
+        }
+      },
+      "BAI_08_GOC_TL_03": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Phân tích ích lợi của giải pháp thu phí không dừng (ETC) trên đường cao tốc — một ứng dụng tiêu biểu của IoT."
+        },
+        "set": {
+          "pts": [
+            "Mô tả thiết bị nhận dạng và hệ thống xử lý dữ liệu.",
+            "Nêu ích lợi: giảm dừng xe, thanh toán tự động, đối soát dữ liệu.",
+            "Nêu điều kiện hoặc rủi ro: tài khoản hợp lệ, thiết bị hoạt động, bảo vệ dữ liệu."
+          ]
+        }
+      },
+      "BAI_08_GOC_TL_04": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Internet là một ví dụ điển hình về mạng diện rộng là nhận định đúng hay sai? Giải thích tại sao?"
+        },
+        "set": {
+          "pts": [
+            "Kết luận đúng theo nghĩa Internet là mạng liên kết phạm vi toàn cầu.",
+            "Giải thích nhiều mạng độc lập được kết nối bằng router và hạ tầng đường truyền.",
+            "Không đồng nhất mọi WAN với Internet."
+          ]
+        }
+      },
+      "BAI_08_BS_TLN_01": {
+        "type": "short",
+        "expected": {
+          "pts": [],
+          "q": "Trong các mô hình dịch vụ điện toán đám mây (SaaS, PaaS, IaaS), dịch vụ cho thuê máy chủ ảo và không gian lưu trữ thuộc mô hình nào?",
+          "hint": "IaaS"
+        },
+        "set": {
+          "pts": [
+            "IaaS; khách hàng thuê tài nguyên hạ tầng như máy ảo/khối lưu trữ và tự quản phần mềm của mình."
+          ],
+          "q": "Dịch vụ cung cấp máy chủ ảo, khối lưu trữ và mạng để khách hàng tự cài đặt hệ điều hành/phần mềm thuộc mô hình nào?",
+          "hint": "IaaS (hạ tầng dưới dạng dịch vụ)."
+        }
+      },
+      "BAI_08_BS_TL_01": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "So sánh sự khác nhau cơ bản giữa mạng cục bộ (LAN) và mạng Internet về phạm vi, thiết bị kết nối chính và quyền sở hữu."
+        },
+        "set": {
+          "pts": [
+            "Phạm vi: LAN địa phương, Internet toàn cầu.",
+            "Thiết bị: switch/AP nội bộ, router liên kết mạng và hạ tầng ISP.",
+            "Quản lý: LAN có quản trị viên/chủ thể quản lý; Internet là nhiều mạng độc lập phối hợp."
+          ]
+        }
+      },
+      "BAI_08_GOC_TN_31": {
+        "type": "mcq",
+        "expected": {
+          "q": "Lưu trữ thông tin trên Internet qua Google Drive là thuê",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Phần mềm ứng dụng."
+            },
+            {
+              "k": "B",
+              "x": "Phần mềm."
+            },
+            {
+              "k": "C",
+              "x": "Phần cứng."
+            },
+            {
+              "k": "D",
+              "x": "Hạ tầng dịch vụ."
+            }
+          ],
+          "ans": "C",
+          "exp": "Thuê không gian lưu trữ trên Google Drive tương ứng với việc thuê tài nguyên phần cứng (thiết bị lưu trữ từ xa)."
+        },
+        "set": {
+          "q": "Người dùng đăng nhập Google Drive để tải, tổ chức và chia sẻ tệp qua giao diện ứng dụng. Xét theo dịch vụ mà người dùng trực tiếp sử dụng, đây phù hợp nhất với mô hình nào?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "SaaS (ứng dụng được cung cấp qua mạng)."
+            },
+            {
+              "k": "B",
+              "x": "PaaS (nền tảng triển khai ứng dụng tự viết)."
+            },
+            {
+              "k": "C",
+              "x": "IaaS (thuê máy ảo và quản lý hệ điều hành)."
+            },
+            {
+              "k": "D",
+              "x": "LAN (mạng cục bộ)."
+            }
+          ],
+          "ans": "A",
+          "exp": "Người dùng sử dụng ứng dụng quản lý tệp đã hoàn chỉnh, không quản trị máy chủ/hệ điều hành. Phân biệt với khối lưu trữ hạ tầng cho khách hàng tự triển khai hệ thống."
+        }
+      },
+      "BAI_08_GOC_TN_38": {
+        "type": "mcq",
+        "expected": {
+          "q": "Số phát biểu không đúng là:\n(1) Ứng dụng bán hàng qua mạng như Shopee, Sendo, Tiki,... là dịch vụ điện toán đám mây.\n(2) Để sử dụng dịch vụ đám mây, người dùng phải đăng kí thuê bao, thỏa thuận hạn mức sử dụng nếu phải trả phí và được cấp tài khoản truy cập.\n(3) Lưu trữ thông tin trên Internet thông qua Dropbox hay Google Drive là thuê phần mềm ứng dụng.\n(4) Các công ty chuyên làm website thuê phần mềm quản trị cơ sở dữ liệu, phần mềm quản lí tin tức là thuê phần mềm dịch vụ.\n(5) Việc cho thuê hạ tầng được viết tắt là SaaS.",
+          "opts": [
+            {
+              "k": "A",
+              "x": "5."
+            },
+            {
+              "k": "B",
+              "x": "3."
+            },
+            {
+              "k": "C",
+              "x": "4."
+            },
+            {
+              "k": "D",
+              "x": "2."
+            }
+          ],
+          "ans": "D",
+          "exp": "Có 2 phát biểu sai: (3) lưu trữ là thuê phần cứng/hạ tầng (IaaS), không phải thuê phần mềm ứng dụng; (5) cho thuê hạ tầng viết tắt là IaaS, không phải SaaS."
+        },
+        "set": {
+          "q": "Số phát biểu sai là:\n(1) IaaS cung cấp tài nguyên máy ảo, mạng và lưu trữ.\n(2) PaaS hỗ trợ triển khai ứng dụng trên nền tảng do nhà cung cấp quản lý.\n(3) SaaS yêu cầu người dùng quản trị hệ điều hành máy chủ.\n(4) Dịch vụ đám mây có thể mở rộng tài nguyên theo nhu cầu.\n(5) IaaS là viết tắt của Software as a Service.",
+          "opts": [
+            {
+              "k": "A",
+              "x": "5."
+            },
+            {
+              "k": "B",
+              "x": "3."
+            },
+            {
+              "k": "C",
+              "x": "4."
+            },
+            {
+              "k": "D",
+              "x": "2."
+            }
+          ],
+          "ans": "D",
+          "exp": "Sai ở (3): người dùng SaaS dùng ứng dụng, không quản trị máy chủ; (5): IaaS là Infrastructure as a Service."
+        }
+      },
+      "BAI_08_GOC_DS_04": {
+        "type": "tf",
+        "expected": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Điện toán đám mây không thể mở rộng tài nguyên khi cần thiết.",
+              "a": false,
+              "e": "a sai (mở rộng linh hoạt theo nhu cầu); c sai (bắt buộc có Internet để truy cập tài nguyên đám mây); b, d đúng."
+            },
+            {
+              "k": "b",
+              "x": "Doanh nghiệp có thể tiết kiệm chi phí nhờ vào điện toán đám mây.",
+              "a": true,
+              "e": "a sai (mở rộng linh hoạt theo nhu cầu); c sai (bắt buộc có Internet để truy cập tài nguyên đám mây); b, d đúng."
+            },
+            {
+              "k": "c",
+              "x": "Việc sử dụng điện toán đám mây không cần phải có kết nối Internet.",
+              "a": false,
+              "e": "a sai (mở rộng linh hoạt theo nhu cầu); c sai (bắt buộc có Internet để truy cập tài nguyên đám mây); b, d đúng."
+            },
+            {
+              "k": "d",
+              "x": "Điện toán đám mây giúp doanh nghiệp nhanh chóng thích ứng với thay đổi trong nhu cầu.",
+              "a": true,
+              "e": "a sai (mở rộng linh hoạt theo nhu cầu); c sai (bắt buộc có Internet để truy cập tài nguyên đám mây); b, d đúng."
+            }
+          ],
+          "q": "Cho đoạn thông tin:\nMột trong những lợi ích lớn của điện toán đám mây là khả năng mở rộng. Người dùng có thể tăng hoặc giảm tài nguyên theo nhu cầu mà không cần phải đầu tư vào phần cứng mới. Điều này giúp doanh nghiệp tiết kiệm chi phí và thời gian. (Nguồn: Microsoft)\nHãy đánh giá tính đúng sai của các nhận định sau:"
+        },
+        "set": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Điện toán đám mây không thể mở rộng tài nguyên khi cần thiết.",
+              "a": false,
+              "e": "a sai (mở rộng linh hoạt theo nhu cầu); c sai (bắt buộc có Internet để truy cập tài nguyên đám mây); b, d đúng."
+            },
+            {
+              "k": "b",
+              "x": "Doanh nghiệp có thể tiết kiệm chi phí nhờ vào điện toán đám mây.",
+              "a": true,
+              "e": "a sai (mở rộng linh hoạt theo nhu cầu); c sai (bắt buộc có Internet để truy cập tài nguyên đám mây); b, d đúng."
+            },
+            {
+              "k": "c",
+              "x": "Để truy cập dịch vụ đám mây từ xa, người dùng hoàn toàn không cần kết nối mạng.",
+              "a": false,
+              "e": "Cần kết nối mạng để truy cập từ xa; tệp đã đồng bộ có thể mở ngoại tuyến nhưng chưa đồng bộ thay đổi."
+            },
+            {
+              "k": "d",
+              "x": "Điện toán đám mây giúp doanh nghiệp nhanh chóng thích ứng với thay đổi trong nhu cầu.",
+              "a": true,
+              "e": "a sai (mở rộng linh hoạt theo nhu cầu); c sai (bắt buộc có Internet để truy cập tài nguyên đám mây); b, d đúng."
+            }
+          ]
+        }
+      },
+      "BAI_08_GOC_DS_05": {
+        "type": "tf",
+        "expected": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Kết nối vạn vật chỉ có thể áp dụng trong lĩnh vực công nghiệp.",
+              "a": false,
+              "e": "a sai (IoT ứng dụng cả nông nghiệp, y tế, giao thông, nhà thông minh); d sai (IoT dựa trên kết nối Internet hoặc mạng truyền thông); b, c đúng."
+            },
+            {
+              "k": "b",
+              "x": "IoT giúp các thiết bị giao tiếp và chia sẻ dữ liệu với nhau.",
+              "a": true,
+              "e": "a sai (IoT ứng dụng cả nông nghiệp, y tế, giao thông, nhà thông minh); d sai (IoT dựa trên kết nối Internet hoặc mạng truyền thông); b, c đúng."
+            },
+            {
+              "k": "c",
+              "x": "Kết nối vạn vật có thể giúp cải thiện hiệu suất trong nông nghiệp.",
+              "a": true,
+              "e": "a sai (IoT ứng dụng cả nông nghiệp, y tế, giao thông, nhà thông minh); d sai (IoT dựa trên kết nối Internet hoặc mạng truyền thông); b, c đúng."
+            },
+            {
+              "k": "d",
+              "x": "IoT không cần thiết phải có Internet để hoạt động.",
+              "a": false,
+              "e": "a sai (IoT ứng dụng cả nông nghiệp, y tế, giao thông, nhà thông minh); d sai (IoT dựa trên kết nối Internet hoặc mạng truyền thông); b, c đúng."
+            }
+          ],
+          "q": "Cho đoạn thông tin:\nKết nối vạn vật (IoT) là khái niệm chỉ việc kết nối các thiết bị vật lý với Internet để thu thập và chia sẻ dữ liệu. IoT có thể cải thiện hiệu suất trong nhiều lĩnh vực, từ nông nghiệp đến y tế. (Nguồn: Gartner)\nHãy đánh giá tính đúng sai của các nhận định sau:"
+        },
+        "set": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Kết nối vạn vật chỉ có thể áp dụng trong lĩnh vực công nghiệp.",
+              "a": false,
+              "e": "a sai (IoT ứng dụng cả nông nghiệp, y tế, giao thông, nhà thông minh); d sai (IoT dựa trên kết nối Internet hoặc mạng truyền thông); b, c đúng."
+            },
+            {
+              "k": "b",
+              "x": "IoT giúp các thiết bị giao tiếp và chia sẻ dữ liệu với nhau.",
+              "a": true,
+              "e": "a sai (IoT ứng dụng cả nông nghiệp, y tế, giao thông, nhà thông minh); d sai (IoT dựa trên kết nối Internet hoặc mạng truyền thông); b, c đúng."
+            },
+            {
+              "k": "c",
+              "x": "Kết nối vạn vật có thể giúp cải thiện hiệu suất trong nông nghiệp.",
+              "a": true,
+              "e": "a sai (IoT ứng dụng cả nông nghiệp, y tế, giao thông, nhà thông minh); d sai (IoT dựa trên kết nối Internet hoặc mạng truyền thông); b, c đúng."
+            },
+            {
+              "k": "d",
+              "x": "Mọi cảm biến trong hệ thống IoT đều bắt buộc kết nối trực tiếp với Internet công cộng.",
+              "a": false,
+              "e": "Thiết bị có thể dùng mạng nội bộ hoặc gateway; dữ liệu có thể được xử lý cục bộ."
+            }
+          ]
+        }
+      }
+    },
+    "ICT10_B09": {
+      "BAI_09_GOC_TLN_01": {
+        "type": "short",
+        "expected": {
+          "pts": [],
+          "q": "Điền từ còn thiếu vào chỗ trống:\n(1) Mật khẩu nên có ít nhất ................................ ký tự và bao gồm chữ hoa, chữ thường, số và ký tự đặc biệt.\n(2) Một trong những cách đơn giản nhất để bảo vệ tài khoản trực tuyến trên máy công cộng là ............ (đăng nhập, đăng ký, đăng xuất) sau khi sử dụng.",
+          "hint": "(1) 8; (2) đăng xuất"
+        },
+        "set": {
+          "pts": [
+            "(1) Dài và duy nhất cho từng tài khoản; có thể dùng cụm mật khẩu dễ nhớ nhưng khó đoán.",
+            "(2) Đăng xuất."
+          ],
+          "q": "Điền từ còn thiếu: (1) Mật khẩu tài khoản nên đủ dài và __________ cho từng tài khoản. (2) Khi dùng máy công cộng, sau khi sử dụng nên __________ khỏi tài khoản.",
+          "hint": "(1) duy nhất (không dùng lại); (2) đăng xuất."
+        }
+      },
+      "BAI_09_GOC_TL_01": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Khi nhận được một email lạ yêu cầu cung cấp thông tin cá nhân hoặc nhấn vào đường link xác nhận tài khoản ngân hàng, bạn sẽ xử lý như thế nào?"
+        },
+        "set": {
+          "pts": [
+            "Không nhấp liên kết, mở tệp lạ hoặc cung cấp OTP/mật khẩu.",
+            "Xác minh độc lập qua kênh chính thức đã biết, không dùng số trong email.",
+            "Báo cáo thư giả mạo và nhờ giáo viên/người lớn khi cần."
+          ]
+        }
+      },
+      "BAI_09_GOC_TL_02": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Phân tích các nguy cơ tiềm ẩn khi sử dụng mạng xã hội và cách phòng tránh chúng?"
+        },
+        "set": {
+          "pts": [
+            "Nêu ít nhất ba rủi ro khác nhau: tin giả, bắt nạt, lộ dữ liệu, lừa đảo.",
+            "Ghép mỗi rủi ro với ít nhất một biện pháp thích hợp.",
+            "Nêu cách báo cáo hoặc tìm hỗ trợ nếu đã gặp sự cố."
+          ]
+        }
+      },
+      "BAI_09_GOC_TL_03": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Tìm hiểu và trình bày khái niệm tấn công từ chối dịch vụ (DoS/DDoS).",
+          "hint": "Là kiểu tấn công sử dụng nhiều máy tính bị nhiễm mã độc (Zombie/Botnet) đồng loạt gửi lượng lớn yêu cầu giả đến máy chủ mục tiêu làm quá tải tài nguyên, khiến hệ thống tê liệt và người dùng hợp pháp không thể truy cập."
+        },
+        "set": {
+          "pts": [
+            "DoS là làm tài nguyên/dịch vụ không đáp ứng người dùng hợp lệ.",
+            "DDoS là DoS phân tán từ nhiều nguồn; không phải mọi DoS đều có botnet.",
+            "Nêu tác động và biện pháp phòng vệ ở mức khái niệm; không thực hiện tấn công."
+          ],
+          "hint": "DoS làm dịch vụ mất khả năng phục vụ người dùng hợp lệ. DDoS là dạng phân tán từ nhiều nguồn. Ví dụ ở mức khái niệm: máy chủ bị quá tải. Phòng vệ gồm giám sát, giới hạn lưu lượng và hỗ trợ từ quản trị viên/nhà cung cấp mạng."
+        }
+      },
+      "BAI_09_GOC_TN_29": {
+        "type": "mcq",
+        "expected": {
+          "q": "Theo em biện pháp nào không giúp chia sẻ thông tin một cách an toàn trong môi trường số?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Tin tưởng hoàn toàn các địa chỉ bắt đầu bằng https://..."
+            },
+            {
+              "k": "B",
+              "x": "Thay đổi mật khẩu các tài khoản mạng sau một thời gian sử dụng."
+            },
+            {
+              "k": "C",
+              "x": "Đặt và sử dụng mật khẩu mạnh cho các tài khoản mạng."
+            },
+            {
+              "k": "D",
+              "x": "Không tùy tiện tiết lộ thông tin cá nhân của bản thân hay của người khác trên mạng xã hội."
+            }
+          ],
+          "ans": "A",
+          "exp": "Trang web lừa đảo (phishing) hiện nay cũng có thể dùng chứng chỉ HTTPS, do đó không được tin tưởng tuyệt đối chỉ dựa vào https://."
+        },
+        "set": {
+          "q": "Biện pháp nào không đủ để bảo đảm trang web là đáng tin?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Chỉ nhìn thấy HTTPS rồi tin hoàn toàn."
+            },
+            {
+              "k": "B",
+              "x": "Xác minh tên miền qua nguồn chính thức."
+            },
+            {
+              "k": "C",
+              "x": "Dùng mật khẩu duy nhất cho mỗi tài khoản."
+            },
+            {
+              "k": "D",
+              "x": "Không tùy tiện tiết lộ thông tin cá nhân."
+            }
+          ],
+          "ans": "A",
+          "exp": "HTTPS bảo vệ kết nối, không bảo đảm nội dung hay chủ thể trang web đáng tin."
+        }
+      },
+      "BAI_09_BS_TN_02": {
+        "type": "mcq",
+        "expected": {
+          "q": "Để phòng tránh rủi ro khi phần mềm hệ thống phát hiện lỗ hổng bảo mật, người dùng nên làm gì?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Tắt tính năng cập nhật tự động."
+            },
+            {
+              "k": "B",
+              "x": "Sử dụng phần mềm có bản quyền và cập nhật bản vá thường xuyên."
+            },
+            {
+              "k": "C",
+              "x": "Xóa hết các tệp hệ thống."
+            },
+            {
+              "k": "D",
+              "x": "Chỉ dùng máy tính ở chế độ ngoại tuyến."
+            }
+          ],
+          "ans": "B",
+          "exp": "Phần mềm có bản quyền sẽ nhận được các bản vá lỗ hổng bảo mật kịp thời từ nhà phát triển."
+        },
+        "set": {
+          "q": "Để giảm rủi ro từ lỗ hổng đã được nhà phát triển công bố bản vá, người dùng nên làm gì?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Tắt cập nhật."
+            },
+            {
+              "k": "B",
+              "x": "Dùng phần mềm từ nguồn hợp pháp, còn hỗ trợ và cài đặt bản vá phù hợp."
+            },
+            {
+              "k": "C",
+              "x": "Xóa tệp hệ thống."
+            },
+            {
+              "k": "D",
+              "x": "Bỏ qua vì đã có phần mềm diệt virus."
+            }
+          ],
+          "ans": "B",
+          "exp": "Bản vá giúp khắc phục lỗ hổng; cần phần mềm còn được hỗ trợ. Có giấy phép không bảo đảm luôn có bản vá."
+        }
+      },
+      "BAI_09_GOC_DS_02": {
+        "type": "tf",
+        "expected": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Virus chỉ hoạt động khi người dùng mở tệp tin bị nhiễm.",
+              "a": true,
+              "e": "b sai vì Trojan thường phải lừa người dùng cài đặt/chạy; d sai vì điện thoại thông minh cũng bị mã độc tấn công."
+            },
+            {
+              "k": "b",
+              "x": "Trojan có thể tự lây lan mà không cần sự can thiệp của người dùng.",
+              "a": false,
+              "e": "b sai vì Trojan thường phải lừa người dùng cài đặt/chạy; d sai vì điện thoại thông minh cũng bị mã độc tấn công."
+            },
+            {
+              "k": "c",
+              "x": "Worm là một loại phần mềm độc hại có khả năng tự sao chép và lây lan qua mạng.",
+              "a": true,
+              "e": "b sai vì Trojan thường phải lừa người dùng cài đặt/chạy; d sai vì điện thoại thông minh cũng bị mã độc tấn công."
+            },
+            {
+              "k": "d",
+              "x": "Phần mềm độc hại không thể gây hại cho điện thoại di động.",
+              "a": false,
+              "e": "b sai vì Trojan thường phải lừa người dùng cài đặt/chạy; d sai vì điện thoại thông minh cũng bị mã độc tấn công."
+            }
+          ],
+          "q": "Cho đoạn thông tin:\nPhần mềm độc hại (malware) bao gồm nhiều loại, như virus, trojan và worm, có thể gây hại cho máy tính và dữ liệu của người dùng. Chúng thường lây lan qua email hoặc tải xuống từ các trang web không an toàn. (Nguồn: Norton)\nHãy đánh giá tính đúng sai của các nhận định sau:"
+        },
+        "set": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Virus máy tính thường gắn vào tệp hoặc chương trình chủ và hoạt động khi mã nhiễm được thực thi.",
+              "a": true,
+              "e": "Không giới hạn ở thao tác người dùng mở tệp; mã nhiễm cũng có thể chạy qua tác vụ tự động."
+            },
+            {
+              "k": "b",
+              "x": "Trojan có thể tự lây lan mà không cần sự can thiệp của người dùng.",
+              "a": false,
+              "e": "b sai vì Trojan thường phải lừa người dùng cài đặt/chạy; d sai vì điện thoại thông minh cũng bị mã độc tấn công."
+            },
+            {
+              "k": "c",
+              "x": "Worm là một loại phần mềm độc hại có khả năng tự sao chép và lây lan qua mạng.",
+              "a": true,
+              "e": "b sai vì Trojan thường phải lừa người dùng cài đặt/chạy; d sai vì điện thoại thông minh cũng bị mã độc tấn công."
+            },
+            {
+              "k": "d",
+              "x": "Phần mềm độc hại không thể gây hại cho điện thoại di động.",
+              "a": false,
+              "e": "b sai vì Trojan thường phải lừa người dùng cài đặt/chạy; d sai vì điện thoại thông minh cũng bị mã độc tấn công."
+            }
+          ]
+        }
+      }
+    },
+    "ICT10_B10": {
+      "BAI_10_GOC_TLN_01": {
+        "type": "short",
+        "expected": {
+          "pts": [],
+          "q": "Điền từ còn thiếu vào chỗ trống:\n(1) Tài nguyên trên Internet có thể bao gồm .......................................................................\n(2) Để tìm kiếm thông tin từ một trang web cụ thể, bạn có thể sử dụng cú pháp ....................................... (site:, file:, link:)."
+        },
+        "set": {
+          "pts": [
+            "(1) Nêu ví dụ đúng như văn bản, ảnh, âm thanh, video hoặc tài liệu số.",
+            "(2) site:."
+          ]
+        }
+      },
+      "BAI_10_GOC_TL_01": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Hãy nêu các bước cơ bản để tìm kiếm thông tin hiệu quả trên Internet?"
+        },
+        "set": {
+          "pts": [
+            "Xác định mục tiêu và từ khóa cụ thể.",
+            "Dùng công cụ tìm kiếm; thêm cụm từ chính xác hoặc bộ lọc khi phù hợp.",
+            "Đối chiếu tác giả, thời điểm, độ tin cậy và ghi nguồn."
+          ]
+        }
+      },
+      "BAI_10_GOC_TL_02": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Tất cả thông tin trên Internet đều chính xác và đáng tin cậy có đúng hay không? Vì sao?"
+        },
+        "set": {
+          "pts": [
+            "Kết luận không đúng.",
+            "Giải thích ít nhất hai nguyên nhân: sai lệch, lỗi thời, chủ quan.",
+            "Nêu biện pháp kiểm tra bằng nguồn độc lập và nguồn chính thức."
+          ]
+        }
+      },
+      "BAI_10_GOC_TL_03": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Phân tích lợi ích và nhược điểm của việc khai thác tài nguyên trên Internet trong học tập?"
+        },
+        "set": {
+          "pts": [
+            "Nêu ít nhất hai lợi ích học tập thực tế.",
+            "Nêu ít nhất hai nhược điểm/rủi ro, ví dụ thông tin sai và sao chép thụ động.",
+            "Đề xuất cách khai thác hiệu quả, có dẫn nguồn."
+          ]
+        }
+      },
+      "BAI_10_GOC_TL_04": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Việc sử dụng từ khóa phù hợp có thể giúp cải thiện kết quả tìm kiếm trên Internet là nhận định đúng hay sai? Hãy nêu một ví dụ cụ thể?"
+        },
+        "set": {
+          "pts": [
+            "Kết luận đúng: từ khóa cụ thể giúp thu hẹp kết quả.",
+            "So sánh một truy vấn chung với truy vấn cụ thể đúng chủ đề.",
+            "Giải thích vì sao truy vấn tốt hơn; vẫn kiểm chứng kết quả."
+          ]
+        }
+      },
+      "BAI_10_BS_TLN_01": {
+        "type": "short",
+        "expected": {
+          "pts": [],
+          "q": "Để tìm kiếm chính xác các tệp trình chiếu PowerPoint (.pptx) về chủ đề 'Mạng máy tính' trên Google, em sử dụng toán tử tìm kiếm nào kèm theo từ khóa?"
+        },
+        "set": {
+          "pts": [
+            "filetype:pptx; có thể kết hợp từ khóa Mạng máy tính để thu hẹp kết quả."
+          ]
+        }
+      }
+    },
+    "ICT10_B11": {
+      "BAI_11_GOC_TLN_01": {
+        "type": "short",
+        "expected": {
+          "pts": [],
+          "q": "Điền từ thích hợp vào chỗ trống:\n(1) Khi sử dụng tài liệu từ Internet, bạn cần ghi rõ .......................... (tác giả, nhà xuất bản, ngày phát hành) để tôn trọng bản quyền.\n(2) Hành vi ................................ (sao chép, chia sẻ, phát tán) tài liệu không có sự cho phép của tác giả là vi phạm bản quyền.",
+          "hint": "(1) tác giả (và nguồn trích dẫn); (2) sao chép / phát tán"
+        },
+        "set": {
+          "pts": [
+            "(1) Tác giả và nguồn trích dẫn.",
+            "(2) Kiểm tra giấy phép hoặc xin phép chủ thể có quyền khi cần, không tự ý sao chép/phát tán."
+          ],
+          "q": "Điền hai ý: (1) Khi trích dẫn tài liệu, ghi rõ __________ và nguồn. (2) Trước khi sao chép hoặc phát tán tác phẩm, cần kiểm tra __________ hoặc xin phép khi cần.",
+          "hint": "(1) tác giả; (2) giấy phép/quyền sử dụng."
+        }
+      },
+      "BAI_11_GOC_TL_01": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Trong đại dịch Covid-19, một người dùng Facebook đã chia sẻ tin 'Bắt đầu từ ngày 28/3/2020, toàn thành phố Hồ Chí Minh sẽ bị phong tỏa trong 14 ngày...'. Khi bị triệu tập để xử phạt, người này chứng minh rằng anh ta chỉ chia sẻ lại một tin chứ không tự bịa ra. Người này sai ở đâu?",
+          "hint": "Người này sai ở chỗ không kiểm chứng tính xác thực của thông tin mà đã vội chia sẻ phát tán, gây hoang mang dư luận, vi phạm điểm d khoản 1 Điều 8 Luật An ninh mạng và bị xử phạt theo điểm d khoản 1 Điều 101 Nghị định 15/2020/NĐ-CP."
+        },
+        "set": {
+          "pts": [
+            "Nhận ra việc chia sẻ lại vẫn có thể gây lan truyền thông tin sai.",
+            "Nêu trách nhiệm kiểm chứng trước khi đăng, đính chính hoặc gỡ thông tin sai nếu đã chia sẻ.",
+            "Không kết luận mức xử phạt nếu chưa biết tình tiết và văn bản có hiệu lực."
+          ],
+          "hint": "Chia sẻ lại thông tin chưa kiểm chứng có thể làm tin sai lan rộng. Cần xác minh với nguồn chính thức, không đăng tiếp, đính chính nếu đã chia sẻ. Xử lý pháp lý tùy tình tiết và quy định có hiệu lực."
+        }
+      },
+      "BAI_11_GOC_TL_02": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "An nhắc Bình về việc Bình dùng phần mềm lậu và giảng giải quy định về quyền tác giả. Bình bảo: 'Trước đây mình không biết, mà không biết là không có lỗi'. Quan niệm của Bình có đúng không? Vì sao?",
+          "hint": "Không đúng. Theo nguyên tắc pháp luật, mọi công dân đều có nghĩa vụ tìm hiểu và tuân thủ pháp luật; việc không biết quy định không miễn trừ trách nhiệm khi thực hiện hành vi vi phạm bản quyền."
+        },
+        "set": {
+          "pts": [
+            "Không đồng ý coi việc không biết quy định là lý do để tự ý dùng phần mềm.",
+            "Giải thích cần kiểm tra giấy phép, quyền sử dụng và nguồn cung cấp.",
+            "Đề xuất gỡ bản không được phép, chọn phần mềm hợp pháp hoặc xin phép."
+          ],
+          "hint": "Không biết quy định không phải lý do để tùy tiện dùng bản sao không được phép. Kiểm tra giấy phép, chọn phần mềm được cấp phép hoặc thay thế bằng phần mềm hợp pháp."
+        }
+      },
+      "BAI_11_GOC_TL_03": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Khi em muốn sử dụng một bài hát trong video của mình đăng lên mạng, em sẽ làm gì để đảm bảo không vi phạm bản quyền?",
+          "hint": "Sử dụng kho nhạc miễn phí bản quyền (như YouTube Audio Library, nhạc giấy phép Creative Commons phù hợp), hoặc liên hệ xin phép và trả phí bản quyền cho chủ sở hữu trước khi sử dụng."
+        },
+        "set": {
+          "pts": [
+            "Chọn tác phẩm tự tạo, được cấp phép phù hợp hoặc xin phép chủ thể có quyền.",
+            "Kiểm tra phạm vi quyền đối với cả bản nhạc và bản ghi, điều kiện nền tảng.",
+            "Lưu giấy phép và ghi công nếu giấy phép yêu cầu."
+          ],
+          "hint": "Dùng nhạc do mình sáng tác, nhạc có giấy phép phù hợp, hoặc xin phép chủ thể có quyền. Kiểm tra cả tác phẩm và bản ghi; ghi công và giữ bằng chứng quyền sử dụng."
+        }
+      },
+      "BAI_11_BS_TLN_01": {
+        "type": "short",
+        "expected": {
+          "pts": [],
+          "q": "Trong Nghị định 15/2020/NĐ-CP, điều khoản nào thường được áp dụng để xử phạt vi phạm hành chính đối với hành vi cung cấp, chia sẻ thông tin giả mạo, sai sự thật trên mạng xã hội?",
+          "hint": "Điều 101"
+        },
+        "set": {
+          "pts": [
+            "Tra cứu văn bản có hiệu lực tại cơ sở dữ liệu pháp luật chính thức; ghi số văn bản, điều/khoản, ngày hiệu lực.",
+            "Không dựa vào số điều hoặc mức phạt trong tài liệu học cũ khi chưa xác minh."
+          ],
+          "q": "Khi cần biết quy định xử lý hành vi chia sẻ sai sự thật hiện hành, em cần tra cứu ở đâu và ghi những thông tin nào?",
+          "hint": "Tra cứu cơ sở dữ liệu quốc gia về văn bản pháp luật hoặc cổng văn bản cơ quan có thẩm quyền; kiểm tra số hiệu, điều khoản và hiệu lực."
+        }
+      },
+      "BAI_11_BS_TL_01": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Phân biệt sự khác nhau giữa vi phạm đạo đức và vi phạm pháp luật trong môi trường số, cho ví dụ minh họa mỗi loại.",
+          "hint": "Vi phạm đạo đức là hành vi đi ngược chuẩn mực ứng xử cộng đồng, bị xã hội lên án (ví dụ: nói trống không, bình luận thiếu lịch sự). Vi phạm pháp luật là hành vi trái các điều cấm trong luật định và bị nhà nước xử phạt hành chính hoặc hình sự (ví dụ: tung tin giả về dịch bệnh, lừa đảo chiếm đoạt tài sản, phát tán phần mềm lậu)."
+        },
+        "set": {
+          "pts": [
+            "Giải thích đạo đức dựa trên chuẩn mực ứng xử; pháp luật dựa trên quy định có hiệu lực.",
+            "Nêu ví dụ ứng xử thiếu lịch sự và ví dụ hành vi có thể trái pháp luật như lừa đảo.",
+            "Nhận ra hai nhóm có thể giao nhau; không tự kết luận trách nhiệm pháp lý cụ thể."
+          ],
+          "hint": "Đạo đức liên quan chuẩn mực cộng đồng; pháp luật liên quan quy định bắt buộc đang có hiệu lực. Một hành vi có thể thuộc cả hai nhóm. Hãy nêu ví dụ và không kết luận chế tài khi thiếu tình tiết."
+        }
+      },
+      "BAI_11_GOC_TN_04": {
+        "type": "mcq",
+        "expected": {
+          "q": "Luật An ninh mạng của Việt Nam được Quốc hội ban hành năm",
+          "opts": [
+            {
+              "k": "A",
+              "x": "2017."
+            },
+            {
+              "k": "B",
+              "x": "2018."
+            },
+            {
+              "k": "C",
+              "x": "2019."
+            },
+            {
+              "k": "D",
+              "x": "2020."
+            }
+          ],
+          "ans": "B",
+          "exp": "Luật An ninh mạng số 24/2018/QH14 được thông qua ngày 12/6/2018 (có hiệu lực từ 01/01/2019)."
+        },
+        "set": {
+          "q": "Khi tìm quy định an toàn trên không gian mạng hiện hành, nguồn nào đáng ưu tiên?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Bài đăng ẩn danh."
+            },
+            {
+              "k": "B",
+              "x": "Cổng văn bản chính thức có thông tin hiệu lực."
+            },
+            {
+              "k": "C",
+              "x": "Ảnh chụp không ghi nguồn."
+            },
+            {
+              "k": "D",
+              "x": "Một bình luận mạng xã hội."
+            }
+          ],
+          "ans": "B",
+          "exp": "Nguồn chính thức và thông tin hiệu lực hỗ trợ kiểm tra quy định; tài liệu cũ có thể đã được sửa đổi."
+        }
+      },
+      "BAI_11_GOC_TN_07": {
+        "type": "mcq",
+        "expected": {
+          "q": "Ngày 25 tháng 6 năm 2019 (văn bản hợp nhất/sửa đổi 2019), Quốc hội Việt Nam ban hành/sửa đổi Luật gì quy định quyền tác giả đối với tác phẩm?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Luật sở hữu."
+            },
+            {
+              "k": "B",
+              "x": "Luật tác giả."
+            },
+            {
+              "k": "C",
+              "x": "Luật sở hữu trí tuệ."
+            },
+            {
+              "k": "D",
+              "x": "Luật bản quyền."
+            }
+          ],
+          "ans": "C",
+          "exp": "Luật Sở hữu trí tuệ quy định chi tiết về quyền tác giả và quyền liên quan."
+        },
+        "set": {
+          "q": "Để sử dụng một tác phẩm của người khác trong sản phẩm số, vấn đề nào cần kiểm tra?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Tên tệp ngắn hay dài."
+            },
+            {
+              "k": "B",
+              "x": "Màu sắc của biểu tượng."
+            },
+            {
+              "k": "C",
+              "x": "Quyền tác giả và điều kiện giấy phép."
+            },
+            {
+              "k": "D",
+              "x": "Kích thước màn hình."
+            }
+          ],
+          "ans": "C",
+          "exp": "Quyền tác giả và giấy phép quyết định phạm vi được sử dụng; không suy từ việc tệp có thể tải xuống."
+        }
+      },
+      "BAI_11_GOC_TN_27": {
+        "type": "mcq",
+        "expected": {
+          "q": "Cho các Khoản sau:\n1. Chiếm đoạt quyền tác giả đối với tác phẩm văn học, nghệ thuật, khoa học.\n2. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi xuyên tạc tác phẩm gây phương hại đến danh dự và uy tín của tác giả.\n3. Công bố, phân phối tác phẩm mà không được phép của tác giả.\n5. Sửa chữa, cắt xén hoặc xuyên tạc tác phẩm dưới bất kì hình thức nào gây phương hại đến danh dự và uy tín của tác giả.\nCác Khoản nào trên đây thuộc Điều 28 Luật Sở hữu trí tuệ quy định về Hành vi xâm hại quyền tác giả?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Khoản 2, 3, 5."
+            },
+            {
+              "k": "B",
+              "x": "Khoản 1, 2, 5."
+            },
+            {
+              "k": "C",
+              "x": "Khoản 1, 3, 5."
+            },
+            {
+              "k": "D",
+              "x": "Khoản 1, 2, 3."
+            }
+          ],
+          "ans": "C",
+          "exp": "Khoản 1, 3, 5 quy định các hành vi xâm phạm quyền tác giả trong Điều 28 Luật SHTT; nội dung mục 2 là mức phạt hành chính thuộc Nghị định xử phạt."
+        },
+        "set": {
+          "q": "Hành vi nào thể hiện tôn trọng quyền tác giả khi làm sản phẩm số?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Mạo danh tác giả."
+            },
+            {
+              "k": "B",
+              "x": "Xóa thông tin ghi công mà giấy phép yêu cầu."
+            },
+            {
+              "k": "C",
+              "x": "Dùng tài liệu theo giấy phép phù hợp, ghi công theo điều kiện."
+            },
+            {
+              "k": "D",
+              "x": "Đăng lại toàn bộ tài liệu hạn chế mà không kiểm tra quyền."
+            }
+          ],
+          "ans": "C",
+          "exp": "Cần tuân thủ điều kiện cấp phép và ghi công; việc có tệp không đồng nghĩa có quyền sử dụng mọi cách."
+        }
+      },
+      "BAI_11_GOC_TN_28": {
+        "type": "mcq",
+        "expected": {
+          "q": "Cho các Điểm sau:\nb) Trích dẫn hợp lí tác phẩm mà không làm sai ý tác giả để bình luận hoặc minh họa trong tác phẩm của mình;\nd) Trích dẫn tác phẩm để giảng dạy trong nhà trường mà không làm sai ý tác giả, không nhằm mục đích thương mại;\ne) Biểu diễn tác phẩm sân khấu, loại hình biểu diễn nghệ thuật khác trong các buổi sinh hoạt văn hóa, tuyên truyền cổ động không thu tiền dưới bất kì hình thức nào;\nh) Cung cấp, chia sẻ đường dẫn đến thông tin trên mạng có nội dung cấm.\nCác Điểm nào thuộc Khoản 1 Điều 25 Luật Sở hữu trí tuệ (Các trường hợp sử dụng tác phẩm đã công bố không phải xin phép, không phải trả tiền nhuận bút thù lao)?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Điểm d, e, h."
+            },
+            {
+              "k": "B",
+              "x": "Điểm b, d, h."
+            },
+            {
+              "k": "C",
+              "x": "Điểm b, e, h."
+            },
+            {
+              "k": "D",
+              "x": "Điểm b, d, e."
+            }
+          ],
+          "ans": "D",
+          "exp": "Các điểm b, d, e là trường hợp ngoại lệ sử dụng hợp lý không cần xin phép/trả thù lao; điểm h là hành vi bị cấm."
+        },
+        "set": {
+          "q": "Khi trích một đoạn tài liệu cho bài thuyết trình, phương án nào phù hợp nhất?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Sao chép toàn bộ sách vì mục đích học."
+            },
+            {
+              "k": "B",
+              "x": "Bỏ nguồn vì không bán sản phẩm."
+            },
+            {
+              "k": "C",
+              "x": "Chỉnh nội dung làm sai ý tác giả."
+            },
+            {
+              "k": "D",
+              "x": "Kiểm tra quyền sử dụng, trích phần cần thiết, giữ đúng ý và ghi nguồn."
+            }
+          ],
+          "ans": "D",
+          "exp": "Mục đích học tập không tự động cho phép mọi hình thức sao chép. Cần kiểm tra điều kiện cụ thể."
+        }
+      },
+      "BAI_11_GOC_TN_29": {
+        "type": "mcq",
+        "expected": {
+          "q": "Theo Điều 11 Nghị định 131/2013/NĐ-CP, hành vi công bố tác phẩm mà không được phép của chủ sở hữu quyền tác giả theo quy định sẽ bị phạt tiền từ",
+          "opts": [
+            {
+              "k": "A",
+              "x": "3.000.000 đồng đến 5.000.000 đồng."
+            },
+            {
+              "k": "B",
+              "x": "5.000.000 đồng đến 10.000.000 đồng."
+            },
+            {
+              "k": "C",
+              "x": "10.000.000 đồng đến 20.000.000 đồng."
+            },
+            {
+              "k": "D",
+              "x": "20.000.000 đồng đến 30.000.000 đồng."
+            }
+          ],
+          "ans": "B",
+          "exp": "Khoản 1 Điều 11 Nghị định 131/2013/NĐ-CP quy định mức phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi công bố tác phẩm không được phép."
+        },
+        "set": {
+          "q": "Một tài liệu học ghi mức xử phạt từ văn bản cũ. Trước khi sử dụng con số đó trong bài báo cáo hiện nay, em nên làm gì?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Chép nguyên mức phạt."
+            },
+            {
+              "k": "B",
+              "x": "Kiểm tra văn bản có hiệu lực, điều khoản và tình tiết liên quan."
+            },
+            {
+              "k": "C",
+              "x": "Chọn mức phạt lớn nhất."
+            },
+            {
+              "k": "D",
+              "x": "Tin bài đăng có nhiều lượt thích."
+            }
+          ],
+          "ans": "B",
+          "exp": "Mức xử lý có thể thay đổi theo văn bản và tình tiết; cần xác minh trước khi kết luận."
+        }
+      },
+      "BAI_11_GOC_TN_30": {
+        "type": "mcq",
+        "expected": {
+          "q": "Trang web của một công ty kinh doanh trò chơi trực tuyến có đăng bản giới thiệu về trò chơi được dịch và lấy video minh họa từ trang web nhà sản xuất nước ngoài nhưng chưa xin phép. Công ty đã vi phạm Luật Sở hữu trí tuệ tại các khoản nào của Điều 28?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Khoản 7, 8, 10."
+            },
+            {
+              "k": "B",
+              "x": "Khoản 1, 8, 10."
+            },
+            {
+              "k": "C",
+              "x": "Khoản 7, 9, 10."
+            },
+            {
+              "k": "D",
+              "x": "Khoản 1, 8, 11."
+            }
+          ],
+          "ans": "A",
+          "exp": "Công ty vi phạm khoản 7 (làm tác phẩm phái sinh/dịch không phép), khoản 8 (sử dụng không xin phép/trả thù lao) và khoản 10 (truyền đạt tác phẩm đến công chúng qua mạng không phép)."
+        },
+        "set": {
+          "q": "Một công ty muốn dùng bản giới thiệu đã dịch và video minh họa từ website nhà sản xuất nước ngoài. Việc cần làm trước khi đăng là gì?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Kiểm tra quyền dịch, quyền sử dụng video và xin phép nếu cần."
+            },
+            {
+              "k": "B",
+              "x": "Đổi tên tệp video."
+            },
+            {
+              "k": "C",
+              "x": "Chèn logo công ty để thành tác phẩm của mình."
+            },
+            {
+              "k": "D",
+              "x": "Chỉ ghi tên trang nguồn, không kiểm tra quyền."
+            }
+          ],
+          "ans": "A",
+          "exp": "Ghi nguồn không thay thế giấy phép sử dụng; dịch và đăng video có thể liên quan các quyền khác nhau."
+        }
+      },
+      "BAI_11_GOC_TN_32": {
+        "type": "mcq",
+        "expected": {
+          "q": "An mượn sách của bạn rồi đem đi photo một bản để có sách học. Theo em, việc đó có vi phạm quyền tác giả không, vì sao?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Có. Vì An đã tự ý sao chép tác phẩm mà không xin phép tác giả cũng như không trả tiền nhuận bút, thù lao."
+            },
+            {
+              "k": "B",
+              "x": "Không. Vì tuy An đã tự ý sao chép tác phẩm, không xin phép tác giả nhưng chỉ để sử dụng cá nhân, phục vụ nghiên cứu, học tập."
+            },
+            {
+              "k": "C",
+              "x": "Không. Vì tuy An đã tự ý sao chép tác phẩm, không xin phép tác giả nhưng chỉ sao chép một bản."
+            },
+            {
+              "k": "D",
+              "x": "Có. Vì dù sao chép tác phẩm vì mục đích gì mà không xin phép tác giả thì vẫn là vi phạm quyền tác giả."
+            }
+          ],
+          "ans": "B",
+          "exp": "Theo Điều 25 Luật Sở hữu trí tuệ, tự sao chép một bản nhằm mục đích nghiên cứu khoa học, học tập của cá nhân (không thương mại) là trường hợp không phải xin phép và không phải trả tiền nhuận bút."
+        },
+        "set": {
+          "q": "An muốn sao chép tài liệu để học. Cách xử lý thận trọng nhất là gì?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Mọi bản sao cá nhân đều được phép."
+            },
+            {
+              "k": "B",
+              "x": "Kiểm tra điều kiện sử dụng, giấy phép hoặc ngoại lệ áp dụng; chọn phần tài liệu cần thiết."
+            },
+            {
+              "k": "C",
+              "x": "Chỉ cần sao chép một bản là luôn hợp pháp."
+            },
+            {
+              "k": "D",
+              "x": "Không bao giờ được trích bất kỳ phần nào."
+            }
+          ],
+          "ans": "B",
+          "exp": "Không thể kết luận chỉ dựa trên số bản hoặc mục đích học; phải đối chiếu điều kiện cụ thể."
+        }
+      },
+      "BAI_11_GOC_DS_01": {
+        "type": "tf",
+        "expected": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Bản quyền chỉ áp dụng cho các tác phẩm nghệ thuật.",
+              "a": false,
+              "e": "a sai (áp dụng cho cả văn học, khoa học, phần mềm); b, c đúng; d đúng vì quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và thể hiện dưới hình thức vật chất nhất định."
+            },
+            {
+              "k": "b",
+              "x": "Việc sao chép một tác phẩm mà không có sự cho phép của tác giả là vi phạm bản quyền.",
+              "a": true,
+              "e": "a sai (áp dụng cho cả văn học, khoa học, phần mềm); b, c đúng; d đúng vì quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và thể hiện dưới hình thức vật chất nhất định."
+            },
+            {
+              "k": "c",
+              "x": "Tác giả có quyền quyết định ai có thể sử dụng tác phẩm của mình.",
+              "a": true,
+              "e": "a sai (áp dụng cho cả văn học, khoa học, phần mềm); b, c đúng; d đúng vì quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và thể hiện dưới hình thức vật chất nhất định."
+            },
+            {
+              "k": "d",
+              "x": "Bản quyền không cần thiết phải được đăng ký để có hiệu lực.",
+              "a": true,
+              "e": "a sai (áp dụng cho cả văn học, khoa học, phần mềm); b, c đúng; d đúng vì quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và thể hiện dưới hình thức vật chất nhất định."
+            }
+          ],
+          "q": "Cho đoạn thông tin:\nBản quyền là quyền hợp pháp của tác giả đối với các tác phẩm sáng tạo của họ, bao gồm văn học, nghệ thuật và khoa học. Việc sao chép, phân phối hoặc sử dụng tác phẩm mà không có sự cho phép của tác giả là vi phạm bản quyền.\nHãy đánh giá tính đúng sai của các nhận định sau:"
+        },
+        "set": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Bản quyền chỉ áp dụng cho các tác phẩm nghệ thuật.",
+              "a": false,
+              "e": "a sai (áp dụng cho cả văn học, khoa học, phần mềm); b, c đúng; d đúng vì quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và thể hiện dưới hình thức vật chất nhất định."
+            },
+            {
+              "k": "b",
+              "x": "Sao chép tác phẩm khi không có quyền sử dụng hoặc ngoại lệ áp dụng có thể xâm phạm quyền tác giả.",
+              "a": true,
+              "e": "Cần kiểm tra giấy phép và điều kiện sử dụng cụ thể."
+            },
+            {
+              "k": "c",
+              "x": "Người có quyền đối với tác phẩm có thể cấp phép sử dụng trong phạm vi quyền của mình.",
+              "a": true,
+              "e": "Tác giả và chủ thể nắm quyền tài sản không phải lúc nào cũng là một; cần xác định đúng chủ thể."
+            },
+            {
+              "k": "d",
+              "x": "Bản quyền không cần thiết phải được đăng ký để có hiệu lực.",
+              "a": true,
+              "e": "a sai (áp dụng cho cả văn học, khoa học, phần mềm); b, c đúng; d đúng vì quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và thể hiện dưới hình thức vật chất nhất định."
+            }
+          ]
+        }
+      },
+      "BAI_11_GOC_DS_04": {
+        "type": "tf",
+        "expected": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Người dùng có thể tự do sử dụng bất kỳ tài nguyên nào trên Internet mà không cần lo lắng về bản quyền.",
+              "a": false,
+              "e": "a, c sai (tài nguyên trên mạng vẫn được bảo hộ bản quyền); b, d đúng (ví dụ giấy phép Creative Commons có điều kiện ghi công)."
+            },
+            {
+              "k": "b",
+              "x": "Tài nguyên miễn phí bản quyền có thể được sử dụng mà không cần xin phép.",
+              "a": true,
+              "e": "a, c sai (tài nguyên trên mạng vẫn được bảo hộ bản quyền); b, d đúng (ví dụ giấy phép Creative Commons có điều kiện ghi công)."
+            },
+            {
+              "k": "c",
+              "x": "Việc sử dụng tài nguyên có bản quyền mà không xin phép là hợp pháp nếu không có ai phát hiện.",
+              "a": false,
+              "e": "a, c sai (tài nguyên trên mạng vẫn được bảo hộ bản quyền); b, d đúng (ví dụ giấy phép Creative Commons có điều kiện ghi công)."
+            },
+            {
+              "k": "d",
+              "x": "Các tài nguyên có giấy phép rõ ràng thường đi kèm với các điều kiện sử dụng cụ thể.",
+              "a": true,
+              "e": "a, c sai (tài nguyên trên mạng vẫn được bảo hộ bản quyền); b, d đúng (ví dụ giấy phép Creative Commons có điều kiện ghi công)."
+            }
+          ],
+          "q": "Cho đoạn thông tin:\nViệc sử dụng hình ảnh, video hoặc âm nhạc từ Internet mà không có sự cho phép có thể dẫn đến vi phạm bản quyền. Người dùng nên tìm kiếm các tài nguyên miễn phí bản quyền hoặc có giấy phép rõ ràng.\nHãy đánh giá tính đúng sai của các nhận định sau:"
+        },
+        "set": {
+          "sts": [
+            {
+              "k": "a",
+              "x": "Người dùng có thể tự do sử dụng bất kỳ tài nguyên nào trên Internet mà không cần lo lắng về bản quyền.",
+              "a": false,
+              "e": "a, c sai (tài nguyên trên mạng vẫn được bảo hộ bản quyền); b, d đúng (ví dụ giấy phép Creative Commons có điều kiện ghi công)."
+            },
+            {
+              "k": "b",
+              "x": "Tài nguyên được cấp phép mở có thể sử dụng trong phạm vi và theo các điều kiện của giấy phép.",
+              "a": true,
+              "e": "Có thể có yêu cầu ghi công, hạn chế mục đích thương mại hoặc chia sẻ theo điều kiện tương tự."
+            },
+            {
+              "k": "c",
+              "x": "Việc sử dụng tài nguyên có bản quyền mà không xin phép là hợp pháp nếu không có ai phát hiện.",
+              "a": false,
+              "e": "a, c sai (tài nguyên trên mạng vẫn được bảo hộ bản quyền); b, d đúng (ví dụ giấy phép Creative Commons có điều kiện ghi công)."
+            },
+            {
+              "k": "d",
+              "x": "Các tài nguyên có giấy phép rõ ràng thường đi kèm với các điều kiện sử dụng cụ thể.",
+              "a": true,
+              "e": "a, c sai (tài nguyên trên mạng vẫn được bảo hộ bản quyền); b, d đúng (ví dụ giấy phép Creative Commons có điều kiện ghi công)."
+            }
+          ]
+        }
+      }
+    },
+    "ICT10_B12": {
+      "BAI_12_GOC_TLN_01": {
+        "type": "short",
+        "expected": {
+          "pts": [],
+          "q": "Trong Inkscape, định dạng tệp mặc định khi lưu bản vẽ vectơ có phần mở rộng là gì?"
+        },
+        "set": {
+          "pts": [
+            ".svg (SVG)."
+          ]
+        }
+      },
+      "BAI_12_GOC_TL_01": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Tại sao dùng đồ họa vectơ phù hợp hơn dùng đồ họa điểm ảnh khi thiết kế logo?"
+        },
+        "set": {
+          "pts": [
+            "Logo cần dùng ở nhiều kích thước.",
+            "Đường nét vectơ mô tả bằng hình học, giữ nét khi thay đổi kích thước.",
+            "Nêu khả năng chỉnh sửa màu, đường nét; không khẳng định mọi tệp SVG đều nhỏ hơn bitmap."
+          ]
+        }
+      },
+      "BAI_12_GOC_TL_02": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Nêu chức năng của các thành phần chính trên giao diện Inkscape: Thanh bảng chọn (Menu bar), Vùng làm việc (Canvas), Hộp công cụ (Tool box), Bảng màu (Color Palette)."
+        },
+        "set": {
+          "pts": [
+            "Menu bar: tập hợp lệnh như lưu, mở, chỉnh sửa.",
+            "Canvas: vùng bố trí, vẽ; phân biệt trang xuất với vùng làm việc.",
+            "Tool box: chọn và vẽ/chỉnh sửa đối tượng.",
+            "Color Palette: chọn màu tô và màu nét theo thao tác phù hợp."
+          ]
+        }
+      },
+      "BAI_12_GOC_TL_03": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Nêu các bước cơ bản để vẽ Quốc kỳ Việt Nam trên phần mềm Inkscape."
+        },
+        "set": {
+          "pts": [
+            "Tạo hình chữ nhật ngang theo tỉ lệ 2:3 và tô đỏ.",
+            "Tạo ngôi sao năm cánh vàng ở tâm, chỉnh hướng và kích thước theo mẫu.",
+            "Kiểm tra căn giữa, lưu SVG; xuất PNG nếu cần."
+          ]
+        }
+      },
+      "BAI_12_BS_TLN_01": {
+        "type": "short",
+        "expected": {
+          "pts": [],
+          "q": "Trong Inkscape, để tô màu viền (nét vẽ) của một đối tượng từ Bảng màu ở phía dưới màn hình, ta giữ phím gì khi nháy chuột vào ô màu?"
+        },
+        "set": {
+          "pts": [
+            "Shift + nháy vào ô màu để đặt màu nét (Stroke)."
+          ]
+        }
+      },
+      "BAI_12_BS_TL_01": {
+        "type": "essay",
+        "expected": {
+          "pts": [],
+          "q": "Trình bày ảnh hưởng của thứ tự lớp vẽ (trước/sau) đối với hiển thị các đối tượng trong Inkscape và cách xử lý khi một đối tượng nhỏ bị đối tượng lớn che khuất."
+        },
+        "set": {
+          "pts": [
+            "Giải thích đối tượng cao hơn trong thứ tự chồng có thể che đối tượng dưới.",
+            "Chọn đối tượng và dùng lệnh Raise/Lower để thay đổi thứ tự.",
+            "Kiểm tra lại phần hiển thị; không cần xóa đối tượng bị che."
+          ]
+        }
+      }
+    }
+  }
+}

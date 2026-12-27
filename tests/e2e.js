@@ -47,6 +47,33 @@ let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log
         if (grade === 10) {
           ok(sections.every(x => x.err && !/KHBD chưa nêu/i.test(x.err)),
             'Khối 10 có lỗi thường gặp cụ thể trong cả 34 bài');
+          const g5 = sections.filter(x => ['ICT10_B07','ICT10_B08','ICT10_B09','ICT10_B10','ICT10_B11','ICT10_B12'].includes(x.id));
+          ok(g5.length === 6 && g5.reduce((n,x)=>n+x.terms,0) === 38 && g5.every(x=>x.termSection&&x.ex&&x.err&&x.rem),
+            'G5: 6 bài có đủ mục và 38 thuật ngữ');
+          await p.goto(url + '#/lesson/ICT10_B08');
+          await p.waitForSelector('.sheet.key');
+          ok((await p.locator('.sheet.key').innerText()).includes('SaaS') &&
+             (await p.locator('.sheet.key').innerText()).includes('máy ảo'), 'G5: kiến thức cloud hiển thị');
+          await p.goto(url + '#/review/ICT10_B08');
+          await p.waitForSelector('[data-act=rcards]');
+          await p.click('[data-act=rcards]');
+          await p.click('[data-act=flip]');
+          ok(await p.locator('.flip hr').count() === 1, 'G5: thẻ ghi nhớ có mặt sau');
+          await p.goto(url + '#/practice/ICT10_B08');
+          await p.waitForSelector('[data-act=start]');
+          await p.uncheck('.ty[value=mcq]');
+          await p.uncheck('.ty[value=tf]');
+          await p.click('[data-act=start]');
+          await p.waitForSelector('[data-act=hint]');
+          await p.click('[data-act=hint]');
+          const qa = await p.evaluate(()=>{
+            const id = document.querySelector('[data-question-id]').dataset.questionId;
+            const q = T.Q.ICT10_B08.find(r => r.id === id);
+            return {len:q.pts.length, marker:q.qa_status, shown:document.querySelectorAll('.fb .chk').length};
+          });
+          ok(qa.marker === 'needs-teacher-review' && qa.len > 0 && qa.len === qa.shown,
+            'G5: tự luận/trả lời ngắn hiển thị đủ tiêu chí riêng');
+          await p.click('[data-act=self][data-v="1"]');
         }
         const invalidSections = sections.filter(x =>
           !(x.terms >= 1 && x.termSection && x.ex && x.err && x.rem &&
