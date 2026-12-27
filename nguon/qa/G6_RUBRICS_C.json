@@ -1,0 +1,877 @@
+{
+  "schema": 1,
+  "review_status": "needs-teacher-review",
+  "questions": {
+    "ICT10_B25": {
+      "B25_GOC_TLN_01": {
+        "type": "short",
+        "before": "2cb7ea2124ead6bc01eda4100b2b8bfc30f2ffe149041f12369258bf805329bc",
+        "after": {
+          "q": "Biểu thức logic `\"010\" in \"001100\"` trả về giá trị gì?",
+          "hint": "False",
+          "pts": [
+            "Đáp án/kết quả: False"
+          ]
+        }
+      },
+      "B25_GOC_TLN_02": {
+        "type": "short",
+        "before": "d5b77bcba120a7cc744414bc88e87085a382e4dbb2e1478844d11286bb5f71f6",
+        "after": {
+          "q": "Lệnh `\"ababababab\".find(\"ab\", 4)` trả lại giá trị số nguyên nào?",
+          "hint": "4",
+          "pts": [
+            "Đáp án/kết quả: 4"
+          ]
+        }
+      },
+      "B25_GOC_TLN_03": {
+        "type": "short",
+        "before": "b1c16e06b72f3c1529d9432a5df4e405a664bdbc80b8893795a79c2495bdf776",
+        "after": {
+          "q": "Điền từ còn thiếu vào chỗ trống: Lệnh `_____` được sử dụng để tách một xâu thành các phần tử dựa trên một ký tự phân cách.",
+          "hint": "split()",
+          "pts": [
+            "Đáp án/kết quả: split()"
+          ]
+        }
+      },
+      "B25_GOC_TLN_04": {
+        "type": "short",
+        "before": "a4badad4733ff3d6a4843369c0db2bf40bdd723e807f49febe332230ee1a47ed",
+        "after": {
+          "q": "Kết quả của `s.find(\"a\")` nếu xâu `s` không chứa ký tự `\"a\"` là bao nhiêu?",
+          "hint": "-1",
+          "pts": [
+            "Đáp án/kết quả: -1"
+          ]
+        }
+      },
+      "B25_GOC_TL_01": {
+        "type": "essay",
+        "before": "a026d473db9b2bd1b999c1f95328459859eb0fa26cc62f236331b68bcde0aca8",
+        "after": {
+          "q": "Cho xâu `s = \"gà,vịt,chó,lợn,ngựa,cá\"`. Trình bày hai cách để xóa các dấu `,` và thay thế bằng dấu cách `\" \"`.",
+          "hint": "Cách 1: dùng `split()` và `join()` (`\" \".join(s.split(\",\"))`). Cách 2: dùng `s.replace(\",\", \" \")`.",
+          "pts": [
+            "Dùng split(',') rồi ' '.join kết quả",
+            "Dùng replace(',', ' ')",
+            "Hai cách tạo cùng xâu và không làm mất tên con vật"
+          ]
+        }
+      },
+      "B25_GOC_TL_02": {
+        "type": "essay",
+        "before": "b825ea4621e70c7eb92ab25f8b3f986da16ea3190a79114ae831c36c88eeb0fd",
+        "after": {
+          "q": "Viết chương trình nhập nhiều số (số nguyên hoặc số thực) từ bàn phím, các số cách nhau bởi dấu cách. In ra màn hình tổng các số đã nhập.",
+          "hint": "```python\ns = input(\"Nhập các số cách nhau bởi dấu cách: \")\nds = s.split()\ntong = 0\nfor x in ds:\n    tong += float(x)\nprint(\"Tổng các số là:\", tong)\n```",
+          "pts": [
+            "Tách các số bằng split",
+            "Chuyển từng phần tử sang float hoặc kiểu số thích hợp và cộng",
+            "Thử '1 2.5 -3' cho 0.5; xác định cách xử lý nhập sai"
+          ]
+        }
+      },
+      "B25_GOC_TL_03": {
+        "type": "essay",
+        "before": "ae4d9cdc268772ee66c7dfd7dc49fad6d2adbcc59cf6d552b975f54aa91c6ff7",
+        "after": {
+          "q": "Nhập họ tên không rỗng, dùng quy ước từ cuối là tên, các từ trước là họ đệm. In tên và họ đệm.",
+          "hint": "ds=input(\"Nhập họ tên: \").split()\nif ds:\n    print(\"Họ đệm:\", \" \".join(ds[:-1]))\n    print(\"Tên:\", ds[-1])\nelse:\n    print(\"Tên không hợp lệ\")",
+          "pts": [
+            "Chuẩn hóa khoảng trắng và tách từ",
+            "Lấy từ cuối làm tên, ghép phần trước làm họ đệm",
+            "Xử lý tên một từ hoặc quy định không nhận đầu vào rỗng"
+          ]
+        }
+      },
+      "B25_GOC_TL_04": {
+        "type": "essay",
+        "before": "12ef287d4c8bab04563b0b2f7da98cdf9eea2358ce6f324ca2fe13cb26871838",
+        "after": {
+          "q": "So sánh sự khác biệt giữa lệnh `split()` và lệnh `join()` trong Python. Khi nào nên sử dụng từng lệnh?",
+          "hint": "`split()` chuyển 1 xâu thành danh sách các xâu con (dùng khi cần bóc tách dữ liệu từ chuỗi đầu vào). `join()` chuyển một danh sách các xâu thành 1 xâu duy nhất (dùng khi cần ghép nối nhiều từ/mảnh thành chuỗi hoàn chỉnh).",
+          "pts": [
+            "split trả danh sách xâu con",
+            "join dùng xâu phân cách ghép các phần tử str",
+            "Cho ví dụ 'a b'.split và '-'.join(['a','b'])"
+          ]
+        }
+      },
+      "B25_BS_TLN_01": {
+        "type": "short",
+        "before": "c9a12d265c5f5f30ebd78f9847850cf619a30953e78b0e8d4caaa09ee2fc5b59",
+        "after": {
+          "q": "Kết quả của biểu thức `\"Tin hoc 10\".find(\"10\")` là bao nhiêu?",
+          "hint": "8",
+          "pts": [
+            "Đáp án/kết quả: 8"
+          ]
+        }
+      },
+      "B25_BS_TLN_02": {
+        "type": "short",
+        "before": "2c8dfd057e093efe285883070a0da329608cd5793532e72c65ed1d99e81ab69a",
+        "after": {
+          "q": "Kết quả của lệnh `\"a-b-c\".replace(\"-\", \"\", 1)` là gì?",
+          "hint": "ab-c",
+          "pts": [
+            "Đáp án/kết quả: ab-c"
+          ]
+        }
+      },
+      "B25_BS_TL_01": {
+        "type": "essay",
+        "before": "228700d03159cb233cd1749f948480e58400816f15a634efac53cafea5c44848",
+        "after": {
+          "q": "Viết chương trình nhập một câu tiếng Việt từ bàn phím, chuẩn hóa khoảng trắng (chỉ giữ 1 dấu cách giữa các từ, xóa khoảng trắng đầu/cuối) và đếm số từ trong câu.",
+          "hint": "```python\ncau = input(\"Nhập câu: \")\nds_tu = cau.split()\ncau_chuan = \" \".join(ds_tu)\nprint(\"Câu chuẩn hóa:\", cau_chuan)\nprint(\"Số từ:\", len(ds_tu))\n```",
+          "pts": [
+            "split tự tách theo khoảng trắng liên tiếp",
+            "join bằng đúng một dấu cách; len danh sách là số từ theo quy ước đơn giản",
+            "Thử '  a   b  ' cho 'a b', 2"
+          ]
+        }
+      }
+    },
+    "ICT10_B26": {
+      "B26_GOC_TLN_01": {
+        "type": "short",
+        "before": "e6757001992312385491d34419ebdefe0c9677872a1f0af7eda8b42a8499de8c",
+        "after": {
+          "q": "Hàm trong Python được định nghĩa bằng từ khóa nào?",
+          "hint": "def",
+          "pts": [
+            "Đáp án/kết quả: def"
+          ]
+        }
+      },
+      "B26_GOC_TLN_02": {
+        "type": "short",
+        "before": "d2a2fa1b2a06bc2f89aadbb96a0f687a7b7d0b1613fae3a04047ee4b3b960a78",
+        "after": {
+          "q": "Hàm có thể nhận nhiều tham số, nhưng nếu không có tham số nào thì phần sau tên hàm ta viết cặp kí tự gì trước dấu `:`?",
+          "hint": "()",
+          "pts": [
+            "Đáp án/kết quả: ()"
+          ]
+        }
+      },
+      "B26_GOC_TLN_03": {
+        "type": "short",
+        "before": "eaecac18110967a76fccd82d5a47c61dcb502ac63e7b54f1970e16cc24ceb1b8",
+        "after": {
+          "q": "Trong hai hàm input() và print(), hàm nào trả về xâu do người dùng nhập?",
+          "hint": "input() trả về str; print() thực hiện xuất và trả về None.",
+          "pts": [
+            "input(); phân biệt print() trả về None"
+          ]
+        }
+      },
+      "B26_GOC_TL_01": {
+        "type": "essay",
+        "before": "fcf89f29d869796d18b1bf3f40824e58c13dd653d310c535a8a52a22d862a4db",
+        "after": {
+          "q": "Viết một hàm trong Python có tên là `tinh_tong` nhận hai tham số và trả về tổng của hai số đó.",
+          "hint": "```python\ndef tinh_tong(a, b):\n    return a + b\n```",
+          "pts": [
+            "Định nghĩa tinh_tong(a,b) đúng cú pháp",
+            "return a+b, thử 2,3 cho 5; không chỉ print"
+          ]
+        }
+      },
+      "B26_GOC_TL_02": {
+        "type": "essay",
+        "before": "bea8ce07413aa25684b09046f46318deee7532cf9f732ea285ff74dd3f5b4d40",
+        "after": {
+          "q": "Viết hàm `numbers(s)` đếm số các chữ số có trong xâu `s` (ví dụ `numbers(\"0101abc\") = 4`) và hàm `characters(s)` đếm số chữ cái tiếng Anh trong xâu `s`.",
+          "hint": "```python\ndef numbers(s):\n    t = 0\n    for ch in s:\n        if '0' <= ch <= '9':\n            t += 1\n    return t\n\ndef characters(s):\n    t = 0\n    for ch in s:\n        if 'a' <= ch <= 'z' or 'A' <= ch <= 'Z':\n            t += 1\n    return t\n```",
+          "pts": [
+            "Duyệt ký tự và đếm chữ số ASCII 0–9",
+            "Duyệt chữ cái Anh A–Z/a–z riêng",
+            "Hai hàm return số đếm; thử '0101abc' được 4 và 3"
+          ]
+        }
+      },
+      "B26_GOC_TL_03": {
+        "type": "essay",
+        "before": "c2b56747c451e42a91405a2abec9a237c384fd8b1dbc0db557a44c849d6df551",
+        "after": {
+          "q": "Viết hàm nhận số nguyên dương n, in tất cả các ước nguyên tố của n (giả sử có prime(k)).",
+          "hint": "```python\ndef in_uocso_nt(n):\n    for k in range(2, n + 1):\n        if n % k == 0 and prime(k):\n            print(k)\n```",
+          "pts": [
+            "n nguyên dương, duyệt k từ 2 đến n",
+            "Kiểm tra n%k==0 và prime(k)",
+            "In mỗi ước nguyên tố một lần; n=12 cho 2,3"
+          ]
+        }
+      },
+      "B26_BS_TLN_01": {
+        "type": "short",
+        "before": "b9a5ebab5949be96568299c90fc4fb8593c18013b6780b452deb73727491f320",
+        "after": {
+          "q": "Hàm `list(\"abc\")` trả về danh sách gồm các phần tử nào? (viết theo cú pháp Python)",
+          "hint": "['a', 'b', 'c']",
+          "pts": [
+            "Đáp án/kết quả: ['a', 'b', 'c']"
+          ]
+        }
+      },
+      "B26_BS_TLN_02": {
+        "type": "short",
+        "before": "712e6a9b484e9a169d7b80852b90c9f917aa31f02cc0f316e258c4fe3eb62783",
+        "after": {
+          "q": "Giá trị trả về của lệnh `float(\"12.5\")` có kiểu dữ liệu là gì?",
+          "hint": "float",
+          "pts": [
+            "Đáp án/kết quả: float"
+          ]
+        }
+      },
+      "B26_BS_TL_01": {
+        "type": "essay",
+        "before": "3cea87336fe369b6f42504bfbafdd005f251f0bbcf9b8226c018e4032767de21",
+        "after": {
+          "q": "Viết hàm `prime(n)` tối ưu bằng cách chỉ kiểm tra ước từ `2` đến phần nguyên căn bậc hai của `n`, sau đó dùng hàm này đếm có bao nhiêu số nguyên tố từ 1 đến 100.",
+          "hint": "```python\ndef prime(n):\n    if n < 2:\n        return False\n    k = 2\n    while k * k <= n:\n        if n % k == 0:\n            return False\n        k += 1\n    return True\n\ndem = 0\nfor i in range(1, 101):\n    if prime(i):\n        dem += 1\nprint(\"Số lượng số nguyên tố:\", dem)\n```",
+          "pts": [
+            "prime xử lý n<2",
+            "Kiểm tra ước đến k*k<=n, kết luận khi không thấy ước",
+            "Đếm 1..100 được 25; thử 1,2,9"
+          ]
+        }
+      }
+    },
+    "ICT10_B27": {
+      "B27_GOC_TLN_01": {
+        "type": "short",
+        "before": "91b5c9b1f6a9de350f48320dbb93c1959ae08b6c45efaaa7117abbb6e79e0bc4",
+        "after": {
+          "q": "Thành phần được viết trong cặp ngoặc của dòng `def f(x, y):` gọi là gì?",
+          "hint": "Tham số",
+          "pts": [
+            "Đáp án/kết quả: Tham số"
+          ]
+        }
+      },
+      "B27_GOC_TLN_02": {
+        "type": "short",
+        "before": "189bc183c7eaa73914dcf0ee386a7126630696a37894cbe7b21b99b4f31ee2af",
+        "after": {
+          "q": "Giả sử hàm `f(x, y)` trả về `x + 2*y`. Lời gọi `f(10, a)` có lỗi không nếu biến `a` chưa được gán giá trị? (Trả lời Có hoặc Không)",
+          "hint": "Có",
+          "pts": [
+            "Đáp án/kết quả: Có"
+          ]
+        }
+      },
+      "B27_GOC_TLN_03": {
+        "type": "short",
+        "before": "7cb1b5a909fe1bea9b7e1d1fb581519215e74ce2664537e1fb18d126412da4b4",
+        "after": {
+          "q": "Nhận định \"Tất cả các hàm đều bắt buộc phải có tham số\" là Đúng hay Sai?",
+          "hint": "Sai",
+          "pts": [
+            "Đáp án/kết quả: Sai"
+          ]
+        }
+      },
+      "B27_GOC_TL_01": {
+        "type": "essay",
+        "before": "33b46a52cbabc344bea362481445ab99ede8043ecddfdf2bc0d9fcb5d16dae8c",
+        "after": {
+          "q": "Thiết lập hàm `power(a, b, c)` với `a, b, c` là số nguyên, trả lại giá trị `(a + b) ** c`.",
+          "hint": "```python\ndef power(a, b, c):\n    return (a + b) ** c\n```",
+          "pts": [
+            "Định nghĩa power(a,b,c) đúng tham số",
+            "return (a+b)**c",
+            "Thử 2,3,2 cho 25"
+          ]
+        }
+      },
+      "B27_GOC_TL_02": {
+        "type": "essay",
+        "before": "5613380827c07d2622aaf3e027d96dfbf58135cbd0a0955d4779ec7124e570b9",
+        "after": {
+          "q": "Thiết lập hàm `change(s, c)` có hai tham số là xâu `s` và số `c`. Hàm trả lại `s` viết hoa nếu `c == 0`, ngược lại trả lại `s` viết thường.",
+          "hint": "```python\ndef change(s, c):\n    if c == 0:\n        return s.upper()\n    else:\n        return s.lower()\n```",
+          "pts": [
+            "Định nghĩa change(s,c)",
+            "c==0 return s.upper(), ngược lại s.lower()",
+            "Thử 'AbC' ở cả hai nhánh"
+          ]
+        }
+      },
+      "B27_GOC_TL_03": {
+        "type": "essay",
+        "before": "5c9cb3732a0e740a781aaf40608fc77d4d0c3f220f02bfc794b000813208f605",
+        "after": {
+          "q": "Viết chương trình nhập hai số tự nhiên cách nhau bởi dấu phẩy từ bàn phím, dùng hàm `ucln(a, b)` để tính và in ra ước chung lớn nhất của hai số đó.",
+          "hint": "```python\ndef ucln(a, b):\n    while b != 0:\n        a, b = b, a % b\n    return a\n\ns = input(\"Nhập hai số cách nhau bởi dấu phẩy: \")\na, b = map(int, s.split(\",\"))\nprint(\"ƯCLN là:\", ucln(a, b))\n```",
+          "pts": [
+            "Tách hai số theo dấu phẩy và chuyển số",
+            "Euclid cập nhật a,b=b,a%b đến b==0",
+            "In kết quả; 48,18 cho 6; quy định miền không đồng thời bằng 0"
+          ]
+        }
+      },
+      "B27_BS_TLN_01": {
+        "type": "short",
+        "before": "46a35a67bede07b321e69e29ca18da6baa344d4731e2c12e8b20c87c990c9162",
+        "after": {
+          "q": "Cho `def f(x, y): return x - y`. Giá trị của `f(y=3, x=10)` là bao nhiêu?",
+          "hint": "7",
+          "pts": [
+            "Đáp án/kết quả: 7"
+          ]
+        }
+      },
+      "B27_BS_TL_01": {
+        "type": "essay",
+        "before": "fb7c71f473b09c0f54597d8fb6450775cb62f448c50c2607c399e80d6b2bee6d",
+        "after": {
+          "q": "Viết hàm `ghep_xau(s1, s2)` nhận hai xâu kí tự cùng độ dài và trả về xâu mới bằng cách lấy xen kẽ từng kí tự của `s1` và `s2` (ví dụ `ghep_xau(\"abc\", \"123\")` -> `\"a1b2c3\"`).",
+          "hint": "```python\ndef ghep_xau(s1, s2):\n    kq = \"\"\n    for i in range(len(s1)):\n        kq += s1[i] + s2[i]\n    return kq\n```",
+          "pts": [
+            "Định nghĩa hai xâu cùng độ dài",
+            "Duyệt theo chỉ số, ghép mỗi cặp s1[i]+s2[i]",
+            "Trả kết quả a1b2c3, xử lý hai xâu rỗng"
+          ]
+        }
+      }
+    },
+    "ICT10_B28": {
+      "B28_GOC_TLN_01": {
+        "type": "short",
+        "before": "e6557751f8b5b6c5bae93ccf06df89069e86e83397aa36fcf7a5f93b89d3caea",
+        "after": {
+          "q": "Kết quả in ra màn hình là bao nhiêu khi chạy đoạn lệnh sau?\n```python\ndef f(x, y):\n    a = 2 * (x + y)\n    print(a + n)\nn = 10\nf(1, 2)\n```",
+          "hint": "16",
+          "pts": [
+            "Đáp án/kết quả: 16"
+          ]
+        }
+      },
+      "B28_GOC_TLN_02": {
+        "type": "short",
+        "before": "987e73baf55db18b943fe4320fa6667ead43708920592049137010f9b350fee7",
+        "after": {
+          "q": "Điền từ còn thiếu: Biến được định nghĩa bên ngoài tất cả các hàm gọi là biến `_____`.",
+          "hint": "toàn cục",
+          "pts": [
+            "Đáp án/kết quả: toàn cục"
+          ]
+        }
+      },
+      "B28_GOC_TLN_03": {
+        "type": "short",
+        "before": "3a99fde0c8eaff8ff138c5723bdd25e186d1d03c6161d3c3dd4d88af8a3a4b13",
+        "after": {
+          "q": "Nhận định \"Biến cục bộ có thể được truy cập từ bất kỳ hàm nào trong chương trình\" là Đúng hay Sai?",
+          "hint": "Sai",
+          "pts": [
+            "Đáp án/kết quả: Sai"
+          ]
+        }
+      },
+      "B28_GOC_TL_01": {
+        "type": "essay",
+        "before": "d47545e493d225909f5d21a0679eaa2a73e5c400e71af026ee3ead3a35f2095c",
+        "after": {
+          "q": "Viết hàm nhận danh sách sList các xâu, trả danh sách ký tự đầu theo đúng thứ tự, bỏ qua xâu rỗng.",
+          "hint": "def lay_ki_tu_dau(sList):\n    return [s[0] for s in sList if s]",
+          "pts": [
+            "Duyệt danh sách theo thứ tự",
+            "Bỏ qua xâu rỗng; thêm s[0] cho mỗi xâu khác rỗng",
+            "Trả danh sách; [\"ab\",\"\",\"cd\"] cho [\"a\",\"c\"]"
+          ]
+        }
+      },
+      "B28_GOC_TL_02": {
+        "type": "essay",
+        "before": "561e2f8b411988a42a5a45da8b50a1b69f205c47202c53165cdaece2ef977d8e",
+        "after": {
+          "q": "Viết hàm `Tach_day(A)` với đầu vào là danh sách `A`, trả về hai danh sách `B, C` trong đó `B` chứa các phần tử có chỉ số chẵn và `C` chứa các phần tử có chỉ số lẻ.",
+          "hint": "```python\ndef Tach_day(A):\n    B = []\n    C = []\n    for i in range(len(A)):\n        if i % 2 == 0:\n            B.append(A[i])\n        else:\n            C.append(A[i])\n    return B, C\n```",
+          "pts": [
+            "Duyệt chỉ số các phần tử A",
+            "Nếu i%2==0 thêm B, ngược lại thêm C",
+            "return B,C; thử [4,5,6] cho [4,6],[5]"
+          ]
+        }
+      },
+      "B28_GOC_TL_03": {
+        "type": "essay",
+        "before": "46ba4c53f1bad2eafbb8f9308cf12276739507affb5770b5b1c5e940ec526b53",
+        "after": {
+          "q": "Giải thích sự khác biệt giữa biến toàn cục và biến cục bộ. Đưa ra ví dụ minh họa.",
+          "hint": "Biến gán trong hàm thường thuộc phạm vi cục bộ; biến module có thể đọc trong hàm nếu không bị tên cục bộ che. Dùng global để gán lại tên module. Phạm vi tên khác tuổi thọ đối tượng. Ví dụ x=10; def demo(): y=5; print(x+y).",
+          "pts": [
+            "Biến gán trong hàm thường là cục bộ; phạm vi đọc theo LEGB",
+            "Đọc biến module được nếu không bị che; global dùng khi gán lại tên module",
+            "Ví dụ x toàn cục và y cục bộ; không đồng nhất phạm vi với tuổi thọ đối tượng"
+          ]
+        }
+      },
+      "B28_BS_TLN_01": {
+        "type": "short",
+        "before": "8dc59b3cabbfd56277a4d5b3fb5a222623f9fea7d8b66d90cef12f9c87c5ddad",
+        "after": {
+          "q": "Cho `x = 4`. Hàm `def g(): x = 9` được gọi, sau đó chạy `print(x)`. Giá trị in ra là bao nhiêu?",
+          "hint": "4",
+          "pts": [
+            "Đáp án/kết quả: 4"
+          ]
+        }
+      },
+      "B28_BS_TL_01": {
+        "type": "essay",
+        "before": "5f5dd5c55ce52a9607c0043c50555b5c3858301e4d51436cf11d48f38a7ccc4b",
+        "after": {
+          "q": "Viết một hàm `ucln_bcnn(m, n)` nhận hai số nguyên dương `m, n` và trả về đồng thời cả ƯCLN và BCNN của `m, n`.",
+          "hint": "```python\ndef ucln_bcnn(m, n):\n    a, b = m, n\n    while b != 0:\n        a, b = b, a % b\n    ucln = a\n    bcnn = (m * n) // ucln\n    return ucln, bcnn\n```",
+          "pts": [
+            "Dùng Euclid tính ƯCLN của m,n dương",
+            "BCNN=m*n//ƯCLN",
+            "return cả hai; thử 12,18 cho 6,36"
+          ]
+        }
+      }
+    },
+    "ICT10_B29": {
+      "B29_GOC_TLN_01": {
+        "type": "short",
+        "before": "664d86e57b3569d03a114eccee12628c83d6154d2f2373cd110a5306d9397f32",
+        "after": {
+          "q": "Bài toán yêu cầu sắp xếp tăng dần dãy `[3, 1, 8, 10, 0]`, chương trình chạy xong thu được `[1, 3, 8, 10, 0]`. Lỗi này thuộc loại lỗi nào?",
+          "hint": "Lỗi logic",
+          "pts": [
+            "Đáp án/kết quả: Lỗi logic"
+          ]
+        }
+      },
+      "B29_GOC_TLN_02": {
+        "type": "short",
+        "before": "50104ae22148f84ee76099ade71c81e6bb07fb6219c6c9cc1d00a5b1c5bedaaa",
+        "after": {
+          "q": "Nêu mã ngoại lệ của lệnh `A[1.5]` (với `A` là một danh sách).",
+          "hint": "TypeError",
+          "pts": [
+            "Đáp án/kết quả: TypeError"
+          ]
+        }
+      },
+      "B29_GOC_TLN_03": {
+        "type": "short",
+        "before": "5ebf9b326f8495b9c4fd2cb819f181bfb63a69c2f17248dabe661e0d9accd5e1",
+        "after": {
+          "q": "Nêu mã ngoại lệ của lệnh `int(\"abc\")`.",
+          "hint": "ValueError",
+          "pts": [
+            "Đáp án/kết quả: ValueError"
+          ]
+        }
+      },
+      "B29_GOC_TLN_04": {
+        "type": "short",
+        "before": "7308c289d0ea5dbbeacc7feea1bab210a4ce5400ef3a21e6571da922a43f041a",
+        "after": {
+          "q": "Nêu mã ngoại lệ của lệnh `\"10\" * 3.5`.",
+          "hint": "TypeError",
+          "pts": [
+            "Đáp án/kết quả: TypeError"
+          ]
+        }
+      },
+      "B29_GOC_TL_01": {
+        "type": "essay",
+        "before": "ae80b23c70bbcbad41fe0de05312174f9396a984fd00a5ce92740aa5126c1d27",
+        "after": {
+          "q": "Để tính giá trị trung bình của một danh sách số `A`, người lập trình dùng lệnh `gttb = sum(A) / len(A)`. Lệnh này có thể sinh lỗi ngoại lệ không? Nếu có thì là lỗi gì và cách khắc phục?",
+          "hint": "Có thể sinh lỗi `ZeroDivisionError` nếu danh sách `A` rỗng (`len(A) == 0`). Cách khắc phục: kiểm tra `if len(A) > 0:` trước khi chia.",
+          "pts": [
+            "A rỗng làm len(A)=0 gây ZeroDivisionError",
+            "Kiểm tra A hoặc len(A)>0 trước chia, xử lý rõ khi rỗng",
+            "Test [2,4] cho 3 và [] không ngoại lệ ngoài dự kiến"
+          ]
+        }
+      },
+      "B29_GOC_TL_02": {
+        "type": "essay",
+        "before": "9e19b2e5014e08b9b019c0ce3a6a7263d6529d418c88296e55b11f494f29e224",
+        "after": {
+          "q": "Phân biệt 3 loại lỗi chương trình trong Python (Lỗi cú pháp, Lỗi ngoại lệ, Lỗi logic) và cho mỗi loại 1 ví dụ minh họa.",
+          "hint": "1) Lỗi cú pháp (`SyntaxError`): vi phạm quy tắc viết lệnh (VD: `if x > 0` thiếu dấu `:`).\n2) Lỗi ngoại lệ (Runtime/Exception): đúng cú pháp nhưng không thực thi được khi chạy (VD: `10 / 0` -> `ZeroDivisionError`).\n3) Lỗi logic: chạy bình thường nhưng kết quả sai thuật toán (VD: tính trung bình cộng `a + b / 2` thiếu ngoặc `(a + b) / 2`).",
+          "pts": [
+            "Phân biệt lỗi cú pháp, ngoại lệ lúc chạy, lỗi logic",
+            "Minh họa thiếu dấu hai chấm, chia 0, tính trung bình thiếu ngoặc",
+            "Nêu dấu hiệu/điều kiện và cách phát hiện từng loại"
+          ]
+        }
+      },
+      "B29_GOC_TL_03": {
+        "type": "essay",
+        "before": "098093b29511e27e6180feeac1bb512bc562cbc1d7eb05db897812fc836d1984",
+        "after": {
+          "q": "Viết chương trình nhập số tự nhiên `n` từ bàn phím, in ra danh sách các ước thực sự của `n` (tính cả 1, không tính `n`) và chỉ ra ít nhất 2 khả năng sinh lỗi nếu người dùng hoặc người viết code bất cẩn.",
+          "hint": "```python\nn = int(input(\"Nhập số tự nhiên n: \"))\nuoc = []\nfor k in range(1, n):\n    if n % k == 0:\n        uoc.append(k)\nprint(uoc)\n```\nKhả năng sinh lỗi:\n1) Người dùng nhập chữ hoặc số thập phân -> `ValueError` ở `int(input(...))`.\n2) Lỗi logic nếu viết nhầm `range(1, n + 1)` sẽ tính cả `n`.",
+          "pts": [
+            "Nhập n nguyên dương, duyệt k từ 1 tới n-1",
+            "Chọn k chia hết n, in danh sách; n=6 cho [1,2,3]",
+            "Nêu hai lỗi: input không nguyên hoặc range tới n / n không dương"
+          ]
+        }
+      },
+      "B29_BS_TLN_01": {
+        "type": "short",
+        "before": "22e3382354b9f43c7406733ab9d30b2c32b3243260bb0e3db001a01a8201b2d4",
+        "after": {
+          "q": "Mã lỗi ngoại lệ nào phát sinh khi viết `if x > 0:` mà dòng lệnh bên dưới không thụt lề vào?",
+          "hint": "IndentationError",
+          "pts": [
+            "Đáp án/kết quả: IndentationError"
+          ]
+        }
+      },
+      "B29_BS_TL_01": {
+        "type": "essay",
+        "before": "9851c3b0e4260c1b1cb1895aaf4171d0ff188207fb6f547e7524fb49d9ef6f66",
+        "after": {
+          "q": "Đoạn code sau tính trung bình các số dương. Xác định ngoại lệ tiềm ẩn và sửa. Giải thích liệu phép cộng/đếm có đúng khi A có số dương không.\n```python\ntong=0\ndem=0\nfor x in A:\n    if x>0:\n        tong+=x\n        dem+=1\nprint(tong/dem)\n```",
+          "hint": "dem=0 nếu không có số dương; thêm if dem>0 trước chia, else thông báo không có số dương. Khi dem>0, tổng/đếm đúng, không có lỗi logic thứ hai đã được chứng minh.",
+          "pts": [
+            "Xác định dem==0 khi không có số dương",
+            "Guard trước chia; thông báo trường hợp rỗng/không có số dương",
+            "Không bịa lỗi logic thứ hai: phép cộng và đếm hiện đúng ở trường hợp có số dương"
+          ]
+        }
+      }
+    },
+    "ICT10_B30": {
+      "B30_G_TLN_01": {
+        "type": "short",
+        "before": "abaf264f18369236dc93915808e86b1a1f24c32e8a70ff212cc153102d86b4a3",
+        "after": {
+          "q": "Điền từ: Nếu xảy ra lỗi .......... trong lúc chạy và không được xử lý, chương trình có thể dừng và thông báo lỗi.",
+          "hint": "Ngoại lệ (exception/runtime error).",
+          "pts": [
+            "Đáp án/kết quả: Ngoại lệ (exception/runtime error)."
+          ]
+        }
+      },
+      "B30_G_TLN_02": {
+        "type": "short",
+        "before": "dbd6024f75dee465b0a7face4e96b291fb522706a9d2b269118e6c9bd62f863a",
+        "after": {
+          "q": "Điền từ còn thiếu: Để theo dõi giá trị của biến trong quá trình chạy chương trình đơn giản, ta thường sử dụng lệnh .................",
+          "hint": "print()",
+          "pts": [
+            "Đáp án/kết quả: print()"
+          ]
+        }
+      },
+      "B30_G_TL_01": {
+        "type": "essay",
+        "before": "f378a69501a4cd56f00c4d2dfddf3f7ca00944e2e10b04fc651c7b03e85353c1",
+        "after": {
+          "q": "Tìm và sửa lỗi cho đoạn chương trình sau: m = input('Nhập số tự nhiên m:'); n = input('Nhập số tự nhiên n:'); print('Tổng hai số đã nhập là:', m + n)",
+          "hint": "Chương trình mắc lỗi logic vì input() trả về kiểu xâu (str), phép m + n thực hiện nối xâu thay vì cộng số. Sửa: m = int(input('Nhập số tự nhiên m: ')); n = int(input('Nhập số tự nhiên n: ')).",
+          "pts": [
+            "Nhận ra input trả str, + nối xâu",
+            "int(input(...)) nếu đặc tả số tự nhiên",
+            "Thử 2,3 cho 5 thay vì 23"
+          ]
+        }
+      },
+      "B30_G_TL_02": {
+        "type": "essay",
+        "before": "4188f5ede7aa67c2de0f0aa4ca73bebb397c8adb6f552960573709eab663ca75",
+        "after": {
+          "q": "Để kiểm thử một chương trình, nếu chỉ kiểm tra thông qua các bộ dữ liệu test thì có đảm bảo tìm ra hết lỗi của chương trình hay không? Vì sao?",
+          "hint": "Không thể đảm bảo tìm ra hết lỗi. Việc thử nhiều bộ test làm tăng độ tin cậy nhưng lỗi vẫn có thể phát sinh ở các dữ liệu khác ngoài bộ test đã chọn.",
+          "pts": [
+            "Kết luận test không chứng minh mọi lỗi đã được loại",
+            "Giải thích dữ liệu và trạng thái chưa thử có thể gây lỗi",
+            "Dùng trường hợp biên/nhiều lớp tương đương để tăng độ tin cậy"
+          ]
+        }
+      },
+      "B30_G_TL_03": {
+        "type": "essay",
+        "before": "a84cddcd7e9f0a8951c555e5ffc43af757be61e279e781ba4f5ee1b351382949",
+        "after": {
+          "q": "Nêu các bước cơ bản trong quá trình gỡ lỗi một chương trình Python bằng công cụ điểm dừng (breakpoint).",
+          "hint": "Bước 1: Đặt điểm dừng (breakpoint) tại dòng lệnh nghi ngờ. Bước 2: Chạy chương trình ở chế độ Debug (F5) để dừng trước lệnh đã đánh dấu. Bước 3: Quan sát giá trị biến tại Stack Data và điều khiển chạy từng bước tiếp theo để xác định lỗi.",
+          "pts": [
+            "Đặt breakpoint ở dòng cần quan sát",
+            "Chạy chế độ Debug và kiểm tra biến/ngăn xếp",
+            "Step qua các lệnh, xác định nguyên nhân rồi sửa và chạy phép thử lại"
+          ]
+        }
+      },
+      "B30_BS_TLN_01": {
+        "type": "short",
+        "before": "d69778e8f824b4c0d6bff6aa7f90729fe8f3d278b7fa239a069e73a7650ebd5a",
+        "after": {
+          "q": "Tên tiếng Anh của lỗi chia cho 0 trong Python là gì?",
+          "hint": "ZeroDivisionError",
+          "pts": [
+            "Đáp án/kết quả: ZeroDivisionError"
+          ]
+        }
+      },
+      "B30_BS_TL_01": {
+        "type": "essay",
+        "before": "9e212c13d904f4b92a4b575c7784b3fa3b73bfc1cdcde5553c255b327c14624d",
+        "after": {
+          "q": "Cho hàm tính trung bình cộng của một danh sách số thực A. Hãy đề xuất ít nhất 3 bộ test (gồm trường hợp thường và trường hợp biên) để kiểm thử hàm này.",
+          "hint": "1) Trường hợp thường: A = [2, 4, 6] -> kết quả 4.0. 2) Trường hợp 1 phần tử (biên): A = [5] -> kết quả 5.0. 3) Trường hợp danh sách rỗng (biên đặc biệt): A = [] -> kiểm tra xem hàm có xử lí tránh ZeroDivisionError hay không.",
+          "pts": [
+            "Trường hợp thường [2,4,6] →4",
+            "Một phần tử [5] →5",
+            "Rỗng [] phải có chính sách rõ và không chia cho 0"
+          ]
+        }
+      }
+    },
+    "ICT10_B31": {
+      "B31_G_TLN_01": {
+        "type": "short",
+        "before": "094c6324be14f0a61882e98ca5d08867898a60a0ce35e19a4127cfc36cf88e4d",
+        "after": {
+          "q": "Điền từ thích hợp: Khi khai báo hàm, phần nằm trong dấu ngoặc tròn sau tên hàm là danh sách các .................",
+          "hint": "tham số",
+          "pts": [
+            "Đáp án/kết quả: tham số"
+          ]
+        }
+      },
+      "B31_G_TLN_02": {
+        "type": "short",
+        "before": "1d114007264f4cc3b964c89c3c15a76ac969af7716f337537de93ec6cf30a4b2",
+        "after": {
+          "q": "Điền từ thích hợp: Trong hàm, tham số đóng vai trò như một ................. địa phương (cục bộ).",
+          "hint": "biến",
+          "pts": [
+            "Đáp án/kết quả: biến"
+          ]
+        }
+      },
+      "B31_G_TL_01": {
+        "type": "essay",
+        "before": "e044b1784244c2f97079e085c56d2188b2ff60cd629950092ef089142bebce94",
+        "after": {
+          "q": "Viết chương trình yêu cầu nhập số thực dương a. Nếu số đã nhập <= 0 thì thông báo 'Nhập sai, số a phải lớn hơn 0. Hãy nhập lại' và chỉ dừng khi nhập đúng.",
+          "hint": "a = float(input('Nhập số thực dương a: '))\nwhile a <= 0:\n    print('Nhập sai, số a phải lớn hơn 0. Hãy nhập lại')\n    a = float(input('Nhập số thực dương a: '))",
+          "pts": [
+            "Đọc a kiểu float và kiểm tra a<=0",
+            "Lặp thông báo và nhập lại đến khi a>0",
+            "Thử -2,0,3; dừng ở 3"
+          ]
+        }
+      },
+      "B31_G_TL_02": {
+        "type": "essay",
+        "before": "614bbfbed1693e97c01c7ed2c9ee4af499f10a4a34368bcec2794fa94d8fa4b5",
+        "after": {
+          "q": "Viết chương trình nhập hai số tự nhiên Y1, Y2 (Y2 > Y1). Tính xem từ năm Y1 đến Y2 có bao nhiêu năm nhuận. Áp dụng tính số năm nhuận trong thế kỉ XXI (từ 2001 đến 2100).",
+          "hint": "Năm nhuận là năm chia hết cho 400 hoặc (chia hết cho 4 và không chia hết cho 100). Từ 2001 đến 2100 có 24 năm nhuận (vì năm 2100 không phải năm nhuận).",
+          "pts": [
+            "Duyệt cả Y1 và Y2",
+            "Điều kiện chia hết 400 hoặc chia hết 4 không chia hết 100",
+            "Đếm 2001..2100 được 24, năm 2100 không nhuận"
+          ]
+        }
+      },
+      "B31_G_TL_03": {
+        "type": "essay",
+        "before": "1c73794ee40f58f40f663f448de26bceac72136082e9511a2ea548ba10274c6c",
+        "after": {
+          "q": "Viết hàm UCLN(a,b) tính ƯCLN của hai số tự nhiên a,b không đồng thời bằng 0 bằng thuật toán Euclid.",
+          "hint": "def UCLN(a, b):\n    while b != 0:\n        a, b = b, a % b\n    return a",
+          "pts": [
+            "Định nghĩa UCLN(a,b), miền số tự nhiên không cùng bằng 0",
+            "While b!=0 cập nhật a,b=b,a%b",
+            "return a; thử 48,18→6"
+          ]
+        }
+      },
+      "B31_BS_TLN_01": {
+        "type": "short",
+        "before": "6bfcbb64ae0db01d09a8943876a92f72737d4f74d6f2a36f57c28463a92cca6b",
+        "after": {
+          "q": "Trong thế kỉ XXI (từ năm 2001 đến năm 2100) có bao nhiêu năm nhuận?",
+          "hint": "24",
+          "pts": [
+            "Đáp án/kết quả: 24"
+          ]
+        }
+      }
+    },
+    "ICT10_B32": {
+      "B32_G_TLN_01": {
+        "type": "short",
+        "before": "865074b57233d2d9266bcbfe1a7ed27bd3cc885e9bd2ac432e3bc6d4b54d7893",
+        "after": {
+          "q": "Điền từ thích hợp: ................. là một khối lệnh được định nghĩa (bằng từ khóa def) để thực hiện một nhiệm vụ cụ thể.",
+          "hint": "Hàm",
+          "pts": [
+            "Đáp án/kết quả: Hàm"
+          ]
+        }
+      },
+      "B32_G_TL_01": {
+        "type": "essay",
+        "before": "b8bd9b52c77d50b2ff36a73dc817a009b148c2742b6e0a719c63bbfedd72f3b0",
+        "after": {
+          "q": "Phân biệt sự khác nhau giữa vòng lặp `for` và vòng lặp `while` trong Python.",
+          "hint": "Vòng lặp `for` dùng khi biết trước số lần lặp hoặc duyệt qua một dãy/danh sách phần tử (range, list, str). Vòng lặp `while` dùng khi chưa biết trước số lần lặp và lặp dựa trên điều kiện logic còn đúng.",
+          "pts": [
+            "for duyệt các phần tử hoặc range",
+            "while lặp khi điều kiện đúng, kiểm tra trước",
+            "Cho ví dụ, giải thích không phải chỉ có for là biết trước số lần"
+          ]
+        }
+      },
+      "B32_G_TL_02": {
+        "type": "essay",
+        "before": "7f335cc11ad0a39ca9ace097303eb0463122c00dfe28f8ec64568cedd0e60025",
+        "after": {
+          "q": "Nhập n và danh sách n họ tên; sắp xếp theo thứ tự so sánh xâu mặc định của Python (không yêu cầu quy tắc tên tiếng Việt) rồi in ra.",
+          "hint": "n = int(input('Nhập số học sinh: '))\nds = [input('Nhập họ tên: ') for _ in range(n)]\nds.sort()\nfor ten in ds: print(ten)",
+          "pts": [
+            "Nhập n và đủ n họ tên vào list",
+            "Sắp xếp chuỗi theo thứ tự Python; nếu yêu cầu thứ tự tiếng Việt theo tên cần quy tắc riêng",
+            "In đủ n kết quả, kiểm tra danh sách rỗng/1 phần tử"
+          ]
+        }
+      },
+      "B32_G_TL_03": {
+        "type": "essay",
+        "before": "e03bce7352c3030e4f8905cd24d18e4a136640ad927d030f189148674a91876f",
+        "after": {
+          "q": "Giải thích cách tối ưu hóa thuật toán kiểm tra số nguyên tố n bằng cách chỉ duyệt các ước từ 2 đến căn bậc hai của n.",
+          "hint": "Với n>=2, nếu n hợp số thì tồn tại ước từ 2 đến căn n. Thử các k thỏa k*k<=n; n<2 không nguyên tố. Số lần thử tối đa bậc căn n.",
+          "pts": [
+            "n<2 không nguyên tố",
+            "Nếu n hợp số có ít nhất một ước <= căn n",
+            "Kiểm tra k*k<=n, giảm lượt thử bậc căn; thử 9 và 11"
+          ]
+        }
+      },
+      "B32_BS_TLN_01": {
+        "type": "short",
+        "before": "045e52052bd3a990be5bf74b23b5f4db131a2bcc8dcd3cae2dc6df4a6fc46ec9",
+        "after": {
+          "q": "Cho `ds = [10, 20, 30, 40]`. Giá trị của `ds[1] + ds[-1]` là bao nhiêu?",
+          "hint": "60",
+          "pts": [
+            "Đáp án/kết quả: 60"
+          ]
+        }
+      }
+    },
+    "ICT10_B33": {
+      "B33_G_TLN_01": {
+        "type": "short",
+        "before": "5e90a322830f65169f7f1b4a8ea24d84dc3010557bf6e72c57c4eaed885ed4d0",
+        "after": {
+          "q": "Kể tên 3 phần mềm thiết kế đồ họa phổ biến hiện nay.",
+          "hint": "Adobe Photoshop, Adobe Illustrator, CorelDRAW (hoặc Inkscape, GIMP, InDesign)",
+          "pts": [
+            "Đáp án/kết quả: Adobe Photoshop, Adobe Illustrator, CorelDRAW (hoặc Inkscape, GIMP, InDesign)"
+          ]
+        }
+      },
+      "B33_G_TL_01": {
+        "type": "essay",
+        "before": "ca1ca9a081e293f835192233b5b7047890acf52a2068191291aedb39bbd8d085",
+        "after": {
+          "q": "Để theo học chuyên ngành thiết kế đồ họa ở bậc đại học, cao đẳng, học sinh cần chuẩn bị tốt những môn học nào và có thể làm việc ở những đơn vị nào sau khi tốt nghiệp?",
+          "hint": "Cần chuẩn bị tốt các môn: Tin học, Công nghệ, Toán học, Mĩ thuật. Sau khi tốt nghiệp có thể làm việc tại công ty quảng cáo, công ty thiết kế, công ty truyền thông - sự kiện, studio nghệ thuật, xưởng phim hoạt hình, nhà xuất bản, báo chí, truyền hình.",
+          "pts": [
+            "Nêu các môn/năng lực hỗ trợ như mỹ thuật, tin học, công nghệ, toán",
+            "Nêu ít nhất ba môi trường làm việc như studio, xuất bản, thiết kế truyền thông",
+            "Không coi môn học/đơn vị này là yêu cầu tuyển sinh bắt buộc cho mọi trường"
+          ]
+        }
+      },
+      "B33_G_TL_02": {
+        "type": "essay",
+        "before": "c873886db4e4e0f1da9b350c4788e45382a6a9a89afee528b4af7a973c482396",
+        "after": {
+          "q": "Phân biệt công dụng chính của các phần mềm: Adobe Illustrator, Adobe Photoshop, InDesign và AutoCAD.",
+          "hint": "- Illustrator: thiết kế đồ họa vector (logo, minh họa, icon).\n- Photoshop: chỉnh sửa ảnh bitmap.\n- InDesign: dàn trang ấn phẩm nhiều trang (sách, báo, tạp chí).\n- AutoCAD: vẽ bản vẽ kĩ thuật 2D/3D trong kiến trúc, xây dựng, cơ khí.",
+          "pts": [
+            "Illustrator: vector; Photoshop: chỉnh sửa raster",
+            "InDesign: dàn trang ấn phẩm nhiều trang",
+            "AutoCAD: bản vẽ kỹ thuật, mô hình 2D/3D"
+          ]
+        }
+      },
+      "B33_BS_TLN_01": {
+        "type": "short",
+        "before": "b9c6e208faa5eea472ef50cf0f3c769cc79521edb853560bd615bce865e05d90",
+        "after": {
+          "q": "Nêu tên một phần mềm đồ họa vector mã nguồn mở miễn phí được học trong chương trình Tin học 10.",
+          "hint": "Inkscape",
+          "pts": [
+            "Đáp án/kết quả: Inkscape"
+          ]
+        }
+      }
+    },
+    "ICT10_B34": {
+      "B34_G_TLN_01": {
+        "type": "short",
+        "before": "641886534c1f098244c61167a3f10f4c1bbe6cf6ff72ca85e8194fec62f31156",
+        "after": {
+          "q": "Kể tên 3 ngôn ngữ lập trình phổ biến hiện nay trong phát triển phần mềm.",
+          "hint": "Python, Java, C++ (hoặc JavaScript, C#)",
+          "pts": [
+            "Đáp án/kết quả: Python, Java, C++ (hoặc JavaScript, C#)"
+          ]
+        }
+      },
+      "B34_G_TL_01": {
+        "type": "essay",
+        "before": "d9257f3b6b7f49a9198d463fb1ec0eb5803837a0884c34e0ca72371e9a655990",
+        "after": {
+          "q": "Mô tả ngắn gọn 7 công đoạn trong quy trình phát triển phần mềm.",
+          "hint": "1. Điều tra khảo sát (tìm hiểu nghiệp vụ, nhu cầu).\n2. Phân tích hệ thống (lập hồ sơ yêu cầu).\n3. Thiết kế hệ thống (dữ liệu, chức năng, giao diện).\n4. Lập trình (viết mã nguồn).\n5. Kiểm thử (tìm và sửa lỗi).\n6. Chuyển giao (cài đặt, hướng dẫn).\n7. Bảo trì (nâng cấp, sửa lỗi phát sinh).",
+          "pts": [
+            "Khảo sát nhu cầu, phân tích yêu cầu",
+            "Thiết kế và lập trình",
+            "Kiểm thử và chuyển giao",
+            "Bảo trì, thừa nhận các giai đoạn có thể lặp"
+          ]
+        }
+      },
+      "B34_G_TL_02": {
+        "type": "essay",
+        "before": "8ac4f8b46a558be7bd3ac862b1192764220f95ea386233aa36b447a8e70ae9b1",
+        "after": {
+          "q": "Phân biệt yêu cầu tố chất giữa người lập trình, người phân tích thiết kế và người quản trị dự án phần mềm.",
+          "hint": "- Người lập trình: nắm vững ngôn ngữ lập trình, thuật toán, cấu trúc dữ liệu, cẩn thận tỉ mỉ.\n- Người phân tích thiết kế: hiểu phương pháp phân tích thiết kế, khả năng tự học nghiệp vụ.\n- Người quản trị dự án: có tầm nhìn, khả năng tổ chức và điều phối nguồn lực (con người, vốn, thời gian, phương tiện).",
+          "pts": [
+            "Lập trình: thực hiện mã, thuật toán, kiểm thử",
+            "Phân tích thiết kế: hiểu nghiệp vụ, yêu cầu và mô hình",
+            "Quản trị dự án: tổ chức nguồn lực, tiến độ, rủi ro và giao tiếp"
+          ]
+        }
+      },
+      "B34_BS_TLN_01": {
+        "type": "short",
+        "before": "4d3348d8260260348c3022681dccc5dfad67be0cabb280a7b8ea4bed2db015d3",
+        "after": {
+          "q": "Công đoạn nâng cấp, mở rộng chức năng và sửa lỗi phát sinh sau khi phần mềm đã đưa vào sử dụng gọi là gì?",
+          "hint": "Bảo trì phần mềm",
+          "pts": [
+            "Đáp án/kết quả: Bảo trì phần mềm"
+          ]
+        }
+      }
+    }
+  }
+}

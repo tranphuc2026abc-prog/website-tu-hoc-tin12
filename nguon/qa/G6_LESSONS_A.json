@@ -1,0 +1,953 @@
+{
+  "schema": 1,
+  "review_status": "needs-teacher-review",
+  "lessons": {
+    "ICT10_B01": {
+      "key_before": "256ed495ad25a4b74cbaae335e4a19cd5cfce1df84e51d00f9ce83209c322842",
+      "terms_before": "d82501291aceec5c362cbe4ef2d61f3395ebe97eec592a4a792dd9c566bd5ae7",
+      "glossary": [
+        {
+          "t": "Dữ liệu",
+          "d": "Biểu diễn thông tin bằng ký hiệu hoặc tín hiệu."
+        },
+        {
+          "t": "Thông tin",
+          "d": "Ý nghĩa thu được khi diễn giải dữ liệu."
+        },
+        {
+          "t": "Bit",
+          "d": "Đơn vị biểu diễn hai trạng thái 0,1."
+        },
+        {
+          "t": "Byte",
+          "d": "8 bit."
+        },
+        {
+          "t": "KiB",
+          "d": "1024 byte; khác kB=1000 byte."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Dữ liệu là biểu diễn; thông tin là ý nghĩa nhận được trong ngữ cảnh. Quy trình máy tính nhận dữ liệu, xử lý theo chương trình, lưu hoặc đưa kết quả ra."
+              },
+              {
+                "x": "Bit có hai giá trị; byte gồm 8 bit. Phân biệt KB/MB thập phân (1000) với KiB/MiB nhị phân (1024); bài tập phải nói rõ quy ước."
+              },
+              {
+                "x": "Thiết bị số hỗ trợ lưu, tìm, truyền và xử lý nhanh; chất lượng kết quả phụ thuộc dữ liệu, thuật toán và điều kiện sử dụng."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Dữ liệu:** Biểu diễn thông tin bằng ký hiệu hoặc tín hiệu."
+              },
+              {
+                "x": "**Thông tin:** Ý nghĩa thu được khi diễn giải dữ liệu."
+              },
+              {
+                "x": "**Bit:** Đơn vị biểu diễn hai trạng thái 0,1."
+              },
+              {
+                "x": "**Byte:** 8 bit."
+              },
+              {
+                "x": "**KiB:** 1024 byte; khác kB=1000 byte."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: so sánh dữ liệu '25' trong hai tình huống (25°C, 25 học sinh); tính 3072 B theo KiB."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Nêu đơn vị, xác định ngữ cảnh, viết phép tính 3072÷1024, giải thích vì sao không chỉ nhìn con số."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: 3 KiB; hai ngữ cảnh mang hai ý nghĩa khác nhau; không mặc định một ký tự UTF-8 là 1 byte."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: 3 KiB; hai ngữ cảnh mang hai ý nghĩa khác nhau; không mặc định một ký tự UTF-8 là 1 byte."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B02": {
+      "key_before": "7fe7ae406188102fedb7d5dd6ed5a7fee591e10706465c64acca84497cca18d1",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Thiết bị số",
+          "d": "Thiết bị biểu diễn và xử lý dữ liệu số."
+        },
+        {
+          "t": "Cảm biến",
+          "d": "Thiết bị đo một đại lượng vật lý."
+        },
+        {
+          "t": "Tự động hóa",
+          "d": "Thực hiện quy trình theo chương trình hoặc điều khiển."
+        },
+        {
+          "t": "IoT",
+          "d": "Thiết bị vật lý trao đổi dữ liệu với hệ thống khác."
+        },
+        {
+          "t": "Quyền riêng tư",
+          "d": "Kiểm soát việc thu thập và dùng dữ liệu cá nhân."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Thiết bị số xử lý dữ liệu; thiết bị thông minh thường có xử lý, tương tác và khả năng tự chủ nhất định, không chỉ có kết nối."
+              },
+              {
+                "x": "Tin học hỗ trợ quản lý, tự động hóa, nghiên cứu, học tập và giao tiếp; lợi ích phụ thuộc thiết kế và cách dùng."
+              },
+              {
+                "x": "Ví dụ cảm biến môi trường đưa dữ liệu cho bộ xử lý và cảnh báo; cần bảo vệ quyền riêng tư, kiểm tra sai số."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Thiết bị số:** Thiết bị biểu diễn và xử lý dữ liệu số."
+              },
+              {
+                "x": "**Cảm biến:** Thiết bị đo một đại lượng vật lý."
+              },
+              {
+                "x": "**Tự động hóa:** Thực hiện quy trình theo chương trình hoặc điều khiển."
+              },
+              {
+                "x": "**IoT:** Thiết bị vật lý trao đổi dữ liệu với hệ thống khác."
+              },
+              {
+                "x": "**Quyền riêng tư:** Kiểm soát việc thu thập và dùng dữ liệu cá nhân."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: lập bảng so sánh đồng hồ số đơn giản và đồng hồ có cảm biến, xử lý và gửi cảnh báo."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Liệt kê dữ liệu đầu vào, cách xử lý, đầu ra; xác định quyền truy cập cần thiết, không nhập thông tin cá nhân thật."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: nêu ít nhất 2 điểm khác và 1 rủi ro; không kết luận mọi thiết bị kết nối Internet đều dùng AI."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: nêu ít nhất 2 điểm khác và 1 rủi ro; không kết luận mọi thiết bị kết nối Internet đều dùng AI."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B03": {
+      "key_before": "ccbad25adebf3025dd9ec41656b8cd425121e843145534f229726f48e285b945",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Kiểu dữ liệu",
+          "d": "Phân loại giá trị và phép toán phù hợp."
+        },
+        {
+          "t": "ASCII",
+          "d": "Bảng mã cơ bản 7 bit."
+        },
+        {
+          "t": "Unicode",
+          "d": "Chuẩn mã hóa ký tự dùng cho nhiều hệ chữ."
+        },
+        {
+          "t": "UTF-8",
+          "d": "Cách biểu diễn mã Unicode bằng byte, có độ dài biến đổi."
+        },
+        {
+          "t": "Xâu",
+          "d": "Chuỗi ký tự theo thứ tự."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Dữ liệu số, logic, văn bản, hình và âm thanh có cách biểu diễn khác nhau; kiểu dữ liệu xác định phép xử lý hợp lệ."
+              },
+              {
+                "x": "ASCII là tập ký tự cơ bản; Unicode quy định mã ký tự, UTF-8 mã hóa Unicode thành chuỗi byte có độ dài thay đổi."
+              },
+              {
+                "x": "Định danh gồm chữ số nên lưu dạng xâu khi cần giữ số 0 đầu, không thực hiện phép toán."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Kiểu dữ liệu:** Phân loại giá trị và phép toán phù hợp."
+              },
+              {
+                "x": "**ASCII:** Bảng mã cơ bản 7 bit."
+              },
+              {
+                "x": "**Unicode:** Chuẩn mã hóa ký tự dùng cho nhiều hệ chữ."
+              },
+              {
+                "x": "**UTF-8:** Cách biểu diễn mã Unicode bằng byte, có độ dài biến đổi."
+              },
+              {
+                "x": "**Xâu:** Chuỗi ký tự theo thứ tự."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: so sánh chuỗi '0012' với số 12, và byte UTF-8 của 'A' với 'à'."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Xác định dữ liệu nào cần giữ nguyên định danh; dùng Python len('à') và len('à'.encode('utf-8')) để đối chiếu (nếu có máy)."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: '0012' giữ bốn ký tự; ký tự 'à' là một mã Unicode nhưng UTF-8 dùng 2 byte; không suy số byte chỉ từ số ký tự."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: '0012' giữ bốn ký tự; ký tự 'à' là một mã Unicode nhưng UTF-8 dùng 2 byte; không suy số byte chỉ từ số ký tự."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B04": {
+      "key_before": "e9c58e8bb42431af83472967da4bbbe31390ef8938ddd84520c978268dd52ff4",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Hệ nhị phân",
+          "d": "Hệ đếm cơ số 2."
+        },
+        {
+          "t": "Trọng số",
+          "d": "Giá trị theo vị trí của chữ số."
+        },
+        {
+          "t": "Bù hai",
+          "d": "Biểu diễn số có dấu với độ rộng xác định."
+        },
+        {
+          "t": "Tràn số",
+          "d": "Kết quả vượt phạm vi biểu diễn."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Số nhị phân dùng chữ số 0,1; mỗi vị trí nguyên có trọng số lũy thừa 2."
+              },
+              {
+                "x": "Đổi phần nguyên thập phân bằng chia 2 lấy dư; đổi phần lẻ bằng nhân 2 lấy phần nguyên đến độ chính xác yêu cầu."
+              },
+              {
+                "x": "Bù hai biểu diễn số có dấu theo độ rộng bit cố định, đảo bit và cộng 1; kiểm tra phạm vi, không bỏ qua tràn."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Hệ nhị phân:** Hệ đếm cơ số 2."
+              },
+              {
+                "x": "**Trọng số:** Giá trị theo vị trí của chữ số."
+              },
+              {
+                "x": "**Bù hai:** Biểu diễn số có dấu với độ rộng xác định."
+              },
+              {
+                "x": "**Tràn số:** Kết quả vượt phạm vi biểu diễn."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: đổi 13 sang nhị phân; biểu diễn -5 bằng bù hai 8 bit."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Chia 13 cho 2 lặp lại; với -5 viết 00000101, đảo bit rồi cộng 1. Kiểm tra biểu diễn bằng trọng số."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: 13=1101₂; -5=11111011₂; không dùng bù hai mà thiếu số bit quy định."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: 13=1101₂; -5=11111011₂; không dùng bù hai mà thiếu số bit quy định."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B05": {
+      "key_before": "fed0191cb71d638e6c712ba88b0ab1cedce223a2ce43ac46e758dce1acabec03",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Bool",
+          "d": "Kiểu giá trị True,False."
+        },
+        {
+          "t": "AND",
+          "d": "Phép hội (và)."
+        },
+        {
+          "t": "OR",
+          "d": "Phép tuyển (hoặc)."
+        },
+        {
+          "t": "NOT",
+          "d": "Phép phủ định."
+        },
+        {
+          "t": "Bảng chân trị",
+          "d": "Bảng giá trị kết quả theo từng tổ hợp đầu vào."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Biểu thức logic có giá trị đúng hoặc sai; NOT đảo, AND đúng khi cả hai đúng, OR đúng khi ít nhất một đúng."
+              },
+              {
+                "x": "Bảng chân trị liệt kê mọi tổ hợp đầu vào độc lập (n biến có 2ⁿ dòng)."
+              },
+              {
+                "x": "Dùng ngoặc để làm rõ thứ tự; trong Python toán tử là not, and, or."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Bool:** Kiểu giá trị True,False."
+              },
+              {
+                "x": "**AND:** Phép hội (và)."
+              },
+              {
+                "x": "**OR:** Phép tuyển (hoặc)."
+              },
+              {
+                "x": "**NOT:** Phép phủ định."
+              },
+              {
+                "x": "**Bảng chân trị:** Bảng giá trị kết quả theo từng tổ hợp đầu vào."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: lập bảng chân trị A and not B; xác định mạch đèn hai công tắc nối tiếp và song song."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Liệt kê (0,0),(0,1),(1,0),(1,1); tính NOT B trước, rồi AND."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả A and not B: 0,0,1,0; nối tiếp AND, song song OR; không nhầm OR với XOR."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả A and not B: 0,0,1,0; nối tiếp AND, song song OR; không nhầm OR với XOR."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B06": {
+      "key_before": "51064f5cb7cd8fc3083c00ff903fbe429e5a9d67344fbd1835218c713c0d1f6e",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Tần số lấy mẫu",
+          "d": "Số mẫu mỗi giây, đơn vị Hz."
+        },
+        {
+          "t": "Độ sâu bit",
+          "d": "Số bit biểu diễn một mẫu hoặc một pixel theo ngữ cảnh."
+        },
+        {
+          "t": "Pixel",
+          "d": "Phần tử ảnh raster."
+        },
+        {
+          "t": "Bitrate",
+          "d": "Số bit trên giây."
+        },
+        {
+          "t": "Lossless",
+          "d": "Nén có thể khôi phục dữ liệu gốc."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Âm thanh số lấy mẫu, lượng tử hóa và mã hóa; bitrate PCM thô = tần số mẫu × độ sâu bit × số kênh."
+              },
+              {
+                "x": "Ảnh raster gồm pixel; dữ liệu thô gần đúng số pixel × số bit/pixel, chưa tính metadata/nén."
+              },
+              {
+                "x": "Nén lossless giữ dữ liệu số gốc, lossy bỏ một phần thông tin; định dạng chọn theo mục đích."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Tần số lấy mẫu:** Số mẫu mỗi giây, đơn vị Hz."
+              },
+              {
+                "x": "**Độ sâu bit:** Số bit biểu diễn một mẫu hoặc một pixel theo ngữ cảnh."
+              },
+              {
+                "x": "**Pixel:** Phần tử ảnh raster."
+              },
+              {
+                "x": "**Bitrate:** Số bit trên giây."
+              },
+              {
+                "x": "**Lossless:** Nén có thể khôi phục dữ liệu gốc."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: ảnh 800×600, 24 bit/pixel, chưa nén; âm thanh mono 8000 mẫu/s, 16 bit/mẫu, 10 s."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tính số pixel và chia bit cho 8; tính số mẫu âm thanh ×16, chia 8."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: ảnh 1 440 000 byte; âm thanh 160 000 byte chưa header; không coi bitrate là tần số lấy mẫu."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: ảnh 1 440 000 byte; âm thanh 160 000 byte chưa header; không coi bitrate là tần số lấy mẫu."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B13": {
+      "key_before": "cb299823181e12335409742c6cf33ec3426a38d3d732ec2c61b835a6a7f7f1b8",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Fill",
+          "d": "Màu tô vùng trong."
+        },
+        {
+          "t": "Stroke",
+          "d": "Nét viền của path."
+        },
+        {
+          "t": "Union",
+          "d": "Hợp vùng các path."
+        },
+        {
+          "t": "Difference",
+          "d": "Lấy vùng dưới trừ vùng path trên."
+        },
+        {
+          "t": "Intersection",
+          "d": "Vùng giao nhau."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Hình chữ nhật, elip, sao và đa giác có tham số hình học; màu tô khác nét viền."
+              },
+              {
+                "x": "Các phép Boolean trên path như Union, Difference, Intersection kết hợp theo vùng, thứ tự chồng ảnh hưởng Difference."
+              },
+              {
+                "x": "Giữ bản gốc trước phép phá hủy; kiểm tra kết quả bằng Node tool hoặc đổi Fill."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Fill:** Màu tô vùng trong."
+              },
+              {
+                "x": "**Stroke:** Nét viền của path."
+              },
+              {
+                "x": "**Union:** Hợp vùng các path."
+              },
+              {
+                "x": "**Difference:** Lấy vùng dưới trừ vùng path trên."
+              },
+              {
+                "x": "**Intersection:** Vùng giao nhau."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: dùng hai hình tròn lệch nhau tạo trăng khuyết, rồi tạo một đám mây bằng hợp hình."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Nhân bản nguồn; đặt hình cắt lên trên; dùng Difference, thử Union ở bản khác; lưu SVG."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: trăng khuyết là một vùng kín, đám mây là vùng hợp; không nhầm Difference với Intersection."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: trăng khuyết là một vùng kín, đám mây là vùng hợp; không nhầm Difference với Intersection."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B14": {
+      "key_before": "3b766c2f71e3ef72a9a6e292ee95a73a9cfb526a3efc49d4b47b9f22bc03a7ae",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Path",
+          "d": "Đường hình học gồm các đoạn nối."
+        },
+        {
+          "t": "Node",
+          "d": "Điểm neo trên đường."
+        },
+        {
+          "t": "Bézier",
+          "d": "Đường cong điều khiển bởi điểm và tay nắm."
+        },
+        {
+          "t": "Smooth node",
+          "d": "Node có hướng tiếp tuyến liên tục."
+        },
+        {
+          "t": "Text on Path",
+          "d": "Văn bản bố trí theo một đường."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Path gồm đoạn thẳng/đường cong Bézier, có node và tay nắm điều khiển; node góc và node trơn điều khiển tiếp tuyến khác nhau."
+              },
+              {
+                "x": "Công cụ Node chỉnh điểm và tay nắm; chuyển hình sang path khi cần tự do chỉnh từng node nhưng có thể mất tham số hình học."
+              },
+              {
+                "x": "Text on Path đặt văn bản theo đường; lưu đường dẫn, có thể ẩn nét để xuất."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Path:** Đường hình học gồm các đoạn nối."
+              },
+              {
+                "x": "**Node:** Điểm neo trên đường."
+              },
+              {
+                "x": "**Bézier:** Đường cong điều khiển bởi điểm và tay nắm."
+              },
+              {
+                "x": "**Smooth node:** Node có hướng tiếp tuyến liên tục."
+              },
+              {
+                "x": "**Text on Path:** Văn bản bố trí theo một đường."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: tạo một chiếc lá bằng 2 đường cong và chữ đặt trên một đường cong khác."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Dùng Pen vẽ, Node tool chỉnh đỉnh và tay nắm; chọn chữ và đường dẫn, dùng Put on Path; bỏ nét của đường dẫn nếu cần."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: lá kín có đầu góc và thân trơn; chữ vẫn uốn khi đường không hiển thị."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: lá kín có đầu góc và thân trơn; chữ vẫn uốn khi đường không hiển thị."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B15": {
+      "key_before": "c8c5023fb82ea110ef07157c081c725e23c41bfbd1f5bf68fc565f40d756ebf2",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Bố cục",
+          "d": "Cách tổ chức các yếu tố trong khung trang."
+        },
+        {
+          "t": "Phân cấp thị giác",
+          "d": "Mức độ nổi bật của các nhóm thông tin."
+        },
+        {
+          "t": "Gradient",
+          "d": "Chuyển tiếp màu theo một hướng hoặc vùng."
+        },
+        {
+          "t": "SVG",
+          "d": "Định dạng có thể giữ các đối tượng vectơ."
+        },
+        {
+          "t": "PNG",
+          "d": "Ảnh raster nén không mất mát."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Thiết kế tờ rơi bắt đầu với mục tiêu, đối tượng người xem và thông tin bắt buộc."
+              },
+              {
+                "x": "Phân cấp thị giác: tiêu đề nổi rõ, thời gian/địa điểm dễ đọc, căn lề, khoảng trống và tương phản màu."
+              },
+              {
+                "x": "Giữ bản SVG chỉnh sửa, xuất PNG kích thước phù hợp; soát lỗi nội dung và bản quyền tài nguyên."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Bố cục:** Cách tổ chức các yếu tố trong khung trang."
+              },
+              {
+                "x": "**Phân cấp thị giác:** Mức độ nổi bật của các nhóm thông tin."
+              },
+              {
+                "x": "**Gradient:** Chuyển tiếp màu theo một hướng hoặc vùng."
+              },
+              {
+                "x": "**SVG:** Định dạng có thể giữ các đối tượng vectơ."
+              },
+              {
+                "x": "**PNG:** Ảnh raster nén không mất mát."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: thiết kế tờ rơi Hội chợ sách giả lập, dùng hình tự tạo và thông tin giả lập."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Đặt kích thước trang, tạo nền, dây cờ, sách, tiêu đề và thời gian/địa điểm; kiểm tra ở kích thước nhỏ, xuất SVG và PNG."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: đủ thông tin, chữ dễ đọc, lề cân đối, mở được hai tệp; không dùng hình có quyền không rõ ràng."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: đủ thông tin, chữ dễ đọc, lề cân đối, mở được hai tệp; không dùng hình có quyền không rõ ràng."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

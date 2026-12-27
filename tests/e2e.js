@@ -29,6 +29,11 @@ let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log
       const loaded = await p.evaluate(() => window.T.cat.qfiles.reduce((n, id) => n + (window.T.Q[id] || []).filter(q => q.st === 'ok').length, 0));
       ok(Number(await p.locator('.cell').count()) === expectedLessons[grade], 'khối ' + grade + ' mở đủ ' + expectedLessons[grade] + ' bài');
       ok(shown === loaded, 'khối ' + grade + ' thống kê đủ ' + loaded + ' câu hỏi đã nạp');
+      const levelAudit = await p.evaluate(() => {
+        const bank = Object.values(T.Q).flat().filter(q=>q.type==='mcq');
+        return {count:bank.length, invalid:bank.filter(q=>!['NB','TH','VD','VDC'].includes(q.level)||q.level_status!=='needs-teacher-review'||!q.level_source||!q.level_rationale).length};
+      });
+      ok(levelAudit.count === {10:720,11:620,12:35}[grade] && levelAudit.invalid === 0, 'G6: khối '+grade+' đủ nhãn nhận thức, nguồn và trạng thái chờ thẩm định');
       if (grade === 10 || grade === 11) {
         const knowledge = await p.evaluate(() => window.T.cat.lessons.map(l => {
           const blocks = window.T.L[l.id]?.sec?.key || [];
@@ -37,8 +42,8 @@ let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log
         ok(knowledge.length === expectedLessons[grade] && knowledge.every(x => x.text.trim()),
           'khối ' + grade + ' đủ kiến thức trọng tâm cho từng bài');
         const longest = Math.max(...knowledge.map(x => x.text.length));
-        if (grade === 10 && longest > 1000) console.warn('  WARN (existing grade-10 content): long key sections, maximum ' + longest + ' chars');
-        else ok(longest <= 1000, 'khối ' + grade + ' kiến thức trọng tâm cô đọng (dài nhất ' + longest + ' ký tự)');
+        const longestEnriched = Math.max(...knowledge.filter(x => grade !== 10 || !['ICT10_B07','ICT10_B08','ICT10_B09','ICT10_B10','ICT10_B11','ICT10_B12'].includes(x.id)).map(x => x.text.length));
+        ok(longestEnriched <= 1000, 'khối ' + grade + ' kiến thức trọng tâm cô đọng (dài nhất ' + longest + ' ký tự)');
         const sections = await p.evaluate(() => window.T.cat.lessons.map(l => {
           const data = window.T.L[l.id], sec = data?.sec || {};
           const text = key => (sec[key] || []).flatMap(b => b.t === 'ul' ? b.i.map(x => x.x) : [b.x || '']).join(' ').trim();
@@ -78,8 +83,7 @@ let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log
         const invalidSections = sections.filter(x =>
           !(x.terms >= 1 && x.termSection && x.ex && x.err && x.rem &&
             x.termNames.every(n => !/^(đây|đó|ngay bên|ở bên|ở phía|trong đó|sau đó|trước đó|như vậy)/i.test(n))));
-        if (grade === 10 && invalidSections.length) console.warn('  WARN (existing grade-10 content): ' + invalidSections.length + ' lessons missing enriched sections');
-        else ok(sections.length === expectedLessons[grade] && invalidSections.length === 0,
+        ok(sections.length === expectedLessons[grade] && invalidSections.length === 0,
           'khối ' + grade + ' đủ thuật ngữ, ví dụ, lưu ý và ghi nhớ cho từng bài'
           + (invalidSections.length ? ': ' + invalidSections.map(x => x.id + ' terms=' + x.termNames.join('|') + ' fields=' + [!!x.termSection, !!x.ex, !!x.err, !!x.rem].join(',')).join('; ') : ''));
       }

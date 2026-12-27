@@ -92,7 +92,7 @@
     el.bankCounts.replaceChildren(countBox(pool.length,'Tổng câu/nhóm khả dụng'),...Object.entries(M.TYPES).map(([k,v])=>countBox(pool.filter(q=>q.type===k).length,v)));
     const n=pool.filter(q=>q.level==='unknown').length;
     const levelText=Object.entries(M.LEVELS).map(([k,v])=>v+': '+number(pool.filter(q=>q.level===k).length)).join(' · ');
-    el.bankExcluded.textContent=levelText+'. '+(n?'Không tự gán '+number(n)+' câu chưa có mức độ. ':'')+'Sàng lọc toàn kho khối '+bank.grade+': '+(Object.entries(bank.excluded).map(([k,v])=>reasons[k]+': '+v).join('; ')||'không loại thêm câu nào trong dữ liệu đã công bố kỹ thuật.')+' '+(bank.catalog.lessons.filter(l=>!bank.items.some(q=>q.lesson===l.id)).length)+' bài chưa có câu đủ điều kiện tạo đề.';
+    el.bankExcluded.textContent=levelText+'. Mức độ theo nhãn nguồn hoặc đề xuất biên tập, chưa phải phê duyệt của giáo viên. Đề tạo là bản nháp. '+(n?'Không tự gán '+number(n)+' câu chưa có mức độ. ':'')+'Sàng lọc toàn kho khối '+bank.grade+': '+(Object.entries(bank.excluded).map(([k,v])=>reasons[k]+': '+v).join('; ')||'không loại thêm câu nào trong dữ liệu đã công bố kỹ thuật.')+' '+(bank.catalog.lessons.filter(l=>!bank.items.some(q=>q.lesson===l.id)).length)+' bài chưa có câu đủ điều kiện tạo đề.';
     const scopes=scopeEntries();
     for(const r of el.rows.children){const s=r.querySelector('.scope'),old=s.value;s.replaceChildren(...scopes.map(([k,v])=>option(k,v)));s.value=scopes.some(x=>x[0]===old)?old:'all';}
     changed();
