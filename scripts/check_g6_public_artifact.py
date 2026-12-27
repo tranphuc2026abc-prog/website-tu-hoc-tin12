@@ -23,8 +23,10 @@ def scan(root):
         data=p.read_bytes();scanned+=1;scanned_bytes+=len(data)
         for label,regex in secrets.items():
             if regex.search(data):violations.append([name,label])
-        if name.startswith('data/questions/') or name=='Tin12_MotFile.html':
-            if re.search(rb'"id"\s*:\s*"DRAFT-T12-',data):violations.append([name,'unapproved-draft'])
+        # Draft identifiers must never occur anywhere in the public text bundle,
+        # including embedded HTML, alternate JS assignment syntax and metadata.
+        if b'DRAFT-T12-' in data:
+            violations.append([name,'unapproved-draft'])
     required=['index.html','course.html','matrix.html','lab.html','curriculum.html','de-thi-tot-nghiep.html','data/catalog.js','data/catalog-10.js','data/catalog-11.js']
     for p in required:
         if not (root/p).is_file():violations.append([p,'missing-public-file'])
