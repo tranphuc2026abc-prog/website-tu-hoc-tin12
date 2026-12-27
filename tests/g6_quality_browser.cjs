@@ -114,7 +114,9 @@ const check=(cond,message)=>{if(!cond)result.failures.push(message);};
         if(name==='course10'){
           await p.locator('#th').click();
           const dark=await p.evaluate(async()=>await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}}));
-          result.pages[result.pages.length-1].darkViolations=dark.violations.map(v=>({id:v.id,impact:v.impact,count:v.nodes.length,targets:v.nodes.slice(0,5).map(n=>n.target)}));
+          const darkViolations=dark.violations.map(v=>({id:v.id,impact:v.impact,count:v.nodes.length,targets:v.nodes.slice(0,5).map(n=>n.target)}));
+          result.pages[result.pages.length-1].darkViolations=darkViolations;
+          for(const v of darkViolations)if(gatedRules.has(v.id))result.failures.push('course10 dark '+v.id+' ('+v.count+')');
         }
       }catch(e){result.failures.push(name+': '+String(e.message).slice(0,500));}
       finally{await c.close();}
