@@ -76,9 +76,33 @@ def patch_lesson(lesson, change, lid):
     return lesson
 
 
+def patch_lesson12(lesson, pairs, lid):
+    """Apply the same conceptual corrections to lesson, terms and search text."""
+    def replace(value, old, new):
+        if isinstance(value, str):
+            return value.replace(old, new)
+        if isinstance(value, list):
+            return [replace(v, old, new) for v in value]
+        if isinstance(value, dict):
+            return {k: replace(v, old, new) for k, v in value.items()}
+        return value
+
+    for before, after in pairs:
+        if before in after:
+            raise ValueError(f'{lid}: non-idempotent text replacement')
+        # Compare decoded text rather than escaped JSON (quoted strings, etc.).
+        if replace([lesson['sec'], lesson['terms']], before, '') == [lesson['sec'], lesson['terms']]:
+            if replace([lesson['sec'], lesson['terms']], after, '') == [lesson['sec'], lesson['terms']]:
+                raise ValueError(f'{lid}: lesson source drift; text not found: {before}')
+        lesson = replace(lesson, before, after)
+    lesson.update(qa_revision=REVISION, qa_status=STATUS)
+    return lesson
+
+
 def apply(data_dir=ROOT / 'data', manifest_dir=MANIFEST):
     changes = manifest(manifest_dir / 'G5_QUESTIONS.json', 'questions')
     lessons = manifest(manifest_dir / 'G5_LESSONS.json', 'lessons')
+    lessons12 = manifest(manifest_dir / 'G5_LESSONS.json', 'lesson12_text')
     pending = {}
     count = 0
     # Compute and validate every change before writing any output.
@@ -97,6 +121,11 @@ def apply(data_dir=ROOT / 'data', manifest_dir=MANIFEST):
         prefix, lesson = read_js(path)
         pending[path] = serialize(prefix, patch_lesson(lesson, change, lid))
 
+    for lid, pairs in lessons12.items():
+        path = data_dir / 'lessons' / f'{lid}.js'
+        prefix, lesson = read_js(path)
+        pending[path] = serialize(prefix, patch_lesson12(lesson, pairs, lid))
+
     # Derive a stable grade version from all served lesson/question content.
     # Do not hash previous dataVersion (otherwise every repeat changes it).
     for grade in sorted({int(lid[3:5]) for lid in set(changes) | set(lessons)}):
@@ -112,7 +141,7 @@ def apply(data_dir=ROOT / 'data', manifest_dir=MANIFEST):
         pending[path] = serialize(prefix, catalog)
     for path, raw in pending.items():
         path.write_text(raw, encoding='utf-8')
-    return {'questions': count, 'lessons': len(lessons)}
+    return {'questions': count, 'lessons': len(lessons) + len(lessons12)}
 
 
 if __name__ == '__main__':

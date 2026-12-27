@@ -76,6 +76,21 @@ class ContentQualityG5(unittest.TestCase):
             count += len(data['terms'])
         self.assertEqual(count, 38)
 
+    def test_grade12_question_lesson_concepts_agree(self):
+        expected = {
+            1: ('mục tiêu nghiên cứu dài hạn', 'Cortana trên Windows'),
+            2: ('không tự thay thế quyết định', 'AI chẩn đoán và điều trị ung thư.'),
+            3: ('Wi-Fi (IEEE 802.11)', 'Wi-Fi (Wireless Fidelity)'),
+            4: ('tên miền quốc gia .vn', 'VNNIC (Trung tâm Internet Việt Nam thuộc Bộ TT&TT)'),
+            7: ('Sáu cấp tiêu đề ngữ nghĩa', 'h1>` là cấp lớn nhất')
+        }
+        for n, (good, bad) in expected.items():
+            lesson = read_js(DATA / 'lessons' / f'ICT12_B{n:02}.js')[1]
+            self.assertEqual(lesson['qa_status'], STATUS)
+            raw = json.dumps(lesson, ensure_ascii=False)
+            self.assertIn(good, raw)
+            self.assertNotIn(bad, raw)
+
     def test_no_conflicting_iaas_and_legal_memorization(self):
         rows = read_js(DATA/'questions/ICT10_B08.js')[1]
         drive = next(q for q in rows if q['id'] == 'BAI_08_GOC_TN_31')
