@@ -72,7 +72,7 @@ function blk(b) {
   if (b.t === 'p') return '<p>' + inl(b.x) + '</p>';
   if (b.t === 'tb') return '<table>' + b.r.map((r, i) => '<tr>' + r.map(c => (i ? '<td>' : '<th>') + inl(c) + (i ? '</td>' : '</th>')).join('') + '</tr>').join('') + '</table>';
   const run = b.l === 'html' ? ` <button class="btn sm" data-act="run" data-i="${codes.push(b.x) - 1}">Xem kết quả</button>` : '';
-  return `<pre><code>${esc(b.x)}</code></pre>` + (run ? `<div class="row">${run}</div>` : '');
+  return `<pre tabindex="0" role="region" aria-label="Đoạn mã có thể cuộn"><code>${esc(b.x)}</code></pre>` + (run ? `<div class="row">${run}</div>` : '');
 }
 const prog = p => `<div class="bar" role="progressbar" aria-label="Tiến độ hoàn thành" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>`;
 const chip = id => { const s = status(id); return `<span class="chip ${s}">${ST[s]}</span>`; };
@@ -185,30 +185,37 @@ function record(q, r) {
 function show() {
   // Ghi nhớ vị trí cuộn trước khi dựng lại câu hỏi để không làm người học bị đưa về đầu trang.
   const scrollTop = window.scrollY;
+  const oldFocus=document.activeElement, keyboardFocus=oldFocus?.matches(':focus-visible'), oldAct=oldFocus?.dataset?.act, oldKey=oldFocus?.dataset?.k, oldValue=oldFocus?.dataset?.v;
   const q = run.list[run.i], r = run.r[q.id] || (run.r[q.id] = {}), n = run.list.length, fin = !!r.done;
-  const fbk = (ok, t) => `<div class="fb ${ok ? 'ok' : 'no'}"><b>${ok ? 'Chính xác.' : 'Chưa đúng.'}</b> ${t}</div>`;
+  const fbk = (ok, t) => `<div class="fb ${ok ? 'ok' : 'no'}" role="status" tabindex="-1"><b>${ok ? 'Chính xác.' : 'Chưa đúng.'}</b> ${t}</div>`;
   let b = '';
   if (q.type === 'mcq') {
     const o = run.o[q.id];
-    b = o.map((x, j) => { let c = 'opt'; if (fin && !run.ex) c += x.k === q.ans ? ' ok' : r.sel === x.k ? ' no' : ''; else if (r.sel === x.k) c += ' sel'; return `<button class="${c}" data-act="pick" data-k="${x.k}" ${fin && !run.ex ? 'disabled' : ''}><b>${'ABCD'[j]}.</b> ${inl(x.x)}</button>`; }).join('');
+    b = o.map((x, j) => { let c = 'opt'; if (fin && !run.ex) c += x.k === q.ans ? ' ok' : r.sel === x.k ? ' no' : ''; else if (r.sel === x.k) c += ' sel'; return `<button class="${c}" data-act="pick" data-k="${x.k}" aria-pressed="${r.sel===x.k}" ${fin && !run.ex ? 'disabled' : ''}><b>${'ABCD'[j]}.</b> ${inl(x.x)}</button>`; }).join('');
     if (fin && !run.ex) { const ok = r.sel === q.ans; b += fbk(ok, `Đáp án đúng: <b>${inl(q.opts.find(x => x.k === q.ans).x)}</b>. ${inl(q.exp)}`); }
   } else if (q.type === 'tf') {
-    b = q.sts.map(s => { const v = r.sel && r.sel[s.k], ok = fin && !run.ex && v === s.a; const bad = fin && !run.ex && v !== s.a; return `<div class="card"><b>${s.k}.</b> ${inl(s.x)}<div class="row">${[[true, 'Đúng'], [false, 'Sai']].map(([a, t]) => `<button class="opt ${v === a ? 'sel' : ''}" style="width:auto" data-act="tf" data-k="${s.k}" data-v="${a}" ${fin && !run.ex ? 'disabled' : ''}>${t}</button>`).join('')}</div>${fin && !run.ex ? `<div class="fb ${ok ? 'ok' : 'no'}">${ok ? 'Đúng' : 'Sai'} – đáp án: <b>${s.a ? 'Đúng' : 'Sai'}</b>. ${inl(s.e || '')}</div>` : ''}</div>`; }).join('');
+    b = q.sts.map(s => { const v = r.sel && r.sel[s.k], ok = fin && !run.ex && v === s.a; const bad = fin && !run.ex && v !== s.a; return `<div class="card"><b>${s.k}.</b> ${inl(s.x)}<div class="row">${[[true, 'Đúng'], [false, 'Sai']].map(([a, t]) => `<button class="opt ${v === a ? 'sel' : ''}" style="width:auto" data-act="tf" data-k="${s.k}" data-v="${a}" aria-pressed="${v===a}" aria-label="Ý ${s.k}: ${t}" ${fin && !run.ex ? 'disabled' : ''}>${t}</button>`).join('')}</div>${fin && !run.ex ? `<div class="fb ${ok ? 'ok' : 'no'}">${ok ? 'Đúng' : 'Sai'} – đáp án: <b>${s.a ? 'Đúng' : 'Sai'}</b>. ${inl(s.e || '')}</div>` : ''}</div>`; }).join('');
     if (fin && !run.ex) b += `<p class="mut">Điểm câu này: ${r.pt}/1</p>`;
     else b += `<button class="btn pri" data-act="tfok" ${run.ex ? 'hidden' : ''}>Chấm câu này</button>`;
   } else {
     const a = S.ans[q.id] || {};
     b = `<p class="mut">${esc(q.kind)} (${esc(q.ref)})</p><textarea id="ta" aria-label="Câu trả lời của em" placeholder="Viết câu trả lời của em…">${esc(a.tx || '')}</textarea>
-<div class="row"><button class="btn" data-act="hint">${r.hint ? 'Ẩn đáp án tham khảo' : 'Xem đáp án tham khảo'}</button></div>
-${r.hint ? `<div class="fb">${q.hint ? '<p>' + inl(q.hint) + '</p>' : ''}${q.pts.length ? '<p><b>Tự đối chiếu:</b></p>' + q.pts.map((p, j) => `<label class="chk"><input type="checkbox"> ${inl(p)}</label>`).join('') : ''}${q.nt ? `<p class="mut">${inl(q.nt)} Hãy tự thực hiện rồi đánh dấu hoàn thành.</p>` : ''}</div><div class="row"><button class="btn pri" data-act="self" data-v="1">Em đã làm được</button><button class="btn" data-act="self" data-v="0">Cần xem lại bài</button></div>` : ''}
+<div class="row"><button class="btn" data-act="hint" aria-expanded="${!!r.hint}">${r.hint ? 'Ẩn đáp án tham khảo' : 'Xem đáp án tham khảo'}</button></div>
+${r.hint ? `<div class="fb" role="region" aria-label="Đáp án tham khảo và tiêu chí tự đối chiếu">${q.hint ? '<p>' + inl(q.hint) + '</p>' : ''}${q.pts.length ? '<p><b>Tự đối chiếu:</b></p>' + q.pts.map((p, j) => `<label class="chk"><input type="checkbox" data-act="criterion" data-j="${j}" ${r.checks?.[j] ? 'checked' : ''}> ${inl(p)}</label>`).join('') : ''}${q.nt ? `<p class="mut">${inl(q.nt)} Hãy tự thực hiện rồi đánh dấu hoàn thành.</p>` : ''}</div><div class="row"><button class="btn pri" data-act="self" data-v="1">Em đã làm được</button><button class="btn" data-act="self" data-v="0">Cần xem lại bài</button></div>` : ''}
 ${fin ? `<p class="mut">Đã ghi nhận: ${r.self ? 'đã làm được' : 'cần xem lại'}. ${q.type === 'short' ? 'Câu trả lời ngắn tự đánh giá, không tính điểm tự động.' : 'Câu tự luận không tính vào điểm số.'}</p>` : ''}`;
   }
   const last = run.i === n - 1;
   app.innerHTML = `<p class="mut">${esc(run.title)} · ${run.ex ? 'Kiểm tra' : 'Luyện tập'} · ${esc(q.type === 'essay' || q.type === 'short' ? q.kind : q.type === 'mcq' ? 'Trắc nghiệm' : 'Đúng/Sai')} · ${lnk(q.lesson)}</p>${prog(Math.round(run.i / n * 100))}
-<h2>Câu ${run.i + 1}/${n}</h2><div class="card" data-question-id="${esc(q.id)}"><p><b>${inl(q.q)}</b></p>${b}${q.st === 'review' ? `<p class="mut">Lưu ý: ${esc(q.nt)}</p>` : ''}</div>
+<h1 class="quiz-heading" tabindex="-1">Câu ${run.i + 1}/${n}</h1><div class="card" data-question-id="${esc(q.id)}"><p><b>${inl(q.q)}</b></p>${b}${q.st === 'review' ? `<p class="mut">Lưu ý: ${esc(q.nt)}</p>` : ''}</div>
 <div class="row"><button class="btn" data-act="prev" ${run.i ? '' : 'disabled'}>← Câu trước</button>${last ? `<button class="btn pri" data-act="end">${run.ex ? 'Nộp bài' : 'Xem kết quả'}</button>` : '<button class="btn pri" data-act="next">Câu sau →</button>'}</div>`;
   // app.innerHTML thay thế nút vừa được nhấn; khôi phục vị trí cuộn sau khi cập nhật DOM.
   window.scrollTo(0, scrollTop);
+  if(oldAct){
+    const same=[...app.querySelectorAll('[data-act]')].find(x=>x.dataset.act===oldAct&&x.dataset.k===oldKey&&x.dataset.v===oldValue&&!x.disabled);
+    const feedback=app.querySelector('.fb[tabindex]');
+    const target=['pick','tf','hint','self','tfok'].includes(oldAct)?(same||feedback||app.querySelector('[data-act=next],[data-act=end]')):app.querySelector('.quiz-heading');
+    target?.focus({preventScroll:!keyboardFocus});
+  }
 }
 function finish() {
   const g = run.list.filter(gradable);
@@ -332,6 +339,7 @@ document.addEventListener('click', e => {
 document.addEventListener('change', e => {
   const t = e.target;
   if (t.dataset.act === 'sec') { const l = mk(location.hash.split('/')[2]); l.s[+t.dataset.j] = t.checked ? 1 : 0; if (l.s.some(x => !x)) l.d = 0; l.o = Date.now(); l.changed = 1; save(); const p = $('.bar i'); p && (p.style.width = pct(location.hash.split('/')[2]) + '%'); }
+  else if (t.dataset.act === 'criterion' && run && cur()) { const r=rr(); r.checks=r.checks||{}; r.checks[t.dataset.j]=t.checked; }
   else if (t.id === 'sf') lessonList();
   else if (t.id === 'rm') { rv.mode = t.value; rv.p = ''; app.innerHTML = review(); reviewBtns(); }
   else if (t.id === 'rpv') { rv.p = t.value; reviewBtns(); }

@@ -7,3 +7,7 @@
 5. Mở rộng lab gắn bài, mô phỏng, ma trận đủ metadata và duyệt đề, cá nhân hóa; verify đề tốt nghiệp/đáp án và đánh giá mức độ chính thức.
 6. Đo WCAG, Lighthouse, đa trình duyệt và thiết bị thật; kiểm thử PWA HTTPS và đồng bộ khi nối lại mạng; backup/rollback.
 7. Nghiệm thu với tổ chuyên môn, thí điểm có số liệu thật; phát hành chỉ sau phê duyệt và kiểm tra đúng commit. Không tự khai 100 điểm.
+
+## G6 cập nhật
+- 197 checklist, 28 bài và 1.375 nhãn đã có ứng viên với căn cứ. Dùng G6_DRAFT_ASSESSMENT.tsv để thẩm định chuyên môn theo ưu tiên (222 trước, 422 sau); kiểm tra lại từng phương án nhiễu, mức độ và PPCT, biên bản theo quy trình hiện có.
+- Xem kết quả g6-quality trong Actions, xử lý các vấn đề axe/hiệu năng/bảo mật thực tế; xác nhận độc lập WCAG, Lighthouse, thiết bị thật và hosted staging. Không chữa lỗi bằng bỏ test hoặc tự cấp điểm.

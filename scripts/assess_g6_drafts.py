@@ -33,6 +33,10 @@ def assess():
     for q in bank.values():buckets[q['lesson']].append(q)
     fixed={
       'DRAFT-T12-B01-MC-F002':'Làm rõ mốc hội thảo năm 1956, không đồng nhất thời điểm đề xuất thuật ngữ.',
+      'DRAFT-T12-B03-MC-F015':'Nêu đủ cổng cho máy và đường nối mạng; không bắt buộc cổng uplink chuyên dụng.',
+      'DRAFT-T12-B04-MC-F010':'Thêm giả thiết cùng giao diện, MAC cố định; không bỏ qua MAC ngẫu nhiên.',
+      'DRAFT-T12-B13-MC-F004':'Phân biệt khối khai báo và nội dung trong dấu ngoặc nhọn.',
+      'DRAFT-T12-B22-MC-F010':'Giới hạn giả thiết thiết bị chỉ hỗ trợ Internet qua Wi-Fi.',
       'DRAFT-T12-B01-TF-001':'Làm rõ nhận dạng tiếng nói và vai trò NLP.',
       'DRAFT-T12-B06-SA-001':'Yêu cầu ví dụ trong đề đã khớp với đáp án.',
       'DRAFT-T12-B11-SA-001':'Xác định nội dung ảnh để mô tả alt có căn cứ.',
@@ -68,13 +72,13 @@ def assess():
             if level=='VDC':
                 flags.append('VDC_DEMAND_VERIFY')
                 note.append('Rà độ khó thực: nhiều tình huống chọn phương án tốt nhất/đọc mã nhiều điều kiện vẫn có thể chỉ là VD, không giữ VDC vì chỉ tiêu.')
-            if re.search(r'Google Sites|Google Forms|Microsoft|Windows|phiên bản|hiện nay|mới nhất|năm \d{4}',q['q']+' '+answer,re.I):
+            if re.search(r'Google Sites|Google Forms|Microsoft|Windows|phiên bản|hiện nay|mới nhất|năm \d{4}',q['q']+' '+answer,re.I) or (int(lid[-2:])>=24 and re.search(r'\b(tính năng|lệnh|thao tác|chọn|nút|công cụ|bảng chọn|mục|tùy chọn)\b',q['q'],re.I)):
                 flags.append('VERSION_OR_DATE_VERIFY')
             if re.search(r'\b(không|sai|ngoại trừ|chưa)\b',q['q'],re.I):flags.append('NEGATION_READ')
             if re.search(r'<[a-zA-Z!/]|\{[^}]+\}|\b(px|rem|href|src|IP|DNS|VGA|HDMI)\b',q['q']+' '+answer):
                 flags.append('TECHNICAL_EXECUTION_VERIFY')
             if re.search(r'\b(mật khẩu|riêng tư|bảo mật|cá nhân|ẩn danh|quyền truy cập)\b',q['q']+' '+answer,re.I):flags.append('PRIVACY_SECURITY_REVIEW')
-            note.append('Kiểm tra một đáp án đúng duy nhất, nhiễu hợp lí, giải thích và mức '+level+' theo yêu cầu cần đạt.')
+            note.append('Đã đọc biên tập thân câu + phương án được chọn; cần GV kiểm tra một đáp án đúng duy nhất, nhiễu hợp lí, giải thích và mức '+level+' theo yêu cầu cần đạt.')
             receipt=digest_mc(q)
         elif kind=='tf':
             level='pending-per-statement'
@@ -99,7 +103,7 @@ def assess():
         flags_count.update(flags)
         rows.append((ident,lid,kind,level,str(q['version']),receipt,status,','.join(flags) or '-', '; '.join(note)))
     counts=Counter(q['type'] for q in bank.values())
-    summary={'schema':1,'status':'EDITOR_TRIAGE_ONLY_NOT_APPROVAL','count':len(rows),'by_type':dict(counts),'mc_levels_proposed':dict(levels),'priority':dict(statuses),'flags':dict(flags_count),'human_approved':0,'review_required':len(rows),'revised':len(fixed),'notice':'Các cờ là heuristic, không chứng minh đáp án đúng/sai. Đã đọc biên tập 84 câu không MCQ và 56 VDC; toàn bộ 644 câu kiểm tra kỹ thuật, 6 chỉnh sửa đề xuất; yêu cầu giáo viên thẩm định PPCT, đáp án, thang điểm/mức độ trước phát hành. Không phải receipt.'}
+    summary={'schema':1,'status':'EDITOR_TRIAGE_ONLY_NOT_APPROVAL','count':len(rows),'by_type':dict(counts),'mc_levels_proposed':dict(levels),'priority':dict(statuses),'flags':dict(flags_count),'human_approved':0,'review_required':len(rows),'revised':len(fixed),'notice':'Các cờ là heuristic, không chứng minh đáp án đúng/sai. Đã đọc biên tập thân câu và đáp án được chọn của 560 MCQ, 112 ý thuộc 28 câu Đ/S và 56 câu tự luận/gợi ý; toàn bộ 644 câu kiểm tra kỹ thuật, 10 chỉnh sửa đề xuất; yêu cầu giáo viên thẩm định PPCT, đáp án, thang điểm/mức độ trước phát hành. Không phải receipt.'}
     tsv='id\tlesson\ttype\tlevel\tversion\treceipt_digest\tpriority\tflags\teditorial_note\n'+'\n'.join('\t'.join(r) for r in rows)+'\n'
     return tsv,json.dumps(summary,ensure_ascii=False,indent=2,sort_keys=True)+'\n'
 def main():

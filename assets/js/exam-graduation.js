@@ -3,12 +3,12 @@
 'use strict';
 const $=id=>document.getElementById(id),Core=window.GraduationCore;
 const HISTORY='tin12.graduation.examHistory.v1',ACTIVE='tin12.graduation.active.v2';
-const state={manifest:{files:{},papers:{}},bank:[],papers:new Map(),current:null,answers:{},flags:{},submitted:false,starting:false,timer:null,deadline:0,session:null};
+const state={manifest:{files:{},papers:{}},bank:[],bankReady:false,papers:new Map(),current:null,answers:{},flags:{},submitted:false,starting:false,timer:null,deadline:0,session:null};
 const hide=(el,yes)=>el.classList.toggle('exam-hidden',!!yes);
 function node(tag,text,cls){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el;}
 function readLocal(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback;}catch{return fallback;}}
 function writeLocal(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true;}catch{return false;}}
-function tab(which){for(const t of ['view','test']){$('tab-'+t).setAttribute('aria-selected',String(t===which));hide($('panel-'+t),t!==which);}}
+function tab(which){for(const t of ['view','test']){$('tab-'+t).setAttribute('aria-selected',String(t===which));hide($('panel-'+t),t!==which);}if(which==='test')void ensureBank();}
 $('tab-view').onclick=()=>tab('view');$('tab-test').onclick=()=>tab('test');
 function renderFiles(){
  const year=$('exam-year').value,term=$('exam-filter').value.trim();$('exam-list').replaceChildren();let ready=0,shown=0;
@@ -31,6 +31,7 @@ function filterState(){
 }
 function selectedRows(){return Core.eligible(state.bank,$('test-year').value,$('test-track').value);}
 function status(){
+ if(!state.bankReady){$('test-start').disabled=true;return;}
  const rows=Core.unique(selectedRows()),mcq=rows.filter(q=>q.type==='mcq').length,common=rows.filter(q=>q.type==='tf'&&q.track==='common').length,specific=rows.filter(q=>q.type==='tf'&&q.track===$('test-track').value).length;
  const original=$('test-mode').value==='original',paperReady=!!state.manifest.papers[$('test-year').value]?.[$('test-code').value];
  const ready=original?paperReady:mcq>=24&&common>=2&&specific>=2;
@@ -76,7 +77,7 @@ function tick(){
  if(!remaining)submit(true);
 }
 async function start(){
- if(state.starting||(state.current&&!state.submitted))return;
+ if(!state.bankReady||state.starting||(state.current&&!state.submitted))return;
  state.starting=true;lockFilters(true);$('test-start').disabled=true;$('test-retry').disabled=true;
  try{
  let paper;
@@ -129,11 +130,34 @@ function restore(){
 }
 $('test-form').onsubmit=e=>e.preventDefault();$('test-start').onclick=start;$('test-retry').onclick=start;$('test-submit').onclick=()=>submit(false);
 async function json(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json();}
-(async()=>{try{
- const [manifest,bank,audit]=await Promise.all([json('data/exams/manifest.json'),json('data/exams/questions.json'),json('data/exams/source-audit.json')]);state.manifest=manifest;
- const hashes=new Map(audit.exams.map(e=>[e.path,e.sha256]));state.bank=(bank.questions||[]).filter(q=>Core.valid(q)&&hashes.get(q.source_pdf)===q.source_sha256);
- const count=Object.values(manifest.papers||{}).reduce((n,items)=>n+Object.keys(items).length,0);$('digitization-status').textContent='Đã mở '+count+'/96 mã đề đã xác minh · '+state.bank.length+' lượt câu hỏi.' + (count < 96 ? ' Các mã còn lại có thể xem ở mục Xem đề gốc.' : '');
- renderFiles();filterState();renderHistory();restore();
- }catch(e){$('bank-status').textContent='Không tải được dữ liệu xác minh. Chưa thể mở thi tự động.';$('digitization-status').textContent='Dữ liệu chưa tải được. Vui lòng kiểm tra kết nối.';console.error(e);}
-})();
+// PDF browsing needs only the small manifest. Load the verified scoring bank on
+// demand, or immediately if a saved timed attempt must be restored.
+let manifestLoading=null,bankLoading=null;
+function ensureManifest(){
+ if(manifestLoading)return manifestLoading;
+ manifestLoading=json('data/exams/manifest.json').then(manifest=>{
+  state.manifest=manifest;renderFiles();filterState();return manifest;
+ }).catch(e=>{manifestLoading=null;$('exam-count').textContent='Không tải được danh mục đề. Vui lòng tải lại trang.';throw e;});
+ return manifestLoading;
+}
+async function ensureBank(){
+ if(state.bankReady)return true;
+ if(bankLoading)return bankLoading;
+ $('digitization-status').textContent='Đang tải ngân hàng đã xác minh…';$('bank-status').textContent='Đang tải dữ liệu chấm điểm…';$('test-start').disabled=true;
+ bankLoading=(async()=>{try{
+  const [manifest,bank,audit]=await Promise.all([ensureManifest(),json('data/exams/questions.json'),json('data/exams/source-audit.json')]);
+  const hashes=new Map(audit.exams.map(e=>[e.path,e.sha256]));
+  state.bank=(bank.questions||[]).filter(q=>Core.valid(q)&&hashes.get(q.source_pdf)===q.source_sha256);
+  const count=Object.values(manifest.papers||{}).reduce((n,items)=>n+Object.keys(items).length,0);
+  state.bankReady=true;
+  $('digitization-status').textContent='Đã mở '+count+'/96 mã đề đã xác minh · '+state.bank.length+' lượt câu hỏi.'+(count<96?' Các mã còn lại có thể xem ở mục Xem đề gốc.':'');
+  filterState();renderHistory();restore();return true;
+ }catch(e){state.bankReady=false;$('test-start').disabled=true;$('bank-status').textContent='Không tải được dữ liệu xác minh. Chưa thể mở thi tự động.';$('digitization-status').textContent='Dữ liệu chưa tải được. Kiểm tra kết nối, chọn lại Thi thử để thử lại.';console.error(e);return false;}
+ finally{bankLoading=null;}
+ })();
+ return bankLoading;
+}
+ensureManifest().catch(()=>{});
+const saved=readLocal(ACTIVE,null);
+if(saved&&Array.isArray(saved.ids)&&saved.ids.length===28)tab('test');
 })();

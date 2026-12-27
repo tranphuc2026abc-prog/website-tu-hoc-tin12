@@ -11,3 +11,9 @@ Ngày 26/12/2026.
 - BLOCKED: môi trường staging Supabase và bộ dữ liệu/tài khoản giả lập, không deploy migration/Edge sản xuất; nguồn CS 11–12 chưa cung cấp.
 - Chưa có phép merge/release production; không làm giả minh chứng ứng dụng thực tế hoặc kết quả thí điểm.
 - Xem QUALITY_SCORECARD.md, NEXT_ACTIONS.md, ISSUE_REGISTER.md, docs/audit.
+
+## G6 — 27/12/2026
+- G5 head 61776cbacf72ce8485a077e87ca39bc67628ff35 đạt 3/3 CI. G6 triển khai trên PR #88, main không đổi.
+- VERIFIED dữ liệu: 197/197 checklist mới, tổng 232/232 câu ngắn/tự luận khối 10; 28/28 bài biên tập, 34/34 bài có 167 thuật ngữ; 1.375/1.375 nhãn (1.329 nguồn, 46 đề xuất). Tất cả chờ GV thẩm định.
+- VERIFIED rà soát sơ bộ: 644 hồ sơ từng câu, sửa 10 ứng viên, 222 ưu tiên và 422 thông thường; chưa có receipt duyệt của giáo viên, giữ cách ly.
+- IN_PROGRESS cổng bảo mật/hiệu năng/tiếp cận trên artifact; không tự tuyên bố 100/100. Xem docs/audit/G6_RELEASE_QUALITY.md và CI của head hiện tại.

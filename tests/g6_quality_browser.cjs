@@ -28,7 +28,7 @@ const tests=[
   ['lab','lab.html','main h1',1500000,25],
   ['graduation','de-thi-tot-nghiep.html','main h1',5000000,45]
 ];
-const gatedRules=new Set(['button-name','label','html-has-lang','document-title','image-alt','frame-title','link-name','aria-valid-attr-value','aria-required-attr','aria-progressbar-name']);
+const gatedRules=new Set(['button-name','label','html-has-lang','document-title','image-alt','frame-title','link-name','aria-valid-attr-value','aria-required-attr','aria-progressbar-name','scrollable-region-focusable']);
 const result={scope:'local Chromium lab/staged artifact; not field Core Web Vitals, Lighthouse, or WCAG certification',axe:axe.version,budgets:{renderReadyMs:20000,bytes:'per route, decoded body plus main document',requests:'per route'},pages:[],failures:[],security:[]};
 const check=(cond,message)=>{if(!cond)result.failures.push(message);};
 (async()=>{
@@ -47,6 +47,7 @@ const check=(cond,message)=>{if(!cond)result.failures.push(message);};
         await p.waitForSelector(selector,{timeout:20000,state:'visible'});
         if(name==='matrix')await p.waitForFunction(()=>!document.getElementById('addRow').disabled,{timeout:20000});
         const readyMs=Date.now()-start;
+        await p.waitForLoadState('networkidle',{timeout:20000});
         const metrics=await p.evaluate(()=>{
           const nav=performance.getEntriesByType('navigation')[0],resources=performance.getEntriesByType('resource');
           return {bytes:(nav?.decodedBodySize||0)+resources.reduce((a,x)=>a+x.decodedBodySize,0),requests:1+resources.length,domContentLoadedMs:Math.round(nav?.domContentLoadedEventEnd||0),hOverflow:Math.max(0,document.documentElement.scrollWidth-innerWidth)};
@@ -69,7 +70,30 @@ const check=(cond,message)=>{if(!cond)result.failures.push(message);};
         }
         check(external.length===0,name+' unsolicited external origin');
         check(errors.length===0,name+' page errors: '+errors.slice(0,2).join('; '));
+        if(name==='graduation'){
+          const fetched=await p.evaluate(()=>performance.getEntriesByType('resource').map(r=>r.name));
+          check(!fetched.some(u=>/data\/exams\/(questions|source-audit)\.json/.test(u)), 'graduation PDF browser does not eagerly load scoring data');
+        }
         result.pages.push({name,readyMs,...metrics,byteLimit,requestLimit,externalOrigins:[...new Set(external)],violations,incomplete:audit.incomplete.map(v=>({id:v.id,count:v.nodes.length}))});
+        if(name==='practice'){
+          // Grade 10 B01 has G6 rubric questions. Verify keyboard focus and retained checks.
+          for(const ty of ['mcq','tf'])await p.locator('.ty[value='+ty+']').uncheck();
+          await p.locator('[data-act=start]').focus();
+          await p.keyboard.press('Enter');
+          await p.waitForSelector('textarea');
+          check(await p.locator('.quiz-heading').evaluate(x=>document.activeElement===x),'practice heading receives focus');
+          await p.locator('[data-act=hint]').focus();
+          await p.keyboard.press('Enter');
+          const criterion=p.locator('[data-act=criterion]').first();
+          await criterion.check();
+          await p.locator('[data-act=hint]').click();
+          await p.locator('[data-act=hint]').click();
+          check(await criterion.isChecked(),'self-check retained after hide/show');
+          const active=await p.evaluate(async()=>await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}}));
+          const violations=active.violations.map(v=>({id:v.id,impact:v.impact,count:v.nodes.length,targets:v.nodes.slice(0,5).map(n=>n.target)}));
+          result.pages[result.pages.length-1].activePracticeViolations=violations;
+          for(const v of violations)if(gatedRules.has(v.id))result.failures.push('active practice '+v.id+' ('+v.count+')');
+        }
         if(name==='lesson12'){
           await p.goto(origin+'/course.html?grade=12#/%E0%A4%A');
           await p.waitForSelector('h1:has-text("Không tìm thấy trang")');
