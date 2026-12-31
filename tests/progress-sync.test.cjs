@@ -109,3 +109,26 @@ test('backup history uses safe interpolation and grade validation',()=>{
  assert.match(js,/Number\(j\.grade \|\| 12\) !== \(C\.grade \|\| 12\)/);
  assert.match(js,/if\(!L\(S\.last\)\)S\.last=null/);
 });
+
+test('authenticated API rejects an old-account response if account changes while body is read', async () => {
+  const c=context(12,'alice'),a=expose(c,'supabase-cloud.js',['api']);
+  // fetch() resolves when headers are available, before the body has finished.
+  // Simulate sign-out/account switch in another tab during that second await.
+  let reads=0;
+  c.fetch=async()=>({
+    status:200,ok:true,
+    text:async()=>{
+      reads++;
+      c.localStorage.setItem('tin12.supabase.session',JSON.stringify({user:{id:'bob'},access_token:'mock-bob'}));
+      return JSON.stringify([{display_name:'old account fixture'}]);
+    }
+  });
+  await assert.rejects(a.api('/rest/v1/profiles?select=display_name'),/Tài khoản đã thay đổi/);
+  assert.equal(reads,1);
+});
+
+test('authenticated API still returns a complete response when account remains the same', async () => {
+  const c=context(12,'alice'),a=expose(c,'supabase-cloud.js',['api']);
+  c.fetch=async()=>({status:200,ok:true,text:async()=>JSON.stringify([{display_name:'fixture'}])});
+  assert.deepEqual(plain(await a.api('/rest/v1/profiles?select=display_name')),[{display_name:'fixture'}]);
+});

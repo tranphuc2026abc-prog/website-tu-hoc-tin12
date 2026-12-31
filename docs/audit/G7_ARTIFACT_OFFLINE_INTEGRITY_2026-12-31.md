@@ -18,3 +18,11 @@ Phạm vi: PR #88, không merge, không deploy; không sử dụng tài khoản/
 ## Còn thiếu
 
 Quét raw byte không thay thế kiểm tra nội dung nén/mã hóa của PDF/ảnh, lịch sử Git, dependency audit hoặc kiểm định bảo mật độc lập. Không tuyên bố bảo vệ trước mọi script cùng origin có quyền sửa cả manifest/cache. Chưa nghiệm thu thiết bị thật, HTTPS hosted staging, phân quyền/Edge hosted, duyệt chuyên môn hoặc rollback phát hành. 644 câu nháp vẫn cách ly, không tạo receipt phê duyệt giả.
+
+## CI xác minh trên head G7
+
+Head `1253fc716be9e6ce22f10c97d374eae0dec42a66` (PR #88): **3/3 workflow completed/success**:
+- [Question bank E2E](https://github.com/tranphuc2026abc-prog/website-tu-hoc-tin12/actions/runs/52882366683)
+- [Supabase isolated integration](https://github.com/tranphuc2026abc-prog/website-tu-hoc-tin12/actions/runs/52882366688)
+- [Validate and deploy](https://github.com/tranphuc2026abc-prog/website-tu-hoc-tin12/actions/runs/52882366669): các bước validate, E2E offline trên artifact, G6 security/browser đều thành công; artifact `g6-quality` ID 18295866157, `github-pages` ID 18296030913. Chưa đọc nội dung ZIP riêng trong connector; xác nhận kết luận và từng bước từ Actions API, không tự suy ra số byte đã quét.
+- PR vẫn draft, không merge. Điểm 66/100 giữ nguyên theo rubric, G7 đã có minh chứng CI mới; đây là cải thiện thực tế trong nhóm đã được tính điểm.

@@ -43,3 +43,9 @@ G6 ứng viên **66/100 nếu toàn bộ cổng CI mới đạt**: nhóm 1 tăng
 ## G7 — 31/12/2026: an toàn artifact và gói ngoại tuyến
 
 Xác minh điểm sàn G6 **66/100** trên head 004476e7d26ad051fac363d95678ea65f24a4fff (3/3 workflow SUCCESS, deploy skipped); đây là điểm ứng viên nội bộ, không phải chứng nhận website sản xuất. G7 có 2 nhóm khắc phục và ca tái hiện đỏ/xanh: scanner 13/13, offline core 8/8 tại workspace; E2E Service Worker mới chờ CI. Xem [G7_ARTIFACT_OFFLINE_INTEGRITY_2026-12-31](audit/G7_ARTIFACT_OFFLINE_INTEGRITY_2026-12-31.md). Không tăng điểm nhóm bảo mật/offline chỉ vì gia cố mã; phần hosted staging/thiết bị thật và nghiệm thu khác vẫn thiếu. Không hạ tiêu chí hoặc phê duyệt 644 câu nháp.
+
+G7 đã xác nhận CI thành công ở `1253fc716be9e6ce22f10c97d374eae0dec42a66`: runs 52882366669, 52882366683, 52882366688. Artifact security, offline E2E thật và các kiểm thử cũ đều PASS; giữ 66 điểm sàn.
+
+## G8 — 31/12/2026
+
+Bổ sung ca hồi quy API khi tài khoản đổi giữa header/body (mã cũ fail, mã sửa 11/11 unit progress PASS). Mở rộng cổng Pages thêm Firefox/WebKit × viewport 390/1280 × 10 route = 40 ca. **67/100 chỉ khi 40/40 ca và cả 3 workflow head G8 thành công**: nhóm 9 UI/tốc độ 4→5/7 nhờ đa engine/viewport; chưa công nhận Lighthouse, WCAG độc lập, thiết bị thật. Chưa phê duyệt nội dung, hosted staging, quyền, triển khai. Xem [G8_CROSS_BROWSER_AND_AUTH_2026-12-31](audit/G8_CROSS_BROWSER_AND_AUTH_2026-12-31.md).

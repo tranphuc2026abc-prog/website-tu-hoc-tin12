@@ -33,9 +33,13 @@ async function api(path, options = {}, retry = true) {
       session=refreshed;localStorage.setItem(SESSION,JSON.stringify(session));
     })().finally(()=>{refreshRequest=null;});
     await refreshRequest;
+    requireSameAccount(uid);
     return api(path,options,false);
   }
   const body = await res.text();
+  // A fetch resolves at response headers, not at completion of the body.
+  // A sign-out/switch in another tab during body transfer must discard the old response.
+  if(uid)requireSameAccount(uid);
   let data = null; try { data = body ? JSON.parse(body) : null; } catch (_) { data = body; }
   if (!res.ok) throw new Error((data && (data.msg || data.message || data.error_description || data.error)) || ('Supabase HTTP ' + res.status));
   return data;
