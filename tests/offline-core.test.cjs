@@ -126,3 +126,34 @@ test('warning for a missing cached file and grade isolation on removal', async (
   assert.equal(await f.store.fallback(classify(request('course.html?grade=12'), scope)), null);
   assert.ok(await f.store.fallback(classify(request('course.html?grade=10'), scope)));
 });
+
+test('corrupted cached bytes are not served and pack readiness is revoked', async () => {
+  const f = fixture(); f.make('12');
+  await f.store.save('12');
+  const marker = await f.store.marker('12');
+  const cache = await f.cacheStorage.open(marker.cacheName);
+  const file = 'data/lessons/ICT12_B01.js';
+  const body = f.bodies.get(file);
+  // Keep the exact byte length: length-only validation cannot catch this.
+  await cache.put(request(file), new Response('X' + body.slice(1)));
+  assert.equal((await f.store.status())[0].ready, false);
+  assert.equal(await f.store.fallback(classify(request(file+'?v=v1'), scope)), null);
+  await f.store.save('12');
+  assert.equal((await f.store.status())[0].ready, true);
+  assert.equal(await (await f.store.fallback(classify(request(file+'?v=v1'), scope))).text(), body);
+});
+
+test('missing shared resource in selected grade cannot mix snapshots from another grade', async () => {
+  const f = fixture(); f.make('12','old');
+  await f.store.save('12');
+  f.make('10','new');
+  await f.store.save('10');
+  const path = 'assets/js/app.js';
+  const marker = await f.store.marker('12');
+  await (await f.cacheStorage.open(marker.cacheName)).delete(request(path));
+  const route = classify(request(path+'?v=v1'),scope);
+  assert.equal(await f.store.fallback(route,'12'),null);
+  assert.equal(await (await f.store.fallback(route,'10')).text(),path+':new');
+  // The grade chooser still works even when opened from an incomplete pack.
+  assert.ok(await f.store.fallback(classify(request('index.html'),scope),'12'));
+});

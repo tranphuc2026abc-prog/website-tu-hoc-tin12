@@ -77,6 +77,26 @@ const good = msg => console.log('PASS: '+msg);
     good('unsaved grade rejected instead of serving incorrect grade');
     await offline.goto(base + 'index.html');
     await offline.waitForFunction(()=>document.querySelector('#pks-offline-packs')?.textContent.includes('Khối 12 — Đã lưu đủ'));
+    // Corrupt one cached grade-12 lesson without changing its byte length.
+    // The actual Service Worker must reject it and the UI must revoke readiness.
+    const damaged = 'data/lessons/ICT12_B13.js';
+    await offline.evaluate(async ({base, damaged}) => {
+      const name = (await caches.keys()).find(n => n.includes(':grade-12:'));
+      if (!name) throw Error('grade 12 cache missing');
+      const cache = await caches.open(name);
+      const url = base + damaged;
+      const response = await cache.match(url);
+      const bytes = new Uint8Array(await response.arrayBuffer());
+      bytes[0] ^= 1;
+      await cache.put(url, new Response(bytes, {headers:response.headers}));
+    }, {base,damaged});
+    const rejected = await offline.evaluate(async url => (await fetch(url)).status,
+      base+damaged+'?v='+manifest.packs['12'].dataVersion);
+    assert.equal(rejected,503,'corrupted offline bytes must not be served');
+    await offline.evaluate(()=>window.dispatchEvent(new Event('offline')));
+    await offline.waitForFunction(()=>document.querySelector('#pks-offline-packs')?.textContent.includes('Khối 12 — Gói thiếu hoặc sai dữ liệu'));
+    assert.match(await offline.textContent('#pks-offline-packs'), /Khối 10 — Đã lưu đủ/);
+    good('corrupted cached file rejected by real worker; only damaged pack loses readiness');
     await offline.selectOption('#pks-offline-grade','12');
     offline.once('dialog', d=>d.accept());
     await offline.click('#pks-offline-clear');

@@ -1,6 +1,6 @@
 /* PKS-DL public offline packs. Registration/storage is initiated by the user. */
 'use strict';
-importScripts('assets/js/offline-core.js?v=20261226-pks-dl-phase3');
+importScripts('assets/js/offline-core.js?v=20261231-pks-dl-offline-integrity');
 const core = self.PKSOfflineCore;
 const scope = self.registration.scope;
 const store = new core.Store({ scope, cacheStorage: caches, fetcher: request => fetch(request) });

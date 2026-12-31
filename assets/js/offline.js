@@ -48,7 +48,7 @@
     list.replaceChildren();
     for (const p of packs) {
       const item = document.createElement('li');
-      item.textContent = 'Khối ' + p.grade + ' — ' + (p.ready ? 'Đã lưu đủ' : 'Gói thiếu tệp, cần lưu lại') + ', ' + bytes(p.bytes) + ', ' + new Date(p.savedAt).toLocaleString('vi-VN') + '.';
+      item.textContent = 'Khối ' + p.grade + ' — ' + (p.ready ? 'Đã lưu đủ' : 'Gói thiếu hoặc sai dữ liệu, cần lưu lại') + ', ' + bytes(p.bytes) + ', ' + new Date(p.savedAt).toLocaleString('vi-VN') + '.';
       if (p.ready) {
         const link = document.createElement('a');
         link.href = 'course.html?grade=' + p.grade;

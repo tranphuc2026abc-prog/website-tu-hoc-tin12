@@ -132,6 +132,18 @@
       } catch (_) { return null; }
     }
 
+    async verifiedResponse(cache, file) {
+      // CacheStorage is mutable and may be partially evicted after a successful save.
+      // Never serve an offline response whose bytes no longer match its own snapshot.
+      try {
+        const response = await cache.match(this.req(file.path));
+        if (!response || !response.ok) return null;
+        const body = await response.clone().arrayBuffer();
+        if (body.byteLength !== file.bytes || await this.digest(body) !== file.sha256) return null;
+        return response;
+      } catch (_) { return null; }
+    }
+
     async status() {
       const list = [];
       for (const grade of GRADES) {
@@ -140,8 +152,16 @@
         let ready = false;
         if (await this.caches.has(marker.cacheName)) {
           const cache = await this.caches.open(marker.cacheName);
-          const keys = new Set((await cache.keys()).map(r => r.url));
-          ready = marker.pack.files.every(f => keys.has(this.url(f.path)));
+          ready = true;
+          // Four bounded lanes avoid opening the whole pack in memory at once.
+          let next = 0;
+          const lane = async () => {
+            while (ready && next < marker.pack.files.length) {
+              const file = marker.pack.files[next++];
+              if (!await this.verifiedResponse(cache, file)) ready = false;
+            }
+          };
+          await Promise.all(Array.from({ length: Math.min(4, marker.pack.files.length) }, lane));
         }
         list.push({
           grade, ready, revision: marker.pack.revision,
@@ -264,20 +284,23 @@
 
     async fallback(route, preferredGrade) {
       if (!route) return null;
-      const grades = route.grade ? [route.grade] : GRADES;
+      // A course page must use shared assets from its own verified snapshot.
+      // The grade chooser (index.html) remains available from any intact pack.
+      const selected = route.grade || (route.path !== 'index.html' && GRADES.includes(preferredGrade) ? preferredGrade : null);
+      const grades = selected ? [selected] : GRADES;
       const candidates = [];
       for (const grade of grades) {
         const marker = await this.marker(grade);
         if (!marker) continue;
         const file = marker.pack.files.find(f => f.path === route.path);
         if (!file || (route.version !== null && !file.versions.includes(route.version))) continue;
-        if (await this.caches.has(marker.cacheName)) candidates.push({ grade, marker });
+        if (await this.caches.has(marker.cacheName)) candidates.push({ grade, marker, file });
       }
       // For scripts/styles on a course page, prefer that grade's own snapshot.
       candidates.sort((a,b) => Number(b.grade === preferredGrade) - Number(a.grade === preferredGrade) ||
         b.marker.savedAt - a.marker.savedAt);
-      for (const { marker } of candidates) {
-        const res = await (await this.caches.open(marker.cacheName)).match(this.req(route.path));
+      for (const { marker, file } of candidates) {
+        const res = await this.verifiedResponse(await this.caches.open(marker.cacheName), file);
         if (res) return res;
       }
       return null;
