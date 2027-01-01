@@ -16,3 +16,9 @@
 
 
 Cập nhật 01/01/2027: staging Free Healthy ref jqfutmmnajwhketdbkzo đã hoàn thành 5 migration, kiểm thử quyền SQL với dữ liệu giả và rollback PASS. Không khởi tạo lại, không dùng production; xem G10 audit. Tiếp theo xác minh Auth/JWT/PostgREST và Edge thực trên đúng staging (credential chỉ dùng qua môi trường bí mật tối thiểu, không đưa vào repo/chat); kiểm thử đa thiết bị. G9 đã đọc report CI gốc, sửa root cause và bổ sung test; kiểm tra CI head mới, chỉ tính điểm khi các ngưỡng giữ nguyên và đạt. Hồ sơ 644 câu nháp vẫn cần nghiệm thu giáo viên.
+
+## Cập nhật G11 — 01/01/2027
+1. R3 hosted (P0): workflow `Hosted Supabase staging acceptance` đã có trên PR #88. Cần chủ dự án lưu 2 secrets **của staging** vào environment `pks-hosted-staging`: `PKS_STAGING_ANON_KEY` (publishable/anon) và `PKS_STAGING_SERVICE_ROLE_KEY` (secret/service_role). Không gửi khóa qua chat, không dùng PAT. Khi thiếu, job `live` FAIL với thông báo NOT RUN.
+2. Edge `create-student-account` trên staging chưa deploy. Probe hosted báo rõ HTTP 404 nếu chưa có; phần Auth/REST/thu hồi vẫn chạy trước để có minh chứng riêng.
+3. Sau khi hosted PASS: mở rộng probe cho giao bài/nộp bài (cần cleanup tối thiểu quyền vì `lesson_assignments.teacher_id` không cascade), rate limit cấp/reset tài khoản, sync đa thiết bị.
+4. Giữ nguyên thứ tự P1–P4 ở trên; WCAG thủ công và thiết bị thật là điều kiện cho điểm cuối nhóm 9.

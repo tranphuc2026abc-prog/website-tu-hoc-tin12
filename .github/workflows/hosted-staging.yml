@@ -1,0 +1,66 @@
+name: Hosted Supabase staging acceptance
+# Live probe of the dedicated staging project jqfutmmnajwhketdbkzo only (never production).
+# Synthetic fixtures, exact cleanup, no secret or password in logs. A job that did not reach
+# the hosted probe FAILS; it is never reported as a pass.
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'supabase/**'
+      - 'tests/test_supabase_hosted*'
+      - '.github/workflows/hosted-staging.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pks-hosted-staging
+  cancel-in-progress: false
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Staging-only endpoint, key and cleanup guards
+        run: node --test tests/test_supabase_hosted_guard.mjs
+  live:
+    # Same repository, PR #88 branch only. Forks and other branches never receive staging secrets.
+    if: >-
+      github.repository == 'tranphuc2026abc-prog/website-tu-hoc-tin12' &&
+      ((github.event_name == 'pull_request' &&
+        github.event.pull_request.number == 88 &&
+        github.event.pull_request.head.repo.full_name == github.repository &&
+        github.head_ref == 'pks-dl/master-001-phase1-20261226') ||
+       (github.event_name == 'workflow_dispatch' &&
+        github.ref == 'refs/heads/pks-dl/master-001-phase1-20261226'))
+    needs: guard
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: pks-hosted-staging
+    steps:
+      - name: Require staging secrets in the protected environment
+        env:
+          PKS_STAGING_ANON_KEY: ${{ secrets.PKS_STAGING_ANON_KEY }}
+          PKS_STAGING_SERVICE_ROLE_KEY: ${{ secrets.PKS_STAGING_SERVICE_ROLE_KEY }}
+        run: |
+          if [ -z "$PKS_STAGING_ANON_KEY" ] || [ -z "$PKS_STAGING_SERVICE_ROLE_KEY" ]; then
+            echo "::error::NOT RUN: staging secrets PKS_STAGING_ANON_KEY / PKS_STAGING_SERVICE_ROLE_KEY are not set in environment pks-hosted-staging. Hosted gate R3 stays OPEN."
+            echo "### Hosted staging: NOT RUN (secrets missing) — gate R3 OPEN" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Actual hosted staging Auth, JWT, RLS, revocation and Edge (synthetic fixtures only)
+        env:
+          PKS_STAGING_ANON_KEY: ${{ secrets.PKS_STAGING_ANON_KEY }}
+          PKS_STAGING_SERVICE_ROLE_KEY: ${{ secrets.PKS_STAGING_SERVICE_ROLE_KEY }}
+        run: node tests/test_supabase_hosted.mjs

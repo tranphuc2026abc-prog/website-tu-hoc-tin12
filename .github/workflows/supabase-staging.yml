@@ -5,6 +5,7 @@ on:
     paths:
       - 'supabase/**'
       - 'tests/test_supabase_integration.mjs'
+      - 'tests/test_supabase_hosted*'
       - '.github/workflows/supabase-staging.yml'
   workflow_dispatch:
 permissions:
@@ -44,6 +45,10 @@ jobs:
           umask 077
           supabase status -o json > "$PKS_LOCAL_DIR/status.json"
           echo "PKS_SUPABASE_STATUS=$PKS_LOCAL_DIR/status.json" >> "$GITHUB_ENV"
+      - name: Rehearse the hosted staging probe on loopback (Edge not run, not hosted acceptance)
+        run: |
+          node --test tests/test_supabase_hosted_guard.mjs
+          node tests/test_supabase_hosted.mjs --rehearsal
       - name: Actual JWT, REST, role and assignment integration
         run: node tests/test_supabase_integration.mjs
       - name: Stop disposable Supabase services

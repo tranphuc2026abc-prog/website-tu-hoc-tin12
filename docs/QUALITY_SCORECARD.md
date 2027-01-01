@@ -58,3 +58,25 @@ G8 đã xác minh 40/40 headless Firefox/WebKit và 3/3 CI ở `17f4a8b6f85c1190
 
 
 G10 hosted staging đã khởi tạo riêng (9/9 bảng RLS, 119 mục curriculum, 16 policy); phát hiện thiếu quyền service_role khi auto grant tắt, sửa migration và kiểm thử SQL trên staging với dữ liệu giả lập rồi ROLLBACK, Auth users=0. Kiểm thử quyền dịch vụ trên Pages và Supabase cô lập đã PASS ở `93d01b9a91cb4d4e8f979e4ba5b9cc957120684c`. Chưa phải JWT/PostgREST/Edge hosted live; không cộng điểm chưa đủ cổng. G9 Actions thất bại mobile 3/4; phân tích report thực, sửa tải dữ liệu theo route và layout, thêm cổng regression. Xem [G9 remediation](audit/G9_LIGHTHOUSE_REMEDIATION_2027-01-01.md) và [G10 staging](audit/G10_HOSTED_STAGING_2027-01-01.md). **Sàn vẫn 67/100**, chờ CI xác nhận toàn bộ head mới và các cổng nghiệm thu còn thiếu.
+
+## G11 — 01/01/2027: chốt G9/G10 và đưa kiểm thử hosted vào PR
+
+Head `50a22e1eee5e980ec348938cfddacaf2a302831d` đã xác minh qua API: 3/3 workflow SUCCESS (runs 53136492620, 53136492639, 53136492621), deploy SKIPPED; log job `validate` cho 8/8 Lighthouse PASS với ngưỡng giữ nguyên (mobile 93–96, desktop 100, Accessibility 100, Best Practices 96). **Nhóm 9 UI/tốc độ 5 → 6/7**; điểm cuối cần WCAG thao tác tay và thiết bị thật. SQL hosted G10 là báo cáo bàn giao chưa kiểm chứng lại nên không cộng. **Sàn 68/100.**
+
+| Nhóm | Tối đa | Sàn G11 |
+|---|---:|---:|
+| 1. Khoa học/chính xác | 15 | 7 |
+| 2. CT/PPCT/CS-ICT | 10 | 7 |
+| 3. Ngân hàng | 12 | 10 |
+| 4. Học và thực hành | 10 | 8 |
+| 5. Thi thử TN | 8 | 6 |
+| 6. Cá nhân hóa/tiến độ | 8 | 3 |
+| 7. Giáo viên/học sinh | 8 | 5 |
+| 8. Bảo mật | 10 | 7 |
+| 9. UI/tốc độ | 7 | 6 |
+| 10. Kiến trúc/CI | 7 | 6 |
+| 11. Offline/PWA | 3 | 2 |
+| 12. Hồ sơ | 2 | 1 |
+| **Tổng** | **100** | **68** |
+
+Kiểm thử hosted staging (Auth/JWT/RLS/thu hồi/Edge, dữ liệu giả, dọn chính xác) đã vào PR cùng workflow `hosted-staging.yml`; chưa có lượt hosted PASS nên nhóm 6, 7, 8 chưa tăng. Xem [G11](audit/G11_CI_EVIDENCE_AND_HOSTED_PROBE_2027-01-01.md).
