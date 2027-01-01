@@ -64,7 +64,7 @@ jobs:
 
       - name: Install Playwright
         run: |
-          npm install --no-save playwright axe-core@4.10.3 pyodide@0.26.4 sql.js@1.11.0 @electric-sql/pglite@0.3.14
+          npm install --no-save playwright axe-core@4.10.3 pyodide@0.26.4 sql.js@1.11.0 @electric-sql/pglite@0.3.14 lighthouse@13.8.0
           npx playwright install --with-deps chromium
           node scripts/build_lab_runtime.cjs
 
@@ -141,6 +141,14 @@ jobs:
         env:
           PW: ${{ github.workspace }}/node_modules/playwright
         run: node tests/g7_cross_browser.cjs _site g6-quality/cross-browser.json
+
+      - name: Lighthouse report validation unit tests
+        run: node --test tests/g9_lighthouse.test.cjs
+
+      - name: Lighthouse staged artifact performance and accessibility
+        env:
+          PW: ${{ github.workspace }}/node_modules/playwright
+        run: node tests/g9_lighthouse.cjs _site g6-quality/lighthouse
 
       - name: Upload G6 quality evidence
         if: always()

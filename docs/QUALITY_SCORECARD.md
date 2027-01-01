@@ -49,3 +49,9 @@ G7 đã xác nhận CI thành công ở `1253fc716be9e6ce22f10c97d374eae0dec42a6
 ## G8 — 31/12/2026
 
 Bổ sung ca hồi quy API khi tài khoản đổi giữa header/body (mã cũ fail, mã sửa 11/11 unit progress PASS). Mở rộng cổng Pages thêm Firefox/WebKit × viewport 390/1280 × 10 route = 40 ca. **67/100 chỉ khi 40/40 ca và cả 3 workflow head G8 thành công**: nhóm 9 UI/tốc độ 4→5/7 nhờ đa engine/viewport; chưa công nhận Lighthouse, WCAG độc lập, thiết bị thật. Chưa phê duyệt nội dung, hosted staging, quyền, triển khai. Xem [G8_CROSS_BROWSER_AND_AUTH_2026-12-31](audit/G8_CROSS_BROWSER_AND_AUTH_2026-12-31.md).
+
+
+G8 đã xác minh 40/40 headless Firefox/WebKit và 3/3 CI ở `17f4a8b6f85c1190f37e893fef2385a07c40c9e4` (runs 52883131215, 52883131291, 52883131267; deploy skipped). **67/100 điểm sàn ứng viên kỹ thuật**, nhóm 9 là 5/7. [Minh chứng PR](https://github.com/tranphuc2026abc-prog/website-tu-hoc-tin12/pull/88#issuecomment-8241434653).
+
+## G9 — 01/01/2027
+Đo Lighthouse phiên bản khóa trên artifact Pages: 4 tuyến × 2 cấu hình mobile/desktop, lưu từng LHR và summary; 5/5 kiểm thử unit xác minh không cộng kết quả nếu thiếu chỉ số, sai tuyến, có requests bên ngoài hoặc score dưới ngưỡng. Chờ CI chạy 8 phép đo thật, không công nhận điểm mới khi thiếu kết quả. Không coi Lighthouse lab là WCAG độc lập hay Core Web Vitals thực tế. Xem [G9_LIGHTHOUSE](audit/G9_LIGHTHOUSE_2027-01-01.md).
