@@ -5,7 +5,7 @@ const root=path.resolve(__dirname,'..');
 const ids=Object.fromEntries(['ta','tb','sa','sb','sc'].map((x,i)=>[x,'10000000-0000-4000-8000-00000000000'+(i+1)]));
 test('assignment RLS and integrity in isolated PostgreSQL engine',async t=>{
  const db=new PGlite();try{
- await db.exec(`CREATE ROLE anon NOLOGIN; CREATE ROLE authenticated NOLOGIN; CREATE SCHEMA auth;
+ await db.exec(`CREATE ROLE anon NOLOGIN; CREATE ROLE authenticated NOLOGIN; CREATE ROLE service_role NOLOGIN BYPASSRLS; CREATE SCHEMA auth;
  CREATE TABLE auth.users(id uuid PRIMARY KEY,email text,raw_user_meta_data jsonb);
  CREATE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql STABLE AS $$ SELECT nullif(current_setting('request.jwt.claim.sub',true),'')::uuid $$;
  GRANT USAGE ON SCHEMA auth TO anon,authenticated; GRANT EXECUTE ON FUNCTION auth.uid() TO anon,authenticated;`);

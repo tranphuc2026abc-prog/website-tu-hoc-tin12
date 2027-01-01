@@ -10,7 +10,7 @@ test('RLS in isolated PostgreSQL engine with synthetic claims',async t=>{
  const db=new PGlite();
  try{
  await db.exec(`
- CREATE ROLE anon NOLOGIN; CREATE ROLE authenticated NOLOGIN;
+ CREATE ROLE anon NOLOGIN; CREATE ROLE authenticated NOLOGIN; CREATE ROLE service_role NOLOGIN BYPASSRLS;
  CREATE SCHEMA auth;
  CREATE TABLE auth.users(id uuid PRIMARY KEY,email text,raw_user_meta_data jsonb);
  CREATE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql STABLE AS \$\$ SELECT nullif(current_setting('request.jwt.claim.sub',true),'')::uuid \$\$;
@@ -18,7 +18,7 @@ test('RLS in isolated PostgreSQL engine with synthetic claims',async t=>{
  GRANT EXECUTE ON FUNCTION auth.uid() TO anon,authenticated;
  `);
  const migrations=fs.readdirSync(path.join(root,'supabase/migrations')).filter(n=>n.endsWith('.sql')).sort();
- assert.deepEqual(migrations,['202610300001_initial_lms.sql','202610300002_optimize_rls_auth_uid.sql','20261101025918_add_student_code_and_birth_date.sql','202612270001_class_assignments.sql']);
+ assert.deepEqual(migrations,['202610300001_initial_lms.sql','202610300002_optimize_rls_auth_uid.sql','20261101025918_add_student_code_and_birth_date.sql','202612270001_class_assignments.sql','202701010001_service_role_explicit_grants.sql']);
  for(const file of migrations){
   let sql=fs.readFileSync(path.join(root,'supabase/migrations',file),'utf8');
   // PGlite lacks extension pgcrypto; equivalent gen_random_uuid() exists in PG core.
@@ -44,6 +44,18 @@ test('RLS in isolated PostgreSQL engine with synthetic claims',async t=>{
  }
  const rows=async(sql,p=[])=> (await db.query(sql,p)).rows;
  const denied=async(sql,p=[])=>assert.rejects(()=>db.query(sql,p),e=>e.code==='42501');
+ await t.test('explicit service grants work with automatic grants absent',async()=>as('service_role',null,async()=>{
+  assert.equal((await rows('SELECT id FROM profiles')).length,4);
+  assert.equal((await rows('SELECT class_name FROM teacher_classes')).length,2);
+  await db.query("UPDATE profiles SET display_name='SYNTHETIC SERVICE' WHERE id=$1",[users.sa]);
+  assert.equal((await rows('SELECT display_name FROM profiles WHERE id=$1',[users.sa]))[0].display_name,'SYNTHETIC SERVICE');
+  await denied('UPDATE profiles SET id=id');
+  await denied('DELETE FROM profiles');
+  await denied('SELECT * FROM lesson_progress');
+  await db.query("INSERT INTO class_course_settings(class_name,grade,track) VALUES('SYN-A',10,'ICT')");
+  await db.query("UPDATE class_course_settings SET track='CS' WHERE class_name='SYN-A'");
+  await db.query("DELETE FROM class_course_settings WHERE class_name='SYN-A'");
+ }));
  await t.test('anon has no grants on five private tables',async()=>as('anon',null,async()=>{
   for(const table of ['profiles','teacher_classes','lesson_progress','quiz_attempts','quiz_answers'])await denied('SELECT * FROM '+table);
  }));
