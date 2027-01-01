@@ -84,6 +84,7 @@ jobs:
           python -B tests/test_public_artifact_guard.py
           python -B scripts/assess_g6_drafts.py --check
           python -B tests/test_review_receipt.py
+          python -B tests/test_publish_reviewed.py
           python -B tests/test_non_mcq_review.py
           node --test tests/test_rls_engine.cjs
           node --test tests/test_assignments_rls.cjs

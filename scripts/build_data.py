@@ -299,6 +299,25 @@ for n in range(1, 29):
                              'quarantined': len(excluded)})
     Q[lid] = merged
 
+# Teacher-approved replacements, written only by scripts/publish_reviewed_mcq.py after a
+# verified receipt. Absent file = nothing approved yet.
+REVIEWED = os.path.join(SRC, 'ngan-hang-cau-hoi', 'TIN12_REVIEWED_MCQ.json')
+reviewed_count = 0
+if os.path.exists(REVIEWED):
+    with open(REVIEWED, encoding='utf-8') as f: rbank = json.load(f)
+    assert rbank.get('schema') == 1 and isinstance(rbank.get('questions'), list), 'TIN12_REVIEWED_MCQ.json sai cấu trúc'
+    for r in rbank['questions']:
+        lid = r.get('lesson')
+        assert lid in Q and re.fullmatch(re.escape(lid) + r'-RV-[A-Z]\d{3}', r.get('id', '')), 'Câu đã duyệt sai mã/bài: %r' % r.get('id')
+        assert r.get('type') == 'mcq' and r.get('level') in ('NB', 'TH', 'VD', 'VDC'), 'Câu đã duyệt sai loại/mức: ' + r['id']
+        assert [o.get('k') for o in r.get('opts', [])] == list('ABCD') and r.get('ans') in 'ABCD' and len(r['ans']) == 1, 'Câu đã duyệt sai phương án: ' + r['id']
+        assert r.get('q', '').strip() and r.get('exp', '').strip() and r.get('review', {}).get('receipt_sha256'), 'Câu đã duyệt thiếu nội dung/minh chứng: ' + r['id']
+        assert all(x.get('id') != r['id'] for x in Q[lid]), 'Trùng mã câu đã duyệt: ' + r['id']
+        Q[lid].append({'id': r['id'], 'lesson': lid, 'q': r['q'], 'st': 'ok', 'src': r['src'], 'type': 'mcq',
+                       'level': r['level'], 'opts': r['opts'], 'ans': r['ans'], 'exp': r['exp'], 'rv': 1})
+        reviewed_count += 1
+    print('Câu Tin 12 đã được giáo viên thẩm định đưa vào ngân hàng:', reviewed_count)
+
 R = {i: {'pre': [], 'rel': [], 'nx': [], 'why': []} for i in ids}
 I = lambda n: 'ICT12_B%02d' % n
 def add(a, key, bs, why):
