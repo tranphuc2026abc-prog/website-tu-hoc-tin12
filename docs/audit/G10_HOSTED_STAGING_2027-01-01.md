@@ -52,3 +52,5 @@ RESET ROLE;
 ROLLBACK;
 SELECT 'PASS: hosted PostgreSQL service grants, trigger, synthetic roster and RLS; rolled back' AS check_result, (SELECT count(*) FROM auth.users) AS auth_users;
 ```
+
+Edge dashboard staging-only attempt: exact index.ts and handler.mjs from PR, editor copy-back equals source (normalized newlines), no unimported files. Deploy clicked; no confirmation or published function listed even after independently reloading function list; retried once with same result. **Not deployed or tested.** SQL smoke remains valid, hosted JWT/PostgREST/Edge gate OPEN. No changes to production. No secrets requested or transferred.

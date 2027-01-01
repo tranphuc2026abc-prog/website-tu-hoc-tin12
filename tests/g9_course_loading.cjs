@@ -52,7 +52,8 @@ const catalog=(root,g)=>JSON.parse(fs.readFileSync(path.join(root,g===12?'data/c
  await started;
  await p.evaluate(()=>location.hash='#/');await p.waitForSelector('.map');release();
  await p.waitForLoadState('networkidle');
- assert.equal(await p.locator('.map').count(),1,'late lesson response cannot replace newer home');
+ assert.equal(await p.locator('.cell').count(),c.lessons.length,'late lesson response must preserve all home lesson cells');
+ assert.equal(new URL(p.url()).hash,'#/','late lesson response must preserve current route');
  assert.equal(await p.locator('.sheet').count(),0);
  console.log('missing data retry and stale route cancellation PASS');
  await context.close();
