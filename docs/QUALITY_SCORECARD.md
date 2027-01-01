@@ -55,3 +55,6 @@ G8 đã xác minh 40/40 headless Firefox/WebKit và 3/3 CI ở `17f4a8b6f85c1190
 
 ## G9 — 01/01/2027
 Đo Lighthouse phiên bản khóa trên artifact Pages: 4 tuyến × 2 cấu hình mobile/desktop, lưu từng LHR và summary; 5/5 kiểm thử unit xác minh không cộng kết quả nếu thiếu chỉ số, sai tuyến, có requests bên ngoài hoặc score dưới ngưỡng. Chờ CI chạy 8 phép đo thật, không công nhận điểm mới khi thiếu kết quả. Không coi Lighthouse lab là WCAG độc lập hay Core Web Vitals thực tế. Xem [G9_LIGHTHOUSE](audit/G9_LIGHTHOUSE_2027-01-01.md).
+
+
+G10 hosted staging đã khởi tạo riêng (9/9 bảng RLS, 119 mục curriculum, 16 policy); phát hiện thiếu quyền service_role khi auto grant tắt, sửa migration và kiểm thử SQL trên staging với dữ liệu giả lập rồi ROLLBACK, Auth users=0. Kiểm thử quyền dịch vụ trên Pages và Supabase cô lập đã PASS ở `93d01b9a91cb4d4e8f979e4ba5b9cc957120684c`. Chưa phải JWT/PostgREST/Edge hosted live; không cộng điểm chưa đủ cổng. G9 Actions thất bại mobile 3/4; phân tích report thực, sửa tải dữ liệu theo route và layout, thêm cổng regression. Xem [G9 remediation](audit/G9_LIGHTHOUSE_REMEDIATION_2027-01-01.md) và [G10 staging](audit/G10_HOSTED_STAGING_2027-01-01.md). **Sàn vẫn 67/100**, chờ CI xác nhận toàn bộ head mới và các cổng nghiệm thu còn thiếu.

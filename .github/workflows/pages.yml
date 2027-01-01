@@ -89,6 +89,7 @@ jobs:
           node --test tests/test_assignments_rls.cjs
           python -B tests/test_curriculum.py
           python -B tests/test_offline_manifest.py
+          python -B tests/test_course_summary.py
           node --test tests/test_matrix_core.js
           node --test tests/offline-core.test.cjs
           node --test tests/progress-sync.test.cjs
@@ -121,6 +122,11 @@ jobs:
 
       - name: Stage public website files
         run: bash scripts/package_pages.sh _site
+
+      - name: Course startup, targeted data load, retry and navigation regression
+        env:
+          PW: ${{ github.workspace }}/node_modules/playwright
+        run: node tests/g9_course_loading.cjs _site
 
       - name: Test offline packs from the staged website
         env:

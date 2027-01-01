@@ -9,7 +9,7 @@ function init(){
  if(!$('#teacher-open')){const b=document.createElement('button');b.id='teacher-open';b.className='btn';b.textContent='Lớp học';const wrap=document.createElement('span');wrap.className='teacher-area';wrap.append(b);$('#cloud-area').after(wrap);}
  const uid=teacherId();
  if(lastTeacherId!==uid){lastTeacherId=uid;classes=[];students=[];progressRows=[];attempts=[];importRows=[];classCourses=null;selectedClass='';loadVersion++;$('#teacher-modal').hidden=true;$('#teacher-content').textContent='Đang tải…';say('');}
- $('#teacher-open').hidden=!uid;
+ $('#teacher-open').hidden=!uid;$('#teacher-open').parentElement.hidden=!uid;
 }
 function say(t,bad=false){const e=$('#teacher-message');if(e){e.textContent=t;e.style.color=bad?'#b42318':'var(--ok,#17805a)';}}
 async function api(path,options={}){const a=auth();if(!a)throw Error('Chưa đăng nhập');return a.api(path,options);}

@@ -124,7 +124,7 @@ async function main(){
         results.cases.push(summarize(JSON.parse(fs.readFileSync(output,'utf8')),device,name,url));
       }catch(e){results.cases.push({device,name,url,passed:false,failures:[String(e.message).slice(0,500)]});}
       const row=results.cases.at(-1);
-      console.log(device,name,row.passed?'PASS':'FAIL',JSON.stringify(row.scores||{}),row.failures.join('; '));
+      console.log(device,name,row.passed?'PASS':'FAIL',JSON.stringify(row.scores||{}),JSON.stringify(row.metrics||{}),row.failures.join('; '));
     }
   } finally {
     server.close();
@@ -134,5 +134,5 @@ async function main(){
   assert.equal(results.cases.length,DEVICES.length*ROUTES.length,'all Lighthouse cases required');
   assert.ok(results.cases.every(r=>r.passed),'Lighthouse gate failed; inspect summary and raw reports');
 }
-module.exports={summarize,FLOORS,ROUTES,DEVICES,METRICS};
+module.exports={summarize,FLOORS,ROUTES,DEVICES,METRICS,createArtifactServer};
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1;});

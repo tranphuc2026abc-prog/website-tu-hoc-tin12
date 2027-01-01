@@ -176,3 +176,22 @@ a:hover{color:var(--primary);text-decoration:underline}
 @media print{.skip-link{display:none!important}}
 
 .quiz-heading{font-size:1.45rem;scroll-margin-top:120px}
+
+/* Course toolbar is navigation, not a viewport-height main section. */
+[hidden]{display:none!important}
+#pks-course-tools{min-height:0;margin:0 auto;padding-block:12px;align-items:center}
+#pks-track-control{display:flex;align-items:center;gap:8px;max-width:100%}
+#pks-track-control select{min-width:0;max-width:100%;font:inherit}
+.course-top .brand-copy{min-width:142px}
+.course-top .cloud-area{display:inline-flex;align-items:center;margin-left:8px}
+.course-top .cloud-btn{white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:900px){
+  .course-top .bar-in{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:9px}
+  .course-top .brand{grid-column:1/3;grid-row:1;min-width:0}
+  .course-top #th{grid-column:3;grid-row:1}
+  .course-top #q{grid-column:1/-1;grid-row:2;width:100%}
+  .course-top #nav{grid-column:1/-1;grid-row:3;width:100%;min-width:0}
+  .course-top #ktc-link{grid-column:1;grid-row:4;justify-self:start}
+  .course-top .cloud-area{grid-column:2/-1;grid-row:4;justify-self:end;max-width:100%;margin:0}
+  .course-top .teacher-area,.course-top #assignment-open{grid-column:1/-1;justify-self:start;margin:0}
+}

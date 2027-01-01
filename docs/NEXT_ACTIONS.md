@@ -13,3 +13,6 @@
 - Xem kết quả g6-quality trong Actions, xử lý các vấn đề axe/hiệu năng/bảo mật thực tế; xác nhận độc lập WCAG, Lighthouse, thiết bị thật và hosted staging. Không chữa lỗi bằng bỏ test hoặc tự cấp điểm.
 
 - G8 đã có cổng bắt buộc Firefox/WebKit và 2 viewport trong Pages. G8 đã đạt 40/40 + 3/3 CI. G9 chạy Lighthouse trên artifact, giữ ngưỡng và kiểm tra WCAG/thiết bị thực, không lặp lại G6–G7 đã xác minh; duy trì cổng kiểm định chuyên môn và hosted staging. Xem docs/audit/G7_ARTIFACT_OFFLINE_INTEGRITY_2026-12-31.md.
+
+
+Cập nhật 01/01/2027: staging Free Healthy ref jqfutmmnajwhketdbkzo đã hoàn thành 5 migration, kiểm thử quyền SQL với dữ liệu giả và rollback PASS. Không khởi tạo lại, không dùng production; xem G10 audit. Tiếp theo xác minh Auth/JWT/PostgREST và Edge thực trên đúng staging (credential chỉ dùng qua môi trường bí mật tối thiểu, không đưa vào repo/chat); kiểm thử đa thiết bị. G9 đã đọc report CI gốc, sửa root cause và bổ sung test; kiểm tra CI head mới, chỉ tính điểm khi các ngưỡng giữ nguyên và đạt. Hồ sơ 644 câu nháp vẫn cần nghiệm thu giáo viên.

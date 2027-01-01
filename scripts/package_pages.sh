@@ -9,4 +9,5 @@ cp -R assets kho-de-tot-nghiep-tin-hoc "$destination/"
 cp -R data/catalog*.js data/lessons data/questions "$destination/data/"
 cp -R data/exams/{2025,2026,answers,images,papers,manifest.json,questions.json,source-audit.json} "$destination/data/exams/"
 
+python scripts/build_course_summary.py "$destination"
 python scripts/build_offline_manifest.py "$destination"

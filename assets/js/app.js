@@ -55,6 +55,9 @@ const isApprovedQuestion = q => q && q.st === 'ok';
 const allQuestions = () => C.qfiles.filter(scopeHas).flatMap(i => T.Q[i] || []);
 const QS = () => allQuestions().filter(isApprovedQuestion);
 const qOf = id => (T.Q[id] || []).filter(isApprovedQuestion);
+let summarized = false;
+const countFor = id => summarized ? C.summary[id].questions : qOf(id).length;
+const termsFor = id => summarized ? C.summary[id].terms : T.L[id].terms.length;
 const pendingQuestions = () => allQuestions().filter(q => q && q.st === 'review');
 const lnk = id => `<a href="#/lesson/${id}">${esc(L(id).title)}</a>`;
 const remItems = id => (T.L[id].sec.rem.find(b => b.t === 'ul') || { i: [] }).i.map(n => n.x);
@@ -81,7 +84,7 @@ const chip = id => { const s = status(id); return `<span class="chip ${s}">${ST[
 function home() {
   const n=scopedLessons().length,d=scopedLessons().filter(l=>status(l.id)==='done').length,g=scopedLessons().filter(l=>status(l.id)==='doing').length;
   const nxt=scopedLessons().find(l=>status(l.id)!=='done'),last=S.last&&scopeHas(S.last)&&L(S.last);
-  const terms=scopedLessons().reduce((a,l)=>a+T.L[l.id].terms.length,0),pctAll=Math.round(d/n*100);
+  const terms=scopedLessons().reduce((a,l)=>a+termsFor(l.id),0),questions=scopedLessons().reduce((a,l)=>a+countFor(l.id),0),pctAll=Math.round(d/n*100);
   const continueLink=last?'<a class="btn pri" href="#/lesson/'+last.id+'">▶ Tiếp tục học</a>':'<a class="btn pri" href="#/lesson/'+scopedLessons()[0].id+'">▶ Bắt đầu học ngay</a>';
   const nextLink=nxt?'<a class="btn" href="#/lesson/'+nxt.id+'">Bài tiếp theo: '+esc(nxt.title)+'</a>':'';
   return `<section class="hero">
@@ -92,7 +95,7 @@ function home() {
     <div class="row">${continueLink}${nextLink}</div>
   </section>
   <div class="stats">
-    <div><b>${n}</b>bài học trong chương trình</div><div><b>${d}</b>bài đã hoàn thành</div><div><b>${g}</b>bài đang học</div><div><b>${QS().length}</b>câu hỏi luyện tập</div><div><b>${terms}</b>thuật ngữ cốt lõi</div>
+    <div><b>${n}</b>bài học trong chương trình</div><div><b>${d}</b>bài đã hoàn thành</div><div><b>${g}</b>bài đang học</div><div><b>${questions}</b>câu hỏi luyện tập</div><div><b>${terms}</b>thuật ngữ cốt lõi</div>
   </div>
   <section class="card" style="padding:20px 22px">
     <div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap"><div><h2 style="margin-bottom:3px">🚀 Hành trình học tập</h2><span class="mut">Tiến độ hoàn thành các bài học của em</span></div><strong style="font-size:1.5rem;color:var(--primary)">${pctAll}%</strong></div>
@@ -103,7 +106,7 @@ function home() {
   <div class="quick-grid">
     <a class="quick-card" href="#/lessons"><span class="quick-icon">▦</span><span><b>Kho bài học</b><small>Khám phá ${n} bài theo chủ đề</small></span><span class="quick-arrow">↗</span></a>
     <a class="quick-card" href="#/review"><span class="quick-icon purple">◈</span><span><b>Ôn tập thông minh</b><small>Thẻ ghi nhớ và kiến thức trọng tâm</small></span><span class="quick-arrow">↗</span></a>
-    <a class="quick-card" href="#/practice"><span class="quick-icon cyan">⌘</span><span><b>Phòng luyện tập</b><small>${QS().length} câu hỏi theo từng bài</small></span><span class="quick-arrow">↗</span></a>
+    <a class="quick-card" href="#/practice"><span class="quick-icon cyan">⌘</span><span><b>Phòng luyện tập</b><small>${questions} câu hỏi theo từng bài</small></span><span class="quick-arrow">↗</span></a>
     <a class="quick-card" href="#/progress"><span class="quick-icon green">◴</span><span><b>Hồ sơ tiến độ</b><small>Xem kết quả và sao lưu dữ liệu</small></span><span class="quick-arrow">↗</span></a>
   </div>
   <div class="section-head"><div><span class="topic">LEARNING ROADMAP</span><h2>🧭 Bản đồ ${n} bài học</h2><p class="mut">Chọn một bài để bắt đầu hoặc tiếp tục hành trình.</p></div><a class="btn sm" href="#/lessons">Xem toàn bộ bài học →</a></div>
@@ -115,7 +118,7 @@ function lessons() {
 }
 function lessonList() {
   const q = norm($('#lf').value), s = $('#sf').value;
-  $('#ll').innerHTML = C.topics.map((t, i) => { const r = scopedLessons().filter(l => l.topic === i && (!s || status(l.id) === s) && norm(l.title + ' ' + l.id).includes(q)); return r.length ? `<div class="topic">${esc(t)}</div>` + r.map(l => `<a class="les" href="#/lesson/${l.id}"><span class="n">${l.n}</span><span class="t">${esc(l.title)}<br><span class="mut">${l.id} · ${l.tiet} tiết · ${qOf(l.id).length} câu hỏi nguồn</span></span>${chip(l.id)}</a>`).join('') : ''; }).join('') || '<p>Không có bài nào khớp. Hãy xóa bộ lọc.</p>';
+  $('#ll').innerHTML = C.topics.map((t, i) => { const r = scopedLessons().filter(l => l.topic === i && (!s || status(l.id) === s) && norm(l.title + ' ' + l.id).includes(q)); return r.length ? `<div class="topic">${esc(t)}</div>` + r.map(l => `<a class="les" href="#/lesson/${l.id}"><span class="n">${l.n}</span><span class="t">${esc(l.title)}<br><span class="mut">${l.id} · ${l.tiet} tiết · ${countFor(l.id)} câu hỏi nguồn</span></span>${chip(l.id)}</a>`).join('') : ''; }).join('') || '<p>Không có bài nào khớp. Hãy xóa bộ lọc.</p>';
 }
 function lesson(id) {
   const m = L(id); if(m&&!scopeHas(id)) return `<h1>Bài ngoài phạm vi định hướng</h1><p>Chọn định hướng phù hợp hoặc mở kho tham khảo để xem bài này. <a href="#/lessons">Về danh mục</a>.</p>`; if (!m || !T.L[id]) return `<h1>Không tìm thấy bài</h1><p>Mã bài “${esc(id)}” không có trong danh mục. <a href="#/lessons">Về danh mục bài học</a>.</p>`;
@@ -282,7 +285,9 @@ function search(q) {
 }
 
 /* ---------- định tuyến và sự kiện ---------- */
-function route() {
+let routeEpoch=0;
+async function route() {
+  const epoch=++routeEpoch, hash=location.hash;
   let p='', a; run = null;
   try {
     const raw=location.hash.startsWith('#/')?location.hash.slice(2):'';
@@ -290,6 +295,18 @@ function route() {
     p=decodeURIComponent(i<0?raw:raw.slice(0,i));
     a=i<0?undefined:decodeURIComponent(raw.slice(i+1));
   } catch (_) { p='invalid'; }
+  const required=routeFiles(p,a);
+  const missing=required.filter(([kind,id])=>!hasData(kind,id));
+  if(missing.length){
+    app.innerHTML='<section class="loading-card" role="status"><span class="loading-spinner" aria-hidden="true"></span><span>Đang mở học liệu…</span></section>';
+    const results=await Promise.all(missing.map(([kind,id])=>loadData(kind,id)));
+    if(epoch!==routeEpoch || hash!==location.hash)return false;
+    const failed=missing.filter((_,i)=>!results[i]);
+    if(failed.length){
+      app.innerHTML='<h1>Thiếu tệp dữ liệu</h1><p>Không nạp được: '+failed.map(([kind,id])=>esc(kind+'/'+id)).join(', ')+'. Kiểm tra kết nối hoặc cập nhật gói ngoại tuyến.</p><button class="btn pri" data-act="retry-data">Thử lại</button>';
+      return false;
+    }
+  }
   const navPage=p==='lesson'?'lessons':p;
   document.querySelectorAll('#nav a').forEach(x => {
     const selected=x.getAttribute('href') === '#/' + navPage;
@@ -300,12 +317,13 @@ function route() {
   const v=Object.prototype.hasOwnProperty.call(routes,p)?routes[p]:null;
   app.innerHTML = v ? v() : '<h1>Không tìm thấy trang</h1><p><a href="#/">Về trang chủ</a></p>';
   if (p === 'lessons') lessonList(); if (p === 'review') reviewBtns();
-  document.title = (p === 'lesson' && L(a) ? L(a).title + ' – ' : '') + (C.courseTitle || 'Tự học Tin học 12'); window.scrollTo(0, 0);
+  document.title = (p === 'lesson' && L(a) ? L(a).title + ' – ' : '') + (C.courseTitle || 'Tự học Tin học 12'); window.scrollTo(0, 0); return true;
 }
 const cur = () => run.list[run.i], rr = () => run.r[cur().id];
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-act]'); if (!b) return; const a = b.dataset.act, id = (location.hash.split('/')[2] || '');
-  if (a === 'go') { e.preventDefault(); const el = $('#s-' + b.dataset.k); el && el.scrollIntoView(); }
+  if (a === 'retry-data') { route(); }
+  else if (a === 'go') { e.preventDefault(); const el = $('#s-' + b.dataset.k); el && el.scrollIntoView(); }
   else if (a === 'run') { const f = document.createElement('iframe'); f.className = 'pv'; f.setAttribute('sandbox', ''); f.title = 'Kết quả hiển thị'; f.srcdoc = "<!doctype html><meta http-equiv='Content-Security-Policy' content=\"default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:; form-action 'none'; base-uri 'none'\">" + String(codes[+b.dataset.i]||'').replace(/^\s*<!doctype[^>]*>/i,''); b.parentNode.after(f); b.disabled = true; }
   else if (a === 'done') { const l = mk(id); l.d = !l.d; l.s = Array.from({length:7}, () => l.d ? 1 : 0); l.o = Date.now(); l.changed = 1; save(); route(); }
   else if (a === 'flag') { const l = mk(id); l.r = !l.r; l.o = Date.now(); l.changed = 1; save(); route(); }
@@ -359,7 +377,32 @@ document.addEventListener('input', e => {
 const themeButton = $('#th'); if (themeButton) themeButton.onclick = () => { S.th = document.documentElement.dataset.th === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.th = S.th; save(); };
 
 /* ---------- khởi động ---------- */
-const ld = u => new Promise(r => { const s = document.createElement('script'); s.src = u; s.onload = () => r(1); s.onerror = () => r(0); document.head.append(s); });
+const pendingData=new Map();
+const hasData=(kind,id)=>kind==='lessons'?!!T.L[id]:Array.isArray(T.Q[id]);
+function routeFiles(page,id){
+  // Raw source/single-file exports without a generated summary preserve legacy loading.
+  if(!summarized)return [...C.lessons.map(l=>['lessons',l.id]),...C.qfiles.map(i=>['questions',i])];
+  const lessons=scopedLessons().map(l=>l.id);
+  const questions=C.qfiles.filter(i=>lessons.includes(i));
+  if(page==='lesson'&&lessons.includes(id))return [['lessons',id],...(questions.includes(id)?[['questions',id]]:[])];
+  if(page==='practice'||page==='progress')return questions.map(i=>['questions',i]);
+  if(page==='review')return [...lessons.map(i=>['lessons',i]),...questions.map(i=>['questions',i])];
+  if(page==='search')return lessons.map(i=>['lessons',i]);
+  return [];
+}
+function loadData(kind,id){
+  if(hasData(kind,id))return Promise.resolve(true);
+  const key=kind+'/'+id;
+  if(pendingData.has(key))return pendingData.get(key);
+  const task=new Promise(resolve=>{
+    const script=document.createElement('script');
+    script.src='data/'+key+'.js?v='+encodeURIComponent(C.dataVersion||'1');
+    const finish=()=>{const ok=hasData(kind,id);if(!ok)script.remove();resolve(ok);};
+    script.onload=finish;script.onerror=finish;document.head.append(script);
+  }).finally(()=>pendingData.delete(key));
+  pendingData.set(key,task);
+  return task;
+}
 (async () => {
   C = T.cat;
   storageUser = activeUserId();
@@ -381,11 +424,9 @@ const ld = u => new Promise(r => { const s = document.createElement('script'); s
   window.addEventListener('storage', e => {
     if (e.key === 'tin12.supabase.session' && activeUserId() !== storageUser) location.reload();
   });
-  const dataQuery = '?v=' + encodeURIComponent(C.dataVersion || '1');
-  await Promise.all([...C.lessons.filter(l => !T.L[l.id]).map(l => ld('data/lessons/' + l.id + '.js' + dataQuery)), ...C.qfiles.filter(i => !T.Q[i]).map(i => ld('data/questions/' + i + '.js' + dataQuery))]);
-  const miss = C.lessons.filter(l => !T.L[l.id]).map(l => l.id).concat(C.qfiles.filter(i => !T.Q[i]));
-  if (miss.length) { app.innerHTML = `<h1>Thiếu tệp dữ liệu</h1><p>Không nạp được: ${miss.map(esc).join(', ')}. Hãy giải nén đầy đủ thư mục website.</p>`; return; }
+  summarized=!!C.summary && C.lessons.every(l=>['terms','questions'].every(k=>Number.isSafeInteger(C.summary[l.id]?.[k])&&C.summary[l.id][k]>=0));
+  addEventListener('hashchange', async () => { if(await route()&&!location.hash.startsWith('#/search')) app.focus({preventScroll:true}); });
+  await route();
   ready = true;
-  addEventListener('hashchange', () => { route(); if(!location.hash.startsWith('#/search')) app.focus({preventScroll:true}); }); route();
 })();
 })();
