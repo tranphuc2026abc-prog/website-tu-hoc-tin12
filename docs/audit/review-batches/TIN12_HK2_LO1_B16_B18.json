@@ -1,0 +1,2166 @@
+{
+ "notice": "Lô duyệt 1 HK II (Tin 12 bài 16–18), trích nguyên văn từ 4 tệp nháp TIN12_MC_DRAFT_*.json; chưa được giáo viên duyệt. Không dùng trong trang học.",
+ "purpose": "Mở bằng docs/tools/review-mcq.html để thẩm định từng câu.",
+ "questions": [
+  {
+   "id": "DRAFT-T12-B16-MC-F001",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện phần tử hiển thị khối.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · Phần tử Khối",
+   "source_section": "key",
+   "source_topic": "Phần tử Khối",
+   "q": "Theo kiểu hiển thị mặc định, phần tử HTML nào thuộc nhóm khối thông dụng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "<span>"
+    },
+    {
+     "k": "B",
+     "x": "<div>"
+    },
+    {
+     "k": "C",
+     "x": "<a>"
+    },
+    {
+     "k": "D",
+     "x": "<b>"
+    }
+   ],
+   "ans": "B",
+   "exp": "div mặc định thường tạo hộp khối trong luồng bố cục."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F002",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện phần tử nội tuyến thông dụng.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · Nội tuyến",
+   "source_section": "key",
+   "source_topic": "Nội tuyến",
+   "q": "Phần tử nào mặc định hiển thị nội tuyến và phù hợp đánh dấu một cụm từ giữa đoạn?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "<div>"
+    },
+    {
+     "k": "B",
+     "x": "<ul>"
+    },
+    {
+     "k": "C",
+     "x": "<span>"
+    },
+    {
+     "k": "D",
+     "x": "<h1>"
+    }
+   ],
+   "ans": "C",
+   "exp": "span thường không tạo dòng mới theo kiểu mặc định."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F003",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết vùng lề ngoài.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · margin",
+   "source_section": "key",
+   "source_topic": "margin",
+   "q": "Thuộc tính nào kiểm soát khoảng lề nằm ngoài đường viền hộp CSS?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "padding"
+    },
+    {
+     "k": "B",
+     "x": "border-radius"
+    },
+    {
+     "k": "C",
+     "x": "width"
+    },
+    {
+     "k": "D",
+     "x": "margin"
+    }
+   ],
+   "ans": "D",
+   "exp": "margin tạo khoảng trống ngoài đường viền của hộp."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F004",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện kiểu viền CSS.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · border",
+   "source_section": "key",
+   "source_topic": "border",
+   "q": "Giá trị border-style nào biểu diễn đường viền nét đứt?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "dashed"
+    },
+    {
+     "k": "B",
+     "x": "dotted"
+    },
+    {
+     "k": "C",
+     "x": "double"
+    },
+    {
+     "k": "D",
+     "x": "solid"
+    }
+   ],
+   "ans": "A",
+   "exp": "dashed là kiểu nét đứt; dotted là chấm."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F005",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện thuộc tính bo góc.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · border-radius",
+   "source_section": "key",
+   "source_topic": "border-radius",
+   "q": "Thuộc tính nào dùng để bo tròn các góc hộp trong CSS?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "margin"
+    },
+    {
+     "k": "B",
+     "x": "border-radius"
+    },
+    {
+     "k": "C",
+     "x": "border-width"
+    },
+    {
+     "k": "D",
+     "x": "box-shadow"
+    }
+   ],
+   "ans": "B",
+   "exp": "border-radius xác định bán kính bo các góc hộp."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F006",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết hiệu ứng bóng hộp.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · box-shadow",
+   "source_section": "key",
+   "source_topic": "box-shadow",
+   "q": "Thuộc tính nào dùng để tạo hiệu ứng bóng đổ cho hộp?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "font-shadow"
+    },
+    {
+     "k": "B",
+     "x": "border-style"
+    },
+    {
+     "k": "C",
+     "x": "box-shadow"
+    },
+    {
+     "k": "D",
+     "x": "padding"
+    }
+   ],
+   "ans": "C",
+   "exp": "box-shadow tạo bóng cho hộp phần tử."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F007",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện cú pháp bộ chọn lớp.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · Class selector",
+   "source_section": "key",
+   "source_topic": "Class selector",
+   "q": "Bộ chọn nào khớp phần tử thuộc lớp notice?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "notice"
+    },
+    {
+     "k": "B",
+     "x": "#notice"
+    },
+    {
+     "k": "C",
+     "x": "[id=\"notice\"]"
+    },
+    {
+     "k": "D",
+     "x": ".notice"
+    }
+   ],
+   "ans": "D",
+   "exp": "Dấu chấm đứng trước tên class tạo bộ chọn lớp."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F008",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Hiểu ảnh hưởng của padding lên kích thước ngoài.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · Mô hình Box Model",
+   "source_section": "key",
+   "source_topic": "Mô hình Box Model",
+   "q": "Giả sử hộp đã có border và sử dụng content-box. Nếu tăng padding, giữ width và border không đổi thì điều gì thay đổi?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Khoảng từ nội dung tới viền tăng, tổng độ rộng đến mép viền tăng."
+    },
+    {
+     "k": "B",
+     "x": "Viền đổi màu và kích thước không đổi."
+    },
+    {
+     "k": "C",
+     "x": "Độ rộng nội dung tăng, còn khoảng đệm giảm."
+    },
+    {
+     "k": "D",
+     "x": "Chỉ khoảng cách ngoài viền tăng."
+    }
+   ],
+   "ans": "A",
+   "exp": "content-box đo width ở nội dung; padding cộng thêm vào kích thước hộp."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F009",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Phân biệt bộ chọn mã định danh với bộ chọn lớp.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · Bộ chọn Mã định danh",
+   "source_section": "key",
+   "source_topic": "Bộ chọn Mã định danh",
+   "q": "Nếu cần định dạng riêng một khối có id=\"header\", bộ chọn #header phù hợp hơn .header trong trường hợp nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Khi muốn chọn mọi phần tử có thuộc tính bất kỳ."
+    },
+    {
+     "k": "B",
+     "x": "Khi khối mang id header mà không mang class header."
+    },
+    {
+     "k": "C",
+     "x": "Khi tất cả khối dùng chung class header nhưng không có id."
+    },
+    {
+     "k": "D",
+     "x": "Khi cần chọn mọi phần tử có tên thẻ header mà không xét id."
+    }
+   ],
+   "ans": "B",
+   "exp": "#header khớp ID, còn .header khớp tên lớp."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F010",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích tác động thay đổi display.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · display",
+   "source_section": "key",
+   "source_topic": "display",
+   "q": "Cho hai thẻ span thường hiển thị trên cùng dòng. Việc đặt display: block cho cả hai có ảnh hưởng gì trong luồng chuẩn?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chúng bị ẩn hoàn toàn khỏi tài liệu."
+    },
+    {
+     "k": "B",
+     "x": "Chúng chỉ đổi màu chữ, vị trí không thay đổi."
+    },
+    {
+     "k": "C",
+     "x": "Chúng tạo các hộp khối, thường tách thành hai dòng."
+    },
+    {
+     "k": "D",
+     "x": "Cả hai trở thành ảnh có kích thước cố định."
+    }
+   ],
+   "ans": "C",
+   "exp": "display block thay đổi kiểu hộp từ nội tuyến sang khối."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F011",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Hiểu cơ chế căn giữa hộp có chiều rộng.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · Mẹo căn giữa khối",
+   "source_section": "key",
+   "source_topic": "Mẹo căn giữa khối",
+   "q": "Trong một khối cha đủ rộng, một div có width: 300px và margin: 0 auto. Vì sao div có thể nằm giữa theo chiều ngang?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Viền trái và phải được xóa."
+    },
+    {
+     "k": "B",
+     "x": "padding tự chuyển thành lề ngoài trái và phải."
+    },
+    {
+     "k": "C",
+     "x": "width tự đổi thành 100% của khối cha."
+    },
+    {
+     "k": "D",
+     "x": "Hai lề ngang auto phân chia không gian còn thừa."
+    }
+   ],
+   "ans": "D",
+   "exp": "Trong bố cục khối thông thường, phần dư được chia cho hai margin ngang auto."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F012",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích thành phần của khai báo border.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · border",
+   "source_section": "key",
+   "source_topic": "border",
+   "q": "Với border: 2px dotted green; nhận định nào đúng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Viền xanh lục dạng chấm, dày 2px."
+    },
+    {
+     "k": "B",
+     "x": "Đệm trong 2px, không có viền."
+    },
+    {
+     "k": "C",
+     "x": "Viền xanh lam nét liền, dày 2px."
+    },
+    {
+     "k": "D",
+     "x": "Nền màu xanh lục, lề 2px dạng chấm."
+    }
+   ],
+   "ans": "A",
+   "exp": "Khai báo viết gọn có độ dày, kiểu nét và màu."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F013",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Tính kích thước tổng hợp cả hai lề.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · Mô hình Box Model",
+   "source_section": "key",
+   "source_topic": "Mô hình Box Model",
+   "q": "Một hộp có content-box, width:160px, padding:8px 12px, border:3px solid, margin:0 5px. Chiều ngang từ mép lề ngoài trái đến mép lề ngoài phải là bao nhiêu?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "190px"
+    },
+    {
+     "k": "B",
+     "x": "200px"
+    },
+    {
+     "k": "C",
+     "x": "176px"
+    },
+    {
+     "k": "D",
+     "x": "184px"
+    }
+   ],
+   "ans": "B",
+   "exp": "160+2×12+2×3+2×5=200px; padding ngang là 12px."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F014",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng bộ chọn thuộc tính theo mục tiêu.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · Bộ chọn Thuộc tính",
+   "source_section": "key",
+   "source_topic": "Bộ chọn Thuộc tính",
+   "q": "Muốn chỉ các ô input có type=\"text\" được áp dụng đường viền, bộ chọn CSS nào đúng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "input[type=\"password\"]"
+    },
+    {
+     "k": "B",
+     "x": "[name=\"text\"]"
+    },
+    {
+     "k": "C",
+     "x": "input[type=\"text\"]"
+    },
+    {
+     "k": "D",
+     "x": "input[type=\"text\"] + input"
+    }
+   ],
+   "ans": "C",
+   "exp": "Bộ chọn kết hợp tên thẻ input với giá trị thuộc tính type chính xác."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F015",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng bo góc theo kích thước hộp.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · border-radius",
+   "source_section": "key",
+   "source_topic": "border-radius",
+   "q": "Một phần tử hình vuông width:80px, height:80px, không có padding/border. Để bo thành hình tròn, khai báo nào phù hợp?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "border-style: double;"
+    },
+    {
+     "k": "B",
+     "x": "margin: 50%;"
+    },
+    {
+     "k": "C",
+     "x": "border-radius: 0;"
+    },
+    {
+     "k": "D",
+     "x": "border-radius: 50%;"
+    }
+   ],
+   "ans": "D",
+   "exp": "Bán kính 50% của hộp vuông tạo hình tròn."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F016",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Tổng hợp ngược các lớp hộp để đáp ứng ràng buộc chiều rộng.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · Mô hình Box Model",
+   "source_section": "key",
+   "source_topic": "Mô hình Box Model",
+   "q": "Một thẻ block phải có kích thước ngoài đến mép viền chính xác 320px, padding ngang 16px mỗi bên và border 2px mỗi bên, dùng content-box. Để còn lề ngang 20px trong vùng chứa 360px, cấu hình nào đúng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "width:284px; padding:0 16px; border:2px solid; margin:0 20px;"
+    },
+    {
+     "k": "B",
+     "x": "width:320px; padding:0 16px; border:2px solid; margin:0 20px;"
+    },
+    {
+     "k": "C",
+     "x": "width:288px; padding:0 16px; border:2px solid; margin:0 20px;"
+    },
+    {
+     "k": "D",
+     "x": "width:280px; padding:0 16px; border:2px solid; margin:0 16px;"
+    }
+   ],
+   "ans": "A",
+   "exp": "320−32−4=284px nội dung; cộng hai lề 20px thành 360px."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-F017",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Phân tích cấu trúc HTML, chia thuộc tính chung và ngoại lệ.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · Bộ chọn Lớp",
+   "source_section": "key",
+   "source_topic": "Bộ chọn Lớp",
+   "q": "Trang có <div class=\"card\" id=\"hot\">A</div><div class=\"card\">B</div>. Hai hộp cần viền 1px, đệm 8px; riêng A cần viền đỏ và bo góc 10px. Trong phạm vi quy tắc đơn giản, cấu hình nào phù hợp nhất?",
+   "opts": [
+    {
+     "k": "A",
+     "x": ".card { border:1px solid red; padding:8px; border-radius:10px; }"
+    },
+    {
+     "k": "B",
+     "x": ".card { border:1px solid gray; padding:8px; } #hot { border-color:red; border-radius:10px; }"
+    },
+    {
+     "k": "C",
+     "x": "#hot { border:1px solid red; padding:8px; border-radius:10px; }"
+    },
+    {
+     "k": "D",
+     "x": "#hot { border:1px solid gray; padding:8px; } .card { border-color:red; border-radius:10px; }"
+    }
+   ],
+   "ans": "B",
+   "exp": "Lớp card dùng chung viền/đệm; ID hot chỉ thay màu và bo góc A."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-P001",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết thành phần mô hình hộp.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · Các thuộc tính định dạng Khung",
+   "source_section": "key",
+   "source_topic": "Các thuộc tính định dạng Khung",
+   "q": "Trong mô hình hộp CSS, thuộc tính nào tạo khoảng đệm giữa nội dung và đường viền?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "margin"
+    },
+    {
+     "k": "B",
+     "x": "padding"
+    },
+    {
+     "k": "C",
+     "x": "border-width"
+    },
+    {
+     "k": "D",
+     "x": "width"
+    }
+   ],
+   "ans": "B",
+   "exp": "padding là khoảng đệm phía trong border; margin là khoảng cách phía ngoài border."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-P002",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Phân biệt ẩn phần tử hoàn toàn với thay đổi kiểu hiển thị.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.key · Thuộc tính `display`",
+   "source_section": "key",
+   "source_topic": "Thuộc tính `display`",
+   "q": "Nếu một phần tử div được đặt display: none; thì điều gì xảy ra với không gian dành cho nó trong bố cục thông thường?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Phần tử không hiển thị và không chiếm chỗ trong bố cục."
+    },
+    {
+     "k": "B",
+     "x": "Nội dung ẩn nhưng vị trí và kích thước vẫn được giữ nguyên."
+    },
+    {
+     "k": "C",
+     "x": "Phần tử chuyển thành nội tuyến nhưng vẫn hiển thị."
+    },
+    {
+     "k": "D",
+     "x": "Phần tử chuyển thành khối với chiều rộng đầy đủ."
+    }
+   ],
+   "ans": "A",
+   "exp": "display:none loại hộp của phần tử khỏi bố cục, khác visibility:hidden giữ chỗ."
+  },
+  {
+   "id": "DRAFT-T12-B16-MC-P003",
+   "lesson": "ICT12_B16",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Tính chiều rộng hộp theo width, padding và border.",
+   "source_reference": "data/lessons/ICT12_B16.js · sec.err · Lỗi tổng kích thước khung bị phình to hơn dự tính",
+   "source_section": "err",
+   "source_topic": "Lỗi tổng kích thước khung bị phình to hơn dự tính",
+   "q": "Một div dùng box-sizing: content-box; width: 200px; padding: 10px; border: 2px solid; margin: 0;. Tổng chiều rộng tính đến mép ngoài đường viền là bao nhiêu?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "200 px"
+    },
+    {
+     "k": "B",
+     "x": "212 px"
+    },
+    {
+     "k": "C",
+     "x": "220 px"
+    },
+    {
+     "k": "D",
+     "x": "224 px"
+    }
+   ],
+   "ans": "D",
+   "exp": "content-box: chiều rộng nội dung 200 + hai phía padding 2×10 + hai phía border 2×2 = 224 px."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F001",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết bản chất lớp giả.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · Pseudo-class",
+   "source_section": "key",
+   "source_topic": "Pseudo-class",
+   "q": "Khái niệm lớp giả trong CSS dùng để chỉ điều gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Một giá trị màu của phần tử."
+    },
+    {
+     "k": "B",
+     "x": "Một tệp CSS không thể nạp vào trang."
+    },
+    {
+     "k": "C",
+     "x": "Trạng thái hoặc điều kiện đặc biệt của phần tử được chọn."
+    },
+    {
+     "k": "D",
+     "x": "Một thẻ HTML mới phải được khai báo trong tài liệu."
+    }
+   ],
+   "ans": "C",
+   "exp": "Pseudo-class chọn phần tử theo trạng thái hay điều kiện cấu trúc."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F002",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết ý nghĩa pseudo-element.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · Pseudo-element",
+   "source_section": "key",
+   "source_topic": "Pseudo-element",
+   "q": "Khái niệm phần tử giả CSS dùng để định dạng gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Mọi phần tử có chung một thuộc tính id."
+    },
+    {
+     "k": "B",
+     "x": "Toàn bộ máy chủ lưu tài liệu."
+    },
+    {
+     "k": "C",
+     "x": "Đường dẫn tuyệt đối của tệp CSS."
+    },
+    {
+     "k": "D",
+     "x": "Một phần hoặc nội dung ảo gắn với phần tử."
+    }
+   ],
+   "ans": "D",
+   "exp": "Pseudo-element cho phép nhắm tới một phần cụ thể hoặc nội dung phát sinh."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F003",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện trạng thái con trỏ.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · :hover",
+   "source_section": "key",
+   "source_topic": ":hover",
+   "q": "Lớp giả nào chọn liên kết khi con trỏ đang ở trên liên kết đó?",
+   "opts": [
+    {
+     "k": "A",
+     "x": ":hover"
+    },
+    {
+     "k": "B",
+     "x": ":active"
+    },
+    {
+     "k": "C",
+     "x": ":visited"
+    },
+    {
+     "k": "D",
+     "x": ":focus"
+    }
+   ],
+   "ans": "A",
+   "exp": ":hover khớp khi thiết bị trỏ hiện ở trên phần tử."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F004",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết trạng thái tiêu điểm.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · :focus",
+   "source_section": "key",
+   "source_topic": ":focus",
+   "q": "Lớp giả nào thường áp dụng khi ô nhập liệu đang nhận tiêu điểm?",
+   "opts": [
+    {
+     "k": "A",
+     "x": ":hover"
+    },
+    {
+     "k": "B",
+     "x": ":focus"
+    },
+    {
+     "k": "C",
+     "x": ":first-child"
+    },
+    {
+     "k": "D",
+     "x": ":visited"
+    }
+   ],
+   "ans": "B",
+   "exp": ":focus khớp phần tử đang có tiêu điểm nhập/điều hướng."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F005",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện phần tử giả chữ đầu.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · ::first-letter",
+   "source_section": "key",
+   "source_topic": "::first-letter",
+   "q": "Phần tử giả nào định dạng ký tự đầu tiên phù hợp của đoạn văn?",
+   "opts": [
+    {
+     "k": "A",
+     "x": ":hover"
+    },
+    {
+     "k": "B",
+     "x": ":first-child"
+    },
+    {
+     "k": "C",
+     "x": "::first-letter"
+    },
+    {
+     "k": "D",
+     "x": "::first-line"
+    }
+   ],
+   "ans": "C",
+   "exp": "::first-letter nhắm tới chữ đầu của dòng đầu theo quy tắc CSS."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F006",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết phần tử giả đầu nội dung.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · ::before",
+   "source_section": "key",
+   "source_topic": "::before",
+   "q": "Phần tử giả nào thường dùng tạo nội dung phát sinh ở trước nội dung phần tử?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "::after"
+    },
+    {
+     "k": "B",
+     "x": ":last-child"
+    },
+    {
+     "k": "C",
+     "x": ":active"
+    },
+    {
+     "k": "D",
+     "x": "::before"
+    }
+   ],
+   "ans": "D",
+   "exp": "::before tạo nội dung phát sinh trước nội dung gốc khi có khai báo phù hợp."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F007",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện trọng số ID trong mô hình học tập.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · 100 điểm",
+   "source_section": "key",
+   "source_topic": "100 điểm",
+   "q": "Trong hệ trọng số giản lược 100–10–1 của học liệu, một bộ chọn ID tính bao nhiêu điểm?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "100 điểm"
+    },
+    {
+     "k": "B",
+     "x": "0 điểm"
+    },
+    {
+     "k": "C",
+     "x": "10 điểm"
+    },
+    {
+     "k": "D",
+     "x": "1 điểm"
+    }
+   ],
+   "ans": "A",
+   "exp": "Một ID được đại diện bằng 100 trong cách tính giản lược; thực tế so sánh theo từng cột specificity."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F008",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết độ ưu tiên của bộ chọn toàn cục.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · Bộ chọn đại diện",
+   "source_section": "key",
+   "source_topic": "Bộ chọn đại diện",
+   "q": "Bộ chọn toàn cục * đóng góp bao nhiêu đơn vị specificity theo mô hình bài học?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "1 điểm"
+    },
+    {
+     "k": "B",
+     "x": "0 điểm"
+    },
+    {
+     "k": "C",
+     "x": "100 điểm"
+    },
+    {
+     "k": "D",
+     "x": "10 điểm"
+    }
+   ],
+   "ans": "B",
+   "exp": "Bộ chọn toàn cục không tăng specificity."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F009",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Hiểu điều kiện lớp giả cấu trúc.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · :first-child",
+   "source_section": "key",
+   "source_topic": ":first-child",
+   "q": "Bộ chọn li:first-child nhắm đến li trong điều kiện nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "li luôn là phần tử cuối cùng trong danh sách."
+    },
+    {
+     "k": "B",
+     "x": "li có ký tự đầu tiên in hoa."
+    },
+    {
+     "k": "C",
+     "x": "li là phần tử con đầu tiên của phần tử cha."
+    },
+    {
+     "k": "D",
+     "x": "li là phần tử cha của ul."
+    }
+   ],
+   "ans": "C",
+   "exp": ":first-child xét thứ tự phần tử con của cha, không xét nội dung chữ."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F010",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Phân biệt hai phạm vi phần tử giả.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · ::first-line",
+   "source_section": "key",
+   "source_topic": "::first-line",
+   "q": "Khác biệt giữa p::first-line và p::first-letter là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Cả hai đều chọn toàn bộ phần tử p đầu tiên."
+    },
+    {
+     "k": "B",
+     "x": "Cái đầu chọn phải đoạn p có class line; cái sau chọn id letter."
+    },
+    {
+     "k": "C",
+     "x": "Cái đầu thêm nút bấm; cái sau thêm ảnh."
+    },
+    {
+     "k": "D",
+     "x": "Cái đầu nhắm dòng đầu khi trình bày; cái sau nhắm ký tự đầu phù hợp."
+    }
+   ],
+   "ans": "D",
+   "exp": "Các phần tử giả nhắm đến mức dòng hoặc mức ký tự, không phải vị trí p trong DOM."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F011",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Hiểu sự khác nhau của các trạng thái tương tác.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · :active",
+   "source_section": "key",
+   "source_topic": ":active",
+   "q": "Trong liên kết, :hover và :active khác nhau chủ yếu thế nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": ":hover xảy ra khi trỏ trên phần tử; :active thường trong lúc người dùng đang kích hoạt nó."
+    },
+    {
+     "k": "B",
+     "x": ":active áp dụng cho ký tự đầu của liên kết."
+    },
+    {
+     "k": "C",
+     "x": ":active chỉ cho liên kết đã truy cập; :hover chỉ cho liên kết chưa truy cập."
+    },
+    {
+     "k": "D",
+     "x": "Hai lớp giả chỉ hoạt động khi đóng trình duyệt."
+    }
+   ],
+   "ans": "A",
+   "exp": "Hover và active là hai trạng thái tương tác riêng."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F012",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Hiểu phạm vi áp dụng specificity, tránh quy tắc tuyệt đối.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · Specificity",
+   "source_section": "key",
+   "source_topic": "Specificity",
+   "q": "Trường hợp hai quy tắc đều khớp cùng phần tử, thuộc tính, cùng nguồn tác giả, cùng layer và cùng trạng thái !important, quy tắc có specificity lớn hơn sẽ ra sao?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Luôn bị quy tắc viết trước đè lên."
+    },
+    {
+     "k": "B",
+     "x": "Có ưu tiên hơn quy tắc specificity nhỏ hơn."
+    },
+    {
+     "k": "C",
+     "x": "Bị bỏ qua nếu có nhiều khai báo hơn."
+    },
+    {
+     "k": "D",
+     "x": "Chỉ hoạt động với thuộc tính color."
+    }
+   ],
+   "ans": "B",
+   "exp": "Specificity phân định ưu tiên trong các khai báo có cùng điều kiện cascade liên quan."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F013",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Hiểu quy tắc thứ tự nguồn khi hòa ưu tiên.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · Rule Order",
+   "source_section": "key",
+   "source_topic": "Rule Order",
+   "q": "Hai khai báo .notice {color:red;} và .notice {color:blue;} được ghi theo thứ tự này trong cùng một stylesheet không có điều kiện hoặc !important khác. Màu nào áp dụng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Cả hai màu xen kẽ."
+    },
+    {
+     "k": "B",
+     "x": "Màu mặc định trình duyệt."
+    },
+    {
+     "k": "C",
+     "x": "blue"
+    },
+    {
+     "k": "D",
+     "x": "red"
+    }
+   ],
+   "ans": "C",
+   "exp": "Hai selector bằng specificity nên khai báo sau thắng trên cùng thuộc tính."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F014",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích lớp giả như điều kiện chọn phần tử.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · Pseudo-class",
+   "source_section": "key",
+   "source_topic": "Pseudo-class",
+   "q": "Vì sao a:hover không tạo một phần tử HTML mới trong DOM?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Nó sao chép phần tử a sang tài liệu khác."
+    },
+    {
+     "k": "B",
+     "x": "Nó tự tạo thẻ hover con trong liên kết."
+    },
+    {
+     "k": "C",
+     "x": "Nó chỉ khai báo tệp stylesheet ngoài."
+    },
+    {
+     "k": "D",
+     "x": "Nó là điều kiện bộ chọn áp dụng cho phần tử a hiện có."
+    }
+   ],
+   "ans": "D",
+   "exp": "Lớp giả bổ sung điều kiện khớp bộ chọn, không tạo node HTML."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F015",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Tính trọng số của bộ chọn kết hợp.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · Cách tính điểm",
+   "source_section": "key",
+   "source_topic": "Cách tính điểm",
+   "q": "Theo hệ điểm giản lược bài học, bộ chọn #menu a:hover có trọng số bao nhiêu?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "111 điểm"
+    },
+    {
+     "k": "B",
+     "x": "21 điểm"
+    },
+    {
+     "k": "C",
+     "x": "110 điểm"
+    },
+    {
+     "k": "D",
+     "x": "101 điểm"
+    }
+   ],
+   "ans": "A",
+   "exp": "#menu góp 100, a góp 1 và :hover góp 10, tổng 111."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F016",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng so sánh ID và class.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · Specificity",
+   "source_section": "key",
+   "source_topic": "Specificity",
+   "q": "Với HTML <p id=\"intro\" class=\"note\">Xin chào</p>, CSS #intro {color:red;} .note {color:blue;} cùng nguồn/layer, không có !important. Màu chữ áp dụng là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "black"
+    },
+    {
+     "k": "B",
+     "x": "red"
+    },
+    {
+     "k": "C",
+     "x": "Không hiển thị chữ."
+    },
+    {
+     "k": "D",
+     "x": "blue"
+    }
+   ],
+   "ans": "B",
+   "exp": "ID có specificity cao hơn class trong trường hợp cùng điều kiện cascade."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F017",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng phần tử giả tạo nội dung trước.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · ::before",
+   "source_section": "key",
+   "source_topic": "::before",
+   "q": "Muốn thêm ký hiệu sao trước nội dung mỗi đoạn class=\"canhbao\", CSS nào phù hợp?",
+   "opts": [
+    {
+     "k": "A",
+     "x": ".canhbao::after { content: \"★\"; }"
+    },
+    {
+     "k": "B",
+     "x": ".canhbao:first-child { content: \"★\"; }"
+    },
+    {
+     "k": "C",
+     "x": ".canhbao::before { content: \"★\"; }"
+    },
+    {
+     "k": "D",
+     "x": ".canhbao:hover { content: \"★\"; }"
+    }
+   ],
+   "ans": "C",
+   "exp": "::before với content tạo ký hiệu trước nội dung, còn ::after ở sau."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F018",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Vận dụng lớp giả tương tác điều khiển form.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · :focus",
+   "source_section": "key",
+   "source_topic": ":focus",
+   "q": "Một form muốn viền ô input đậm lên khi ô nhận tiêu điểm bàn phím. Quy tắc nào hợp lý?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "input:first-child { border: 2px solid blue; }"
+    },
+    {
+     "k": "B",
+     "x": "input:visited { border: 2px solid blue; }"
+    },
+    {
+     "k": "C",
+     "x": "input::first-letter { border: 2px solid blue; }"
+    },
+    {
+     "k": "D",
+     "x": "input:focus { border: 2px solid blue; }"
+    }
+   ],
+   "ans": "D",
+   "exp": ":focus khớp trạng thái có tiêu điểm, hỗ trợ nhìn vị trí đang nhập."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F019",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Phân tích ba vector specificity cạnh tranh.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · Specificity",
+   "source_section": "key",
+   "source_topic": "Specificity",
+   "q": "Cho <main id=\"main\"><p class=\"info\">Thông tin</p></main>, ba quy tắc cùng nguồn/layer, không !important: #main p {color:red;} #main .info {color:green;} main p.info {color:blue;}. Màu cuối cùng là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "green"
+    },
+    {
+     "k": "B",
+     "x": "blue"
+    },
+    {
+     "k": "C",
+     "x": "black"
+    },
+    {
+     "k": "D",
+     "x": "red"
+    }
+   ],
+   "ans": "A",
+   "exp": "#main .info có 1 ID, 1 class; #main p có 1 ID, 1 tên thẻ; main p.info không có ID. Quy tắc thứ hai có specificity cao nhất."
+  },
+  {
+   "id": "DRAFT-T12-B17-MC-F020",
+   "lesson": "ICT12_B17",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Kết hợp kiểm tra điều kiện khớp, hòa specificity và thứ tự nguồn.",
+   "source_reference": "data/lessons/ICT12_B17.js · sec.key · Rule Order",
+   "source_section": "key",
+   "source_topic": "Rule Order",
+   "q": "Cho <section id=\"news\"><p class=\"note\">Tin</p></section>, CSS theo thứ tự #news p.note { color:red; } #news .note p { color:green; } section#news .note { color:blue; }. Cùng nguồn/layer và không !important. Màu cuối là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "red"
+    },
+    {
+     "k": "B",
+     "x": "blue"
+    },
+    {
+     "k": "C",
+     "x": "black"
+    },
+    {
+     "k": "D",
+     "x": "green"
+    }
+   ],
+   "ans": "B",
+   "exp": "Quy tắc giữa không khớp vì p không có p hậu duệ. Quy tắc đầu và cuối đều 1 ID, 1 class, 1 tên thẻ; khai báo cuối thắng."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F001",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện chức năng đầu trang.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Đầu trang",
+   "source_section": "key",
+   "source_topic": "Đầu trang",
+   "q": "Khu vực nào của bố cục web thường chứa logo và tên website?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Biểu mẫu đăng ký"
+    },
+    {
+     "k": "B",
+     "x": "Content chính"
+    },
+    {
+     "k": "C",
+     "x": "Footer"
+    },
+    {
+     "k": "D",
+     "x": "Header"
+    }
+   ],
+   "ans": "D",
+   "exp": "Header thường giới thiệu danh tính của trang hoặc website."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F002",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết chức năng thanh điều hướng.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Thanh điều hướng",
+   "source_section": "key",
+   "source_topic": "Thanh điều hướng",
+   "q": "Thành phần nào giúp người dùng chuyển giữa các trang và chuyên mục website?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Thanh điều hướng"
+    },
+    {
+     "k": "B",
+     "x": "Ảnh đại diện video"
+    },
+    {
+     "k": "C",
+     "x": "Vùng đệm trong các hộp"
+    },
+    {
+     "k": "D",
+     "x": "Khung chân trang lưu bản quyền"
+    }
+   ],
+   "ans": "A",
+   "exp": "Thanh điều hướng tập hợp các liên kết đến đích cần truy cập."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F003",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện chức năng chân trang.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Chân trang",
+   "source_section": "key",
+   "source_topic": "Chân trang",
+   "q": "Thông tin liên hệ và ghi chú bản quyền thường được đặt ở đâu trong bố cục web?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Tệp định dạng CSS"
+    },
+    {
+     "k": "B",
+     "x": "Footer"
+    },
+    {
+     "k": "C",
+     "x": "Phần title của mọi liên kết"
+    },
+    {
+     "k": "D",
+     "x": "Thuộc tính src của ảnh đầu trang"
+    }
+   ],
+   "ans": "B",
+   "exp": "Footer là khu vực cuối trang thường chứa thông tin liên hệ và ghi chú."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F004",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết thẻ vùng chứa.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · thẻ khối",
+   "source_section": "key",
+   "source_topic": "thẻ khối",
+   "q": "Trong cách thiết kế khung trình bày nêu trong học liệu, thẻ nào thường dùng chia các vùng bố cục HTML?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "option"
+    },
+    {
+     "k": "B",
+     "x": "video"
+    },
+    {
+     "k": "C",
+     "x": "div"
+    },
+    {
+     "k": "D",
+     "x": "title"
+    }
+   ],
+   "ans": "C",
+   "exp": "div tạo vùng chứa tổng quát để nhóm các phần tử."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F005",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết cách nhóm phần tử dùng chung định dạng.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · class",
+   "source_section": "key",
+   "source_topic": "class",
+   "q": "Thuộc tính HTML nào phù hợp gán cùng tên nhóm cho nhiều thẻ div cần cùng kiểu trình bày?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "id bắt buộc giống nhau"
+    },
+    {
+     "k": "B",
+     "x": "href"
+    },
+    {
+     "k": "C",
+     "x": "src"
+    },
+    {
+     "k": "D",
+     "x": "class"
+    }
+   ],
+   "ans": "D",
+   "exp": "class tái sử dụng nhiều lần trong tài liệu và dùng làm bộ chọn nhóm."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F006",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện tiêu chí nội dung.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Tiêu chí đánh giá",
+   "source_section": "key",
+   "source_topic": "Tiêu chí đánh giá",
+   "q": "Tiêu chí nội dung của website trường học yêu cầu yếu tố nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Thông tin đúng chủ đề, chính xác và nguồn media phù hợp."
+    },
+    {
+     "k": "B",
+     "x": "Luôn chèn thật nhiều phông và màu tương phản yếu."
+    },
+    {
+     "k": "C",
+     "x": "Chỉ có trang chủ, không cần liên kết."
+    },
+    {
+     "k": "D",
+     "x": "Chỉ tăng số lượng ảnh không cần biết nguồn."
+    }
+   ],
+   "ans": "A",
+   "exp": "Chất lượng nội dung và nguồn hợp pháp quan trọng, không đồng nhất với số lượng trang/ảnh."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F007",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết vai trò của tệp trang chủ.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Tạo trang phụ",
+   "source_section": "key",
+   "source_topic": "Tạo trang phụ",
+   "q": "Trong cấu trúc website tĩnh của dự án, index.html thường có vai trò gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Tệp ảnh logo"
+    },
+    {
+     "k": "B",
+     "x": "Tài liệu trang chủ"
+    },
+    {
+     "k": "C",
+     "x": "Tệp định dạng CSS"
+    },
+    {
+     "k": "D",
+     "x": "Tệp dữ liệu âm thanh"
+    }
+   ],
+   "ans": "B",
+   "exp": "index.html là tên thông dụng dành cho trang chủ dự án."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F008",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích lợi ích dùng khung trình bày thống nhất.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Tính đồng bộ",
+   "source_section": "key",
+   "source_topic": "Tính đồng bộ",
+   "q": "Vì sao chia sẻ cùng stylesheet và cấu trúc đầu/trang chân giúp các trang con nhất quán?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Trang con luôn trùng toàn bộ văn bản trang chủ."
+    },
+    {
+     "k": "B",
+     "x": "Tệp CSS tự đồng bộ tất cả nội dung bài viết."
+    },
+    {
+     "k": "C",
+     "x": "Các quy tắc và bố cục chung tạo trải nghiệm nhận diện và điều hướng giống nhau."
+    },
+    {
+     "k": "D",
+     "x": "Mỗi trang tự sinh menu mới theo tên tệp."
+    }
+   ],
+   "ans": "C",
+   "exp": "Định dạng và bố cục chung giảm sai lệch giao diện, nội dung vẫn có thể riêng."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F009",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Hiểu cách đánh giá điều hướng độc lập hình thức.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Tiêu chí đánh giá",
+   "source_section": "key",
+   "source_topic": "Tiêu chí đánh giá",
+   "q": "Một trang có bố cục đẹp nhưng các liên kết trở về trang chủ ở trang con hỏng. Tiêu chí nào bị ảnh hưởng trực tiếp?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chỉ kiểu đường viền hộp."
+    },
+    {
+     "k": "B",
+     "x": "Chỉ số lượng ảnh minh họa."
+    },
+    {
+     "k": "C",
+     "x": "Chỉ màu sắc của văn bản."
+    },
+    {
+     "k": "D",
+     "x": "Cấu trúc và khả năng kết nối hai chiều."
+    }
+   ],
+   "ans": "D",
+   "exp": "Liên kết gãy giữa các trang phá vỡ điều hướng, dù hình thức vẫn đẹp."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F010",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích lựa chọn lớp cho bố cục dùng chung.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Tạo các khối con",
+   "source_section": "key",
+   "source_topic": "Tạo các khối con",
+   "q": "Khi hai hộp tin nổi bật cần kiểu giống nhau nhưng nội dung khác nhau, gán chung class=\"news\" phù hợp hơn gán chung id=\"news\" vì sao?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "class tái sử dụng cho nhiều phần tử, còn id cần duy nhất trong tài liệu."
+    },
+    {
+     "k": "B",
+     "x": "id không bao giờ có thể dùng trong CSS."
+    },
+    {
+     "k": "C",
+     "x": "class chỉ dùng cho một thẻ đầu tiên."
+    },
+    {
+     "k": "D",
+     "x": "class thay thế toàn bộ nội dung của hai hộp."
+    }
+   ],
+   "ans": "A",
+   "exp": "Class cho phép định dạng nhóm và id định danh riêng."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F011",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Hiểu yêu cầu tôn trọng bản quyền trong dự án thực hành.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Tiêu chí đánh giá",
+   "source_section": "key",
+   "source_topic": "Tiêu chí đánh giá",
+   "q": "Khi chọn ảnh cho website dự án trường, cách làm nào phù hợp hơn?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Sử dụng mọi ảnh tìm thấy mà không cần xem điều kiện sử dụng."
+    },
+    {
+     "k": "B",
+     "x": "Sử dụng ảnh tự tạo hoặc được phép, ghi nguồn theo yêu cầu giấy phép."
+    },
+    {
+     "k": "C",
+     "x": "Gỡ tên tác giả trong ảnh để tránh thông tin thừa."
+    },
+    {
+     "k": "D",
+     "x": "Chỉ ghi nguồn sau khi có khiếu nại."
+    }
+   ],
+   "ans": "B",
+   "exp": "Tôn trọng quyền sử dụng và ghi công phù hợp yêu cầu nguồn media."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F012",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Hiểu ý nghĩa bước kiểm tra và nghiệm thu.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Quy trình",
+   "source_section": "key",
+   "source_topic": "Quy trình",
+   "q": "Vì sao cần mở từng trang trên trình duyệt và thử các liên kết sau khi xây dựng dự án?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Để biến tất cả HTML thành một tệp CSS."
+    },
+    {
+     "k": "B",
+     "x": "Để tự động phát hành website ra Internet."
+    },
+    {
+     "k": "C",
+     "x": "Để phát hiện đường dẫn hoặc bố cục không đúng trong tình huống sử dụng thực tế."
+    },
+    {
+     "k": "D",
+     "x": "Để trình duyệt tự sửa mọi lỗi CSS và HTML trong tệp."
+    }
+   ],
+   "ans": "C",
+   "exp": "Kiểm thử đi qua đường dẫn giúp phát hiện lỗi tích hợp và xác nhận khả năng sử dụng."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F013",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng Flexbox cho bố cục hai cột.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · CSS Flexbox",
+   "source_section": "key",
+   "source_topic": "CSS Flexbox",
+   "q": "Một div class=\"row\" chứa hai div class=\"col\". Muốn hai cột 45% rộng nằm hàng ngang, khoảng trống giữa được phân bố trong bố cục mặc định, không có quy tắc khác. CSS nào phù hợp?",
+   "opts": [
+    {
+     "k": "A",
+     "x": ".row { display:block; } .col { width:45%; }"
+    },
+    {
+     "k": "B",
+     "x": ".row { display:flex; } .col { width:100%; }"
+    },
+    {
+     "k": "C",
+     "x": ".col { display:flex; width:100%; }"
+    },
+    {
+     "k": "D",
+     "x": ".row { display:flex; justify-content:space-between; } .col { width:45%; }"
+    }
+   ],
+   "ans": "D",
+   "exp": "Flex trên cha tổ chức các con ngang, hai cột 45% tổng 90% và space-between phân bổ phần còn lại."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F014",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng CSS cho đúng vùng bố cục được gán class.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Phân chia bố cục",
+   "source_section": "key",
+   "source_topic": "Phân chia bố cục",
+   "q": "Một nhóm muốn .footer có nền tối chữ trắng, .nav giữ nguyên. Quy tắc nào chỉ trực tiếp chọn đúng vùng footer được gán class=\"footer\"?",
+   "opts": [
+    {
+     "k": "A",
+     "x": ".footer { color:white; background-color:#222; }"
+    },
+    {
+     "k": "B",
+     "x": "#footer { color:white; background-color:#222; }"
+    },
+    {
+     "k": "C",
+     "x": "div { color:white; background-color:#222; }"
+    },
+    {
+     "k": "D",
+     "x": ".nav { color:white; background-color:#222; }"
+    }
+   ],
+   "ans": "A",
+   "exp": "Bộ chọn .footer khớp phần tử mang lớp footer, không trực tiếp chọn tất cả div."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F015",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng điều hướng hai chiều với cấp thư mục khác.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Tạo trang phụ",
+   "source_section": "key",
+   "source_topic": "Tạo trang phụ",
+   "q": "Trang chủ /club/index.html cần kết nối tới /club/activities/sport.html và trang sport phải có liên kết trở về trang chủ bằng đường dẫn tương đối. Cặp href nào đúng theo thứ tự?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "activities/sport.html và activities/index.html"
+    },
+    {
+     "k": "B",
+     "x": "activities/sport.html và ../index.html"
+    },
+    {
+     "k": "C",
+     "x": "sport.html và index.html"
+    },
+    {
+     "k": "D",
+     "x": "../activities/sport.html và ../index.html"
+    }
+   ],
+   "ans": "B",
+   "exp": "Từ trang chủ xuống thư mục activities, từ sport trở lên thư mục club."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F016",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Phân tích phối hợp phần trăm, khoảng cách cột và kích thước bố cục.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Phân chia bố cục",
+   "source_section": "key",
+   "source_topic": "Phân chia bố cục",
+   "q": "Vùng .row rộng 1000px, dùng flex không co giãn, hai cột có width: 42% và 52%, box-sizing:border-box, không lề, gap:40px. Tình trạng nào đúng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Hai cột và gap chiếm 1020px, tràn 20px."
+    },
+    {
+     "k": "B",
+     "x": "Hai cột chiếm 940px, nhưng gap làm tổng thành 1000px."
+    },
+    {
+     "k": "C",
+     "x": "Hai cột và gap chiếm 980px, còn dư 20px."
+    },
+    {
+     "k": "D",
+     "x": "Hai cột chiếm 1000px, gap không tính vào bố cục."
+    }
+   ],
+   "ans": "C",
+   "exp": "Hai cột rộng 420px+520px, cộng gap 40px là 980px."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-F017",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Chẩn đoán nhiều lỗi tích hợp cùng nguyên nhân và sửa đúng cả hai.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Tiêu chí đánh giá",
+   "source_section": "key",
+   "source_topic": "Tiêu chí đánh giá",
+   "q": "Website có /club/index.html, /club/activities/sport.html, /club/css/common.css. Trang sport có link CSS href=\"css/common.css\" và menu về index href=\"index.html\"; nội dung khác không lỗi. Phương án sửa đồng thời định dạng và điều hướng đúng là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Tại sport, giữ CSS và chỉ thay menu bằng #index.html."
+    },
+    {
+     "k": "B",
+     "x": "Tại sport, sửa CSS thành ../../css/common.css và menu thành index.html."
+    },
+    {
+     "k": "C",
+     "x": "Xóa CSS khỏi sport, sao chép định dạng vào tiêu đề của menu."
+    },
+    {
+     "k": "D",
+     "x": "Tại sport, sửa CSS thành ../css/common.css và menu thành ../index.html; giữ cấu trúc thư mục."
+    }
+   ],
+   "ans": "D",
+   "exp": "Hai đường dẫn ban đầu sai vì tính từ activities; lùi một cấp khôi phục stylesheet chung và điều hướng về trang chủ."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-P001",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết cách chia sẻ tệp định dạng giữa các trang.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Tính đồng bộ",
+   "source_section": "key",
+   "source_topic": "Tính đồng bộ",
+   "q": "Phương án nào cho phép nhiều trang HTML dùng chung một tệp định dạng CSS?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Mỗi trang dùng <script src=\"style.css\"></script>."
+    },
+    {
+     "k": "B",
+     "x": "Mỗi trang sao chép nội dung CSS vào thuộc tính title."
+    },
+    {
+     "k": "C",
+     "x": "Mỗi trang dùng <link rel=\"stylesheet\" href=\"style.css\"> với đường dẫn phù hợp."
+    },
+    {
+     "k": "D",
+     "x": "Chỉ trang chủ khai báo CSS, các trang khác không cần liên kết."
+    }
+   ],
+   "ans": "C",
+   "exp": "Thẻ link rel=stylesheet nạp tệp CSS ngoài, giúp định dạng nhất quán trên nhiều trang."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-P002",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích thiết lập flex trên phần tử cha.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Kỹ thuật Flexbox",
+   "source_section": "key",
+   "source_topic": "Kỹ thuật Flexbox",
+   "q": "Trong CSS .cards { display: flex; }, không có thiết lập flex-direction hoặc CSS khác, các phần tử con trực tiếp được dàn theo hướng chính mặc định nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Theo cột dọc (column)."
+    },
+    {
+     "k": "B",
+     "x": "Theo hàng ngang (row)."
+    },
+    {
+     "k": "C",
+     "x": "Theo hàng ngang đảo thứ tự (row-reverse)."
+    },
+    {
+     "k": "D",
+     "x": "Theo cột dọc đảo thứ tự (column-reverse)."
+    }
+   ],
+   "ans": "B",
+   "exp": "Flexbox mặc định dùng flex-direction: row, bố trí các phần tử con theo trục ngang trong bố cục thông thường."
+  },
+  {
+   "id": "DRAFT-T12-B18-MC-P003",
+   "lesson": "ICT12_B18",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Vận dụng đường dẫn tương đối trong website nhiều trang.",
+   "source_reference": "data/lessons/ICT12_B18.js · sec.key · Tạo trang phụ và liên kết",
+   "source_section": "key",
+   "source_topic": "Tạo trang phụ và liên kết",
+   "q": "Các tệp index.html, the_thao.html và style.css nằm cùng thư mục. Trang the_thao.html cần liên kết về trang chủ và dùng CSS chung. Cặp giá trị href nào đúng, theo thứ tự?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "index.html và style.css"
+    },
+    {
+     "k": "B",
+     "x": "the_thao.html và index.html"
+    },
+    {
+     "k": "C",
+     "x": "style.css và the_thao.html"
+    },
+    {
+     "k": "D",
+     "x": "../index.html và ../style.css"
+    }
+   ],
+   "ans": "A",
+   "exp": "Các tệp cùng thư mục nên sử dụng đường dẫn tương đối trực tiếp index.html và style.css."
+  }
+ ]
+}

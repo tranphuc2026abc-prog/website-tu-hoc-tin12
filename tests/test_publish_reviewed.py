@@ -87,5 +87,13 @@ class PublishReviewedTest(unittest.TestCase):
             self.assertNotIn('review', rv[0])
 
 
+    def test_review_batch_is_verbatim_subset_of_drafts(self):
+        for path in sorted((ROOT / 'docs/audit/review-batches').glob('TIN12_*.json')):
+            batch = load_drafts([path])
+            self.assertTrue(batch, path.name)
+            for qid, q in batch.items():
+                self.assertEqual(digest(q), digest(self.drafts[qid]), qid)
+
+
 if __name__ == '__main__':
     unittest.main()
