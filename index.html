@@ -6,41 +6,48 @@
 <meta name="theme-color" content="#101f49">
 <meta name="description" content="Không gian tự học Tin học THPT – chọn khối, học bài, ôn tập và luyện tập.">
 <title>Tự học Tin học THPT</title>
-<link rel="stylesheet" href="assets/css/style.css?v=20261125-wide-banner">
+<link rel="stylesheet" href="assets/css/style.css?v=20261227-g6">
 <link rel="stylesheet" href="assets/css/multigrade.css?v=20261122-full-banner">
-</head>
+<link rel="manifest" href="manifest.webmanifest"><script src="assets/js/offline.js" defer></script></head>
 <body>
-<div class="site-banner">
+<a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+<div class="site-banner" role="region" aria-label="Giới thiệu website">
   <img class="site-banner-art" src="assets/images/banner-tin-hoc-10-12.webp" width="2048" height="682" fetchpriority="high" alt="Website tự học Tin học 10, 11 và 12 của Trường THCS &amp; THPT Phạm Kiệt">
 </div>
 <header class="top"><div class="bar-in"><a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span class="brand-copy"><strong>TỰ HỌC TIN HỌC THPT</strong><small>KHỐI 10 · 11 · 12</small></span></a><a class="btn" id="ktc-link" href="https://ktc-ai-tutor-staging.tranphuc2026abc.workers.dev/">Trợ lý AI KTC</a></div></header>
-<main class="wrap portal">
+<main id="main-content" tabindex="-1" class="wrap portal">
 <section class="portal-hero">
   <h1>Chọn khối lớp</h1>
 </section>
 <section id="continue-card" class="continue-card" hidden aria-live="polite"></section>
 <section class="grade-grid" aria-label="Chọn khối lớp">
-<a class="grade-card grade-10" href="course.html?grade=10"><span class="grade-number" aria-hidden="true">10</span><span class="grade-copy"><strong class="grade-title">Tin học 10</strong><span class="grade-count">34 bài học</span><span class="grade-desc">Dữ liệu · Internet · Đồ họa · Python</span><span class="grade-open">Vào học <span aria-hidden="true">→</span></span></span></a>
+<a class="grade-card grade-10" href="course.html?grade=10"><span class="grade-number" aria-hidden="true">10</span><span class="grade-copy"><strong class="grade-title">Tin học 10</strong><span class="grade-count">34 bài trong kho (30 mỗi định hướng)</span><span class="grade-desc">Dữ liệu · Internet · Đồ họa · Python</span><span class="grade-open">Vào học <span aria-hidden="true">→</span></span></span></a>
 <a class="grade-card grade-11" href="course.html?grade=11"><span class="grade-number" aria-hidden="true">11</span><span class="grade-copy"><strong class="grade-title">Tin học 11</strong><span class="grade-count">31 bài học</span><span class="grade-desc">Hệ điều hành · Cơ sở dữ liệu · Đồ họa · Phim</span><span class="grade-open">Vào học <span aria-hidden="true">→</span></span></span></a>
 <a class="grade-card grade-12" href="course.html?grade=12"><span class="grade-number" aria-hidden="true">12</span><span class="grade-copy"><strong class="grade-title">Tin học 12</strong><span class="grade-count">28 bài học</span><span class="grade-desc">AI · Mạng · Giải quyết vấn đề · Ứng dụng</span><span class="grade-open">Vào học <span aria-hidden="true">→</span></span></span></a>
 </section>
 <section class="locked-note" aria-label="Ôn thi tốt nghiệp THPT"><span><strong>Ôn thi tốt nghiệp THPT – Tin học</strong><small>Xem đề gốc và làm bài thi thử có chấm điểm với 96 mã đề năm 2025–2026.</small></span><a class="btn pri" href="de-thi-tot-nghiep.html">Mở khu ôn thi</a></section>
+<section class="locked-note" aria-label="Công cụ học tập"><span><strong>Công cụ học tập</strong><small>Tra cứu chương trình, thực hành lập trình và kiểm tra số câu theo ma trận.</small></span><div class="row"><a class="btn" href="curriculum.html">PPCT</a><a class="btn" href="lab.html">Phòng thực hành</a><a class="btn" href="matrix.html">Tạo đề nháp</a></div></section>
 <script>
 (() => {
   const card = document.getElementById('continue-card');
   const grades = ['10', '11', '12'];
+  let userId=null;
+  try{userId=JSON.parse(localStorage.getItem('tin12.supabase.session')||'null')?.user?.id||null;}catch(_){}
+  const candidates=[];
   for (const grade of grades) {
     try {
-      const saved = JSON.parse(localStorage.getItem('tin' + grade + '.v1') || 'null');
-      if (!saved || !saved.last) continue;
-      const link = document.createElement('a');
-      link.className = 'continue-link';
-      link.href = 'course.html?grade=' + grade + '#/lesson/' + encodeURIComponent(saved.last);
-      link.innerHTML = '<span class="continue-mark" aria-hidden="true">▶</span><span><strong>Tiếp tục học · Khối ' + grade + '</strong><small>Mở bài học gần nhất trên thiết bị này</small></span><span aria-hidden="true">→</span>';
-      card.append(link);
-      card.hidden = false;
-      break;
+      const saved=JSON.parse(localStorage.getItem('tin'+grade+'.v1'+(userId?'.user.'+userId:''))||'null');
+      if(!saved?.last || !new RegExp('^(ICT|CS)'+grade+'_B\\d+$').test(saved.last))continue;
+      candidates.push({grade,id:saved.last,time:Number(saved.les?.[saved.last]?.o)||0});
     } catch (_) {}
+  }
+  const recent=candidates.sort((a,b)=>b.time-a.time)[0];
+  if(recent){
+      const link=document.createElement('a');
+      link.className='continue-link';
+      link.href='course.html?grade='+recent.grade+'#/lesson/'+encodeURIComponent(recent.id);
+      link.innerHTML='<span class="continue-mark" aria-hidden="true">▶</span><span><strong>Tiếp tục học · Khối '+recent.grade+'</strong><small>Mở bài học gần nhất của tài khoản trên thiết bị này</small></span><span aria-hidden="true">→</span>';
+      card.append(link);card.hidden=false;
   }
 })();
 </script>

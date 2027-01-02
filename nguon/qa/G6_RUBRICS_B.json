@@ -1,0 +1,802 @@
+{
+  "schema": 1,
+  "review_status": "needs-teacher-review",
+  "questions": {
+    "ICT10_B16": {
+      "B16_GOC_TLN_01": {
+        "type": "short",
+        "before": "f083c48bbfeaadde530b7cb843d2318afd01723970268ae2da0248080e58f2c0",
+        "after": {
+          "q": "Trong chế độ gõ lệnh trực tiếp (Shell) của Python, kí hiệu dấu nhắc lệnh mặc định gồm 3 dấu nào?",
+          "hint": ">>>",
+          "pts": [
+            "Đáp án/kết quả: >>>"
+          ]
+        }
+      },
+      "B16_GOC_TLN_02": {
+        "type": "short",
+        "before": "7c8af4159b1665ae8da6450ce0156a7101e00760853525c11c91cd67ec77d711",
+        "after": {
+          "q": "Kết quả của lệnh >>> 10 + 7/2 trong Python là giá trị nào?",
+          "hint": "13.5",
+          "pts": [
+            "Đáp án/kết quả: 13.5"
+          ]
+        }
+      },
+      "B16_GOC_TL_01": {
+        "type": "essay",
+        "before": "3c412c3874c764084d8da6718b64d740bf35e21d5aca4be441831195eb638c56",
+        "after": {
+          "q": "So sánh điểm giống nhau và khác nhau giữa chế độ gõ lệnh trực tiếp và chế độ soạn thảo chương trình trong môi trường lập trình Python.",
+          "hint": "- Giống nhau: Đều sử dụng cú pháp Python, hỗ trợ kiểm tra lỗi cú pháp và thực thi lệnh Python. - Khác nhau: Chế độ gõ lệnh trực tiếp gõ từng lệnh sau dấu nhắc >>> và nhấn Enter là chạy ngay (dùng tính toán, thử nghiệm nhanh, không lưu thành tệp chương trình); chế độ soạn thảo cho phép viết nhiều dòng lệnh, lưu thành tệp .py và chạy toàn bộ chương trình (Run/F5) nhiều lần.",
+          "pts": [
+            "Cả hai thực thi cú pháp Python",
+            "Shell thử lệnh ngay theo từng dòng/khối",
+            "Tệp .py lưu chương trình nhiều dòng, chạy lại và chỉnh sửa"
+          ]
+        }
+      },
+      "B16_GOC_TL_02": {
+        "type": "essay",
+        "before": "a0828367f10e2a56c7559618d9e2e05190aeb6a9aabc0fa67c508ebe8dad7760",
+        "after": {
+          "q": "Hai lệnh sau trong Python có lỗi không? Giải thích vì sao: a) >>> 3 + *5   b) >>> \"Bạn là học sinh, bạn tên là \"Nguyễn Việt Anh\"\"",
+          "hint": "Cả hai lệnh đều bị lỗi cú pháp (SyntaxError). Lệnh (a) sai vì đặt hai phép toán + và * cạnh nhau không có toán hạng ở giữa. Lệnh (b) sai vì dùng dấu nháy kép ở trong xâu cũng được bao bởi dấu nháy kép, làm Python hiểu nhầm kết thúc xâu sớm trước chữ Nguyễn Việt Anh (cách sửa: dùng nháy đơn bao ngoài hoặc dùng dấu \\\" bên trong).",
+          "pts": [
+            "Giải thích hai toán tử + và * đứng cạnh nhau thiếu toán hạng",
+            "Xác định nháy kép lồng sai",
+            "Đưa hai ví dụ sửa cú pháp hợp lệ"
+          ]
+        }
+      },
+      "B16_BS_TLN_01": {
+        "type": "short",
+        "before": "3f199c2fcb877e972a05793dc52d3e4adeeed8ce0269dad9bb388326764eb7b9",
+        "after": {
+          "q": "Chương trình chuyên dụng dùng để chuyển đổi mã nguồn viết bằng ngôn ngữ lập trình bậc cao sang ngôn ngữ máy gọi là gì?",
+          "hint": "Chương trình dịch",
+          "pts": [
+            "Đáp án/kết quả: Chương trình dịch"
+          ]
+        }
+      },
+      "B16_BS_TLN_02": {
+        "type": "short",
+        "before": "4cde175873be465d1e1e348fd17619da867cbe66cd4802c3f89e4dd9ab264886",
+        "after": {
+          "q": "Viết kết quả chính xác hiện trên màn hình khi chạy lệnh: print(\"2*3=\", 2*3)",
+          "hint": "2*3= 6",
+          "pts": [
+            "Đáp án/kết quả: 2*3= 6"
+          ]
+        }
+      },
+      "B16_BS_TL_01": {
+        "type": "essay",
+        "before": "41585eaad6d9eaea6cd5244f8c3271482702ad429b0b9182f941b21c020ec022",
+        "after": {
+          "q": "Viết câu lệnh Python in ra màn hình bài thơ 4 dòng sau chỉ bằng một lệnh print() duy nhất:\nKhông có việc gì khó\nChỉ sợ lòng không bền\nĐào núi và lấp biển\nQuyết chí ắt làm nên",
+          "hint": "print(\"\"\"Không có việc gì khó\nChỉ sợ lòng không bền\nĐào núi và lấp biển\nQuyết chí ắt làm nên\"\"\")",
+          "pts": [
+            "Dùng đúng một lệnh print với xâu nhiều dòng hoặc ký tự xuống dòng",
+            "Đầu ra có đúng bốn dòng theo đề, đúng thứ tự",
+            "Không in thêm ký hiệu dấu nháy"
+          ]
+        }
+      }
+    },
+    "ICT10_B17": {
+      "B17_GOC_TLN_01": {
+        "type": "short",
+        "before": "1ec1940160ec056684575ab5a0fa105c896f3826900d3c5648ce4358d97a7390",
+        "after": {
+          "q": "Sau các lệnh sau, biến x và y nhận giá trị lần lượt là bao nhiêu?\n>>> x = 10\n>>> y = x**2 - 1\n>>> x = x/2 + y",
+          "hint": "x = 104.0, y = 99",
+          "pts": [
+            "Đáp án/kết quả: x = 104.0, y = 99"
+          ]
+        }
+      },
+      "B17_GOC_TLN_02": {
+        "type": "short",
+        "before": "7df60ba8569f0cba2e38d1472ceb5366fd69e35e3b8ceec7c0bd3f683cce5985",
+        "after": {
+          "q": "Sau hai lệnh >>> a, b = 2, 3 và >>> a, b = a+b, a-b thì giá trị của a và b lần lượt là bao nhiêu?",
+          "hint": "a = 5, b = -1",
+          "pts": [
+            "Đáp án/kết quả: a = 5, b = -1"
+          ]
+        }
+      },
+      "B17_GOC_TL_01": {
+        "type": "essay",
+        "before": "114f98916e6323ea55d8a2eb76c9ae55b0b6c2e519e8ccff143e63aeddc2519d",
+        "after": {
+          "q": "Trong các tên biến sau, tên nào hợp lệ, tên nào KHÔNG hợp lệ trong Python? Giải thích rõ lý do: _if, global, nolocal, return, true.",
+          "hint": "- Hợp lệ: _if (có dấu gạch dưới nên không trùng từ khóa if), nolocal (không phải từ khóa, từ khóa đúng là nonlocal), true (viết thường nên không trùng từ khóa True). - Không hợp lệ: global, return (đều là từ khóa của Python).",
+          "pts": [
+            "Chỉ ra _if, nolocal, true là định danh hợp lệ",
+            "global và return là từ khóa, không dùng làm tên",
+            "Phân biệt hợp lệ về cú pháp với biến đã được gán giá trị"
+          ]
+        }
+      },
+      "B17_GOC_TL_02": {
+        "type": "essay",
+        "before": "ec9006435bfa31a13cf546e1cf417fd94bd129f63bdc66ec44470d41e0ec1583",
+        "after": {
+          "q": "Viết các lệnh Python để đổi số giây ss cho trước (ví dụ ss = 684500) sang số ngày, giờ, phút, giây và in kết quả ra màn hình.",
+          "hint": "ss = 684500\nngay = ss // 86400\ncon_lai = ss % 86400\ngio = con_lai // 3600\ncon_lai = con_lai % 3600\nphut = con_lai // 60\ngiay = con_lai % 60\nprint(ss, \"giây =\", ngay, \"ngày\", gio, \"giờ\", phut, \"phút\", giay, \"giây\")",
+          "pts": [
+            "Tính ngày bằng chia nguyên 86400 và phần dư",
+            "Chia phần dư cho 3600, 60, lấy giây còn lại",
+            "Kiểm tra 684500 bằng 7 ngày 22 giờ 8 phút 20 giây"
+          ]
+        }
+      },
+      "B17_BS_TLN_01": {
+        "type": "short",
+        "before": "66a70bdba67d624d353726cfd7e4f8ca05b803953a90cd8dc4ae21f376408778",
+        "after": {
+          "q": "Trong Python, từ khóa nào dùng để kiểm tra hoặc đại diện cho giá trị đúng của kiểu logic (viết chính xác chữ hoa/thường)?",
+          "hint": "True",
+          "pts": [
+            "Đáp án/kết quả: True"
+          ]
+        }
+      },
+      "B17_BS_TLN_02": {
+        "type": "short",
+        "before": "1f035406481543de962a6c47348702bf323d5dbf7636d76e7c16242a3930cd9d",
+        "after": {
+          "q": "Cho x = 3, y = 4. Giá trị của biểu thức \"\"*10 + \"Tin\"*2 là gì?",
+          "hint": "TinTin",
+          "pts": [
+            "Đáp án/kết quả: TinTin"
+          ]
+        }
+      },
+      "B17_BS_TL_01": {
+        "type": "essay",
+        "before": "b6247c3eef5faae919d74a01ddef6946844a30eede24d932413416859c465a8c",
+        "after": {
+          "q": "Giải thích vì sao hai biến `diemTB` và `diemtb` được coi là hai biến khác nhau trong Python và nêu 3 quy tắc bắt buộc khi đặt tên biến.",
+          "hint": "Python phân biệt chữ hoa và thường. Hai định danh khác nhau có thể cùng tham chiếu một đối tượng hoặc khác nhau. Tên bắt đầu bằng ký tự định danh hợp lệ hoặc _, không bắt đầu bằng chữ số và không trùng từ khóa; Python hỗ trợ chữ cái Unicode.",
+          "pts": [
+            "Giải thích Python phân biệt hoa thường, hai tên có thể tham chiếu khác nhau",
+            "Tên không bắt đầu bằng chữ số, không là từ khóa",
+            "Dùng chữ cái hoặc dấu gạch dưới và ký tự định danh hợp lệ; Unicode cũng được Python hỗ trợ"
+          ]
+        }
+      }
+    },
+    "ICT10_B18": {
+      "B18_GOC_TLN_01": {
+        "type": "short",
+        "before": "de6507dfe699deeccad7008a2891fcff7e90b9545ff84d03f6dbd1da3025cd91",
+        "after": {
+          "q": "Bạn Lan chạy đoạn lệnh:\nx = input(\"Nhập x: \")\nprint(2 * x)\nNếu Lan nhập số 5 từ bàn phím thì kết quả in ra màn hình là gì?",
+          "hint": "55",
+          "pts": [
+            "Đáp án/kết quả: 55"
+          ]
+        }
+      },
+      "B18_GOC_TLN_02": {
+        "type": "short",
+        "before": "056c97bbb5e61e72850aac59dd176509037b5133f6fc4e566bbf0809c35d9581",
+        "after": {
+          "q": "Xác định kiểu dữ liệu và giá trị của biểu thức: 13 != 8 + 5",
+          "hint": "bool, False",
+          "pts": [
+            "Đáp án/kết quả: bool, False"
+          ]
+        }
+      },
+      "B18_GOC_TL_01": {
+        "type": "essay",
+        "before": "2204cbcdc08ddea60687dfbca81b28b93bd14178065ec20cdb865c3d01929121",
+        "after": {
+          "q": "Viết chương trình Python nhập vào từ bàn phím ba số thực dương a, b, c (giả sử thỏa mãn bất đẳng thức tam giác), sau đó tính và in ra chu vi và diện tích tam giác (theo công thức Heron).",
+          "hint": "import math\na = float(input(\"Nhập cạnh a: \"))\nb = float(input(\"Nhập cạnh b: \"))\nc = float(input(\"Nhập cạnh c: \"))\nchu_vi = a + b + c\np = chu_vi / 2\ndien_tich = math.sqrt(p * (p - a) * (p - b) * (p - c))\nprint(\"Chu vi tam giác là:\", chu_vi)\nprint(\"Diện tích tam giác là:\", dien_tich)",
+          "pts": [
+            "Nhập ba số thực; theo giả thiết ba cạnh hợp lệ",
+            "Chu vi a+b+c và bán chu vi p",
+            "Căn bậc hai p(p-a)(p-b)(p-c); thử 3,4,5 được 12 và 6"
+          ]
+        }
+      },
+      "B18_GOC_TL_02": {
+        "type": "essay",
+        "before": "1e9e0f2f6edfb5fba46bb721a787ced01d78bb8e126d886c7f9c62571edde683",
+        "after": {
+          "q": "Giải thích vì sao khi cần nhập một số thực từ bàn phím để tính toán trong Python ta phải viết `float(input())` mà không viết mỗi `input()`.",
+          "hint": "Vì hàm input() luôn trả về dữ liệu kiểu xâu kí tự (str) bất kể người dùng gõ chữ hay số. Nếu không dùng float() để chuyển đổi sang kiểu số thực, các phép tính số học (như cộng với số, chia, trừ) sẽ bị lỗi TypeError hoặc cho kết quả sai (như phép * biến thành lặp xâu).",
+          "pts": [
+            "input trả str kể cả khi nhập chữ số",
+            "float chuyển chuỗi hợp lệ sang số thực",
+            "Ví dụ cộng số khác với nối xâu; giá trị không hợp lệ có thể sinh ValueError"
+          ]
+        }
+      },
+      "B18_BS_TLN_01": {
+        "type": "short",
+        "before": "61c68c41a30ad1e3936debffa40c07c7042f24332f2f846d2015534ac45882f4",
+        "after": {
+          "q": "Cho x = float(\"12.5\"). Hàm type(x) trả về tên kiểu dữ liệu viết tắt là gì?",
+          "hint": "float",
+          "pts": [
+            "Đáp án/kết quả: float"
+          ]
+        }
+      },
+      "B18_BS_TLN_02": {
+        "type": "short",
+        "before": "243743b92426846dba7365e7038cd44582c3af483e6debbd4c58f081965ac2a0",
+        "after": {
+          "q": "Tham số nào của hàm print() dùng để thay đổi kí tự kết thúc dòng (mặc định là xuống dòng '\\n')?",
+          "hint": "end",
+          "pts": [
+            "Đáp án/kết quả: end"
+          ]
+        }
+      },
+      "B18_BS_TL_01": {
+        "type": "essay",
+        "before": "2b41609fbd26256573904b0f7a31e40db4e85ccb776faf2d063b0f4d9e386127",
+        "after": {
+          "q": "Viết chương trình nhập từ bàn phím họ tên học sinh và điểm trung bình (số thực), sau đó in ra thông báo theo mẫu: \"Chúc mừng bạn <Họ tên> đạt điểm trung bình <Điểm>!\".",
+          "hint": "ho_ten = input(\"Nhập họ tên: \")\ndiem = float(input(\"Nhập điểm: \"))\nprint(f\"Chúc mừng bạn {ho_ten} đạt điểm trung bình {diem}!\")",
+          "pts": [
+            "Nhập họ tên và điểm bằng float",
+            "Ghép dữ liệu đúng mẫu thông báo",
+            "Thử với tên có khoảng trắng và điểm 8.5, không in thừa khoảng trước dấu chấm than"
+          ]
+        }
+      }
+    },
+    "ICT10_B19": {
+      "BAI19_GOC_TLN_01": {
+        "type": "short",
+        "before": "5dff1f57788ed69e8443258151cd49e27a74cc80e8b78f79d82a63c33727d9fd",
+        "after": {
+          "q": "Mỗi biểu thức sau có giá trị True hay False?\na) 100 % 4 == 0\nb) 111 // 5 != 20 or 20 % 3 != 0",
+          "hint": "a) True; b) True",
+          "pts": [
+            "Đáp án/kết quả: a) True; b) True"
+          ]
+        }
+      },
+      "BAI19_GOC_TLN_02": {
+        "type": "short",
+        "before": "90fbb76717304e2143dee4f81bd22940595c4e28c5ac652467d5aea99acb0fbe",
+        "after": {
+          "q": "Điền từ thích hợp vào chỗ trống: Khối lệnh rẽ nhánh của if được viết sau dấu .............., viết thụt lề vào và thẳng hàng.",
+          "hint": "hai chấm (:)",
+          "pts": [
+            "Đáp án/kết quả: hai chấm (:)"
+          ]
+        }
+      },
+      "BAI19_GOC_TLN_03": {
+        "type": "short",
+        "before": "c959f796a7ce38253c1ff84ff1a4626a086e4e03a7a726fe706358d4bb1f0ce9",
+        "after": {
+          "q": "Viết biểu thức lôgic trong Python ứng với mỗi câu sau:\na) Số x nằm trong khoảng (0; 10).\nb) Số y nằm ngoài đoạn [1; 2].\nc) Số z nằm trong đoạn [0; 1] hoặc [5; 10].",
+          "hint": "a) 0 < x < 10 (hoặc x > 0 and x < 10)\nb) y < 1 or y > 2\nc) (0 <= z <= 1) or (5 <= z <= 10)",
+          "pts": [
+            "Đáp án/kết quả: a) 0 < x < 10 (hoặc x > 0 and x < 10)\nb) y < 1 or y > 2\nc) (0 <= z <= 1) or (5 <= z <= 10)"
+          ]
+        }
+      },
+      "BAI19_GOC_TL_01": {
+        "type": "essay",
+        "before": "66d201a4c6dd1210856708043cb9e9e3ab956feaa6e2fe036694bb3173b203b3",
+        "after": {
+          "q": "Giá bán cam tại siêu thị tính như sau: nếu khối lượng cam mua dưới 5 kg thì giá bán là 12 000 đồng/kg, nếu khối lượng mua lớn hơn hoặc bằng 5 kg thì giá bán là 10 000 đồng/kg. Viết chương trình nhập số lượng mua (tính theo kg) sau đó tính số tiền phải trả.",
+          "hint": "x = float(input('Nhập khối lượng cam mua (kg): '))\nif x < 5:\n    tien = x * 12000\nelse:\n    tien = x * 10000\nprint('Số tiền phải trả là:', tien, 'đồng')",
+          "pts": [
+            "Nhập khối lượng số thực không âm",
+            "Nhánh dưới 5 nhân 12000; từ 5 nhân 10000",
+            "Test 4 kg=48000 và 5 kg=50000"
+          ]
+        }
+      },
+      "BAI19_GOC_TL_02": {
+        "type": "essay",
+        "before": "4bb3925de1040c34508bee15c23b2be5e723c42c74311558e999157addeb8620",
+        "after": {
+          "q": "Năm n là năm nhuận nếu giá trị n thỏa mãn điều kiện: n chia hết cho 400 hoặc n chia hết cho 4 đồng thời không chia hết cho 100. Viết chương trình nhập số năm n và cho biết n có phải là năm nhuận hay không?",
+          "hint": "n = int(input('Nhập năm: '))\nif n % 400 == 0 or (n % 4 == 0 and n % 100 != 0):\n    print('Năm', n, 'là năm nhuận')\nelse:\n    print('Năm', n, 'không phải là năm nhuận')",
+          "pts": [
+            "Nhập năm nguyên dương và xét chia hết",
+            "Viết đúng điều kiện OR 400 hoặc 4 AND không 100",
+            "In kết luận; thử 1900,2000,2024"
+          ]
+        }
+      },
+      "BAI19_GOC_TL_03": {
+        "type": "essay",
+        "before": "ab8e197a7a8c744d59aab1d6eba300f9a9ef71d83f3155b667572ba3bbd6c319",
+        "after": {
+          "q": "So sánh sự khác nhau giữa câu lệnh if dạng thiếu và câu lệnh if...else dạng đủ.",
+          "hint": "if dạng thiếu chỉ thực hiện khối lệnh khi điều kiện đúng, nếu sai thì bỏ qua. if...else dạng đủ thực hiện khối lệnh 1 khi điều kiện đúng và thực hiện khối lệnh 2 (sau else) khi điều kiện sai.",
+          "pts": [
+            "if dạng thiếu chỉ chạy khi điều kiện đúng",
+            "if/else luôn chọn đúng một trong hai nhánh",
+            "Cho ví dụ cùng điều kiện với trường hợp sai"
+          ]
+        }
+      },
+      "BAI19_BS_TLN_01": {
+        "type": "short",
+        "before": "4c567480bc321e197b759536a68fc62ad28370a299798434d933df10177c9471",
+        "after": {
+          "q": "Cho a = 4, b = 7, c = 2. Giá trị của biểu thức (a < b) and not (c > a) or (b == 5) là gì?",
+          "hint": "True",
+          "pts": [
+            "Đáp án/kết quả: True"
+          ]
+        }
+      },
+      "BAI19_BS_TL_01": {
+        "type": "essay",
+        "before": "0b7192f8979522c09c9ad98df6dc0676b12b5807dcb78c2a56b4e7eeaf824508",
+        "after": {
+          "q": "Viết chương trình nhập vào 3 số thực a, b, c dương. Kiểm tra xem 3 số đó có lập thành 3 cạnh của một tam giác không (tổng 2 cạnh bất kì luôn lớn hơn cạnh còn lại).",
+          "hint": "a = float(input('a = '))\nb = float(input('b = '))\nc = float(input('c = '))\nif a + b > c and a + c > b and b + c > a:\n    print('Là 3 cạnh của tam giác')\nelse:\n    print('Không lập thành tam giác')",
+          "pts": [
+            "Nhập hoặc kiểm tra ba số dương",
+            "So sánh đủ ba bất đẳng thức tam giác nghiêm ngặt",
+            "Thử 3,4,5 hợp lệ và 1,2,3 không hợp lệ"
+          ]
+        }
+      }
+    },
+    "ICT10_B20": {
+      "BAI20_GOC_TLN_01": {
+        "type": "short",
+        "before": "5dd43d8255bbaecb15d40169cd9dc36ecbd25764449c91fd37c2391f7e6c37f8",
+        "after": {
+          "q": "Hãy biểu diễn các dãy số sau đây bằng lệnh range() trong Python:\na) 1, 2, 3, ..., 50\nb) 5, 6, 7, 8, 9, 10\nc) 0, 1\nd) 10",
+          "hint": "a) range(1, 51); b) range(5, 11); c) range(2); d) range(10, 11)",
+          "pts": [
+            "Đáp án/kết quả: a) range(1, 51); b) range(5, 11); c) range(2); d) range(10, 11)"
+          ]
+        }
+      },
+      "BAI20_GOC_TLN_02": {
+        "type": "short",
+        "before": "22755d0ddb67ead5cdac67660e5948989f691a50a39b2d880ee726bc62c058f2",
+        "after": {
+          "q": "Đoạn chương trình sau in ra kết quả là gì (mô tả theo biến n)?\nn = int(input('Nhập số tự nhiên n: '))\nS = 0\nfor k in range(n + 1):\n    S = S + k\nprint(S * S)",
+          "hint": "Bình phương của tổng các số tự nhiên từ 0 đến n: (0 + 1 + 2 + ... + n)^2",
+          "pts": [
+            "Đáp án/kết quả: Bình phương của tổng các số tự nhiên từ 0 đến n: (0 + 1 + 2 + ... + n)^2"
+          ]
+        }
+      },
+      "BAI20_GOC_TL_01": {
+        "type": "essay",
+        "before": "08d0b768f417c9061006ba80f69513f79d964194e7d231cb1128fd4585c8f2d2",
+        "after": {
+          "q": "Viết đoạn chương trình tính tích 1 x 2 x 3 x ... x n với n là số tự nhiên được nhập từ bàn phím.",
+          "hint": "n = int(input('Nhập số tự nhiên n: '))\nS = 1\nfor k in range(1, n + 1):\n    S = S * k\nprint(S)",
+          "pts": [
+            "Khởi tạo tích bằng 1",
+            "Lặp từ 1 đến n, nhân dồn",
+            "In kết quả; n=5 cho 120, n=0 cho 1 theo quy ước"
+          ]
+        }
+      },
+      "BAI20_GOC_TL_02": {
+        "type": "essay",
+        "before": "e20746b0eee06368b9a7665f76f52c20969f7d857daeeb791bff9b0e00400fa6",
+        "after": {
+          "q": "Viết chương trình nhập từ bàn phím số tự nhiên n và in ra tổng S = 1 + 1/2 + 1/3 + ... + 1/n.",
+          "hint": "n = int(input('Nhập số tự nhiên n: '))\nS = 0\nfor k in range(1, n + 1):\n    S = S + 1 / k\nprint(S)",
+          "pts": [
+            "Khởi tạo tổng 0, n dương",
+            "range(1,n+1), cộng 1/k",
+            "Thử n=2 được 1.5, không chia cho 0"
+          ]
+        }
+      },
+      "BAI20_GOC_TL_03": {
+        "type": "essay",
+        "before": "e1f9bb16b0aedfb65f3434e1d830f059002414f12799655d6702dfde7ac5be58",
+        "after": {
+          "q": "Viết chương trình nhập từ bàn phím số tự nhiên n và in ra kết quả tổng S = 1^3 + 2^3 + ... + n^3.",
+          "hint": "n = int(input('Nhập số tự nhiên n: '))\nS = 0\nfor k in range(1, n + 1):\n    S = S + k ** 3\nprint(S)",
+          "pts": [
+            "Khởi tạo tổng bằng 0",
+            "Lặp 1 đến n, cộng k**3",
+            "Thử n=3 được 36"
+          ]
+        }
+      },
+      "BAI20_BS_TLN_01": {
+        "type": "short",
+        "before": "767b64e54cbb8fe98755f44e53da441067b31a8a3801566501bde82638e168e9",
+        "after": {
+          "q": "Kết quả in ra của đoạn lệnh sau là gì?\nfor i in range(1, 5):\n    print(i * 2, end=' ')",
+          "hint": "2 4 6 8",
+          "pts": [
+            "Đáp án/kết quả: 2 4 6 8"
+          ]
+        }
+      },
+      "BAI20_BS_TL_01": {
+        "type": "essay",
+        "before": "d914e0c747ddaee91acdbbe08067d40635e97cec7d224d49214b8fa9046ed4ff",
+        "after": {
+          "q": "Viết chương trình nhập vào số nguyên dương n, in ra bảng cửu chương của n (từ n x 1 đến n x 10).",
+          "hint": "n = int(input('Nhập n: '))\nfor i in range(1, 11):\n    print(f'{n} x {i} = {n * i}')",
+          "pts": [
+            "Nhập n là số nguyên dương",
+            "Duyệt range(1,11), in phép nhân và kết quả",
+            "Có đủ 10 dòng, dòng cuối n*10"
+          ]
+        }
+      }
+    },
+    "ICT10_B21": {
+      "BAI21_GOC_TLN_01": {
+        "type": "short",
+        "before": "2dbd00989c528e2e467d9d6c2ba3696f7372367f9c0b180b122d6dfe3a7098a2",
+        "after": {
+          "q": "Lệnh while kiểm tra điều kiện trước hay sau khi thực hiện khối lệnh lặp?",
+          "hint": "Kiểm tra điều kiện trước khi thực hiện khối lệnh lặp.",
+          "pts": [
+            "Đáp án/kết quả: Kiểm tra điều kiện trước khi thực hiện khối lệnh lặp."
+          ]
+        }
+      },
+      "BAI21_GOC_TLN_02": {
+        "type": "short",
+        "before": "dea3a513030b45dd55b765e869837adf293ac4b1cab74ba60aa32ce51c0319e4",
+        "after": {
+          "q": "Quan sát chương trình sau và giải thích kết quả in ra (750):\nS = 0\nk = 1\nwhile k < 100:\n    S = S + k\n    k = k + 7\nprint(S)",
+          "hint": "750 là tổng của cấp số cộng 1 + 8 + 15 + ... + 99 (dừng khi k >= 100).",
+          "pts": [
+            "Đáp án/kết quả: 750 là tổng của cấp số cộng 1 + 8 + 15 + ... + 99 (dừng khi k >= 100)."
+          ]
+        }
+      },
+      "BAI21_GOC_TLN_03": {
+        "type": "short",
+        "before": "642b250cf2db7c345da65d1c20e251665f06eb6c2ca2c160eb429c1307b58d9f",
+        "after": {
+          "q": "Cho dãy số 1, 4, 7, 10, ... Tìm phần tử lớn nhất của dãy nhưng nhỏ hơn 100.",
+          "hint": "97",
+          "pts": [
+            "Đáp án/kết quả: 97"
+          ]
+        }
+      },
+      "BAI21_GOC_TL_01": {
+        "type": "essay",
+        "before": "7702300f5dc929f0481ec1a31f1d54c563fa0eae866074c13b01fc4a06719beb",
+        "after": {
+          "q": "Viết đoạn chương trình tính tổng S = 2 + 4 + 6 + ... + 100 sử dụng lệnh lặp while.",
+          "hint": "S = 0\nk = 2\nwhile k <= 100:\n    S = S + k\n    k = k + 2\nprint(S)",
+          "pts": [
+            "Khởi tạo S=0, k=2",
+            "While k<=100, cộng k và tăng 2",
+            "In 2550, không bỏ số 100"
+          ]
+        }
+      },
+      "BAI21_GOC_TL_02": {
+        "type": "essay",
+        "before": "6817dc5a5987e5679ee85b7fb9c5ebdaf2060b07dc00039dc6b771758cec0c45",
+        "after": {
+          "q": "Viết chương trình đếm trong 100 số tự nhiên đầu tiên (0 đến 99) có bao nhiêu số thỏa mãn điều kiện: hoặc chia hết cho 5 hoặc chia cho 3 dư 1.",
+          "hint": "dem = 0\ni = 0\nwhile i < 100:\n    if i % 5 == 0 or i % 3 == 1:\n        dem = dem + 1\n    i = i + 1\nprint(dem)",
+          "pts": [
+            "Duyệt 0 đến 99 đúng một lần",
+            "Dùng OR hai điều kiện, không đếm trùng",
+            "Tăng biến lặp mỗi vòng; kết quả 47"
+          ]
+        }
+      },
+      "BAI21_GOC_TL_03": {
+        "type": "essay",
+        "before": "d91dc4613e1489cfaedb462c3b9149cdacc0f4e468cbac02341af754d3c53859",
+        "after": {
+          "q": "Mô tả sự khác biệt giữa câu lệnh lặp while và câu lệnh lặp for. Khi nào nên sử dụng từng loại?",
+          "hint": "for dùng khi biết trước số lần lặp (hoặc duyệt qua tập phần tử có sẵn). while dùng khi chưa biết trước số lần lặp, việc dừng phụ thuộc vào một điều kiện động.",
+          "pts": [
+            "for duyệt iterable hoặc số vòng theo range",
+            "while kiểm tra điều kiện trước vòng và lặp khi đúng",
+            "Nêu ví dụ, cập nhật điều kiện để vòng while có thể dừng"
+          ]
+        }
+      },
+      "BAI21_BS_TLN_01": {
+        "type": "short",
+        "before": "be4d24d1283ddee675fdb7fe72c030e1482a7e731d76e7c76bd20aeda11926a7",
+        "after": {
+          "q": "Số nguyên dương n nhỏ nhất để tổng 1 + 2 + ... + n > 100 là bao nhiêu?",
+          "hint": "14",
+          "pts": [
+            "Đáp án/kết quả: 14"
+          ]
+        }
+      },
+      "BAI21_BS_TL_01": {
+        "type": "essay",
+        "before": "84fc1b000fb48bc82b2ab3ed42cc155a8f8e63c9fbb594e9642b1aeb9ddb2fc8",
+        "after": {
+          "q": "Viết chương trình yêu cầu người dùng nhập điểm kiểm tra (từ 0 đến 10). Nếu người dùng nhập số âm hoặc lớn hơn 10 thì yêu cầu nhập lại cho đến khi hợp lệ.",
+          "hint": "diem = float(input('Nhập điểm (0-10): '))\nwhile diem < 0 or diem > 10:\n    print('Điểm không hợp lệ, vui lòng nhập lại!')\n    diem = float(input('Nhập điểm (0-10): '))\nprint('Điểm đã nhập:', diem)",
+          "pts": [
+            "Nhập điểm, kiểm tra ngoài [0,10] bằng OR",
+            "Lặp nhập lại và cập nhật giá trị",
+            "Dừng ở biên 0 hoặc 10, thử chuỗi -1,11,8"
+          ]
+        }
+      }
+    },
+    "ICT10_B22": {
+      "BAI22_GOC_TLN_01": {
+        "type": "short",
+        "before": "7c8b4ae3927c39aa7a01298417772bc186ddc1b34d7ea602141096b688f463ff",
+        "after": {
+          "q": "Cho danh sách A = [1, 0, 'One', 9, 15, 'Two', True, False]. Hãy cho biết giá trị của:\na) A[0]   b) A[2]   c) A[7]   d) A[len(A)]",
+          "hint": "a) 1; b) 'One'; c) False; d) Lỗi chỉ số (IndexError)",
+          "pts": [
+            "Đáp án/kết quả: a) 1; b) 'One'; c) False; d) Lỗi chỉ số (IndexError)"
+          ]
+        }
+      },
+      "BAI22_GOC_TLN_02": {
+        "type": "short",
+        "before": "1496814840942ea420ecba443db6b5de742d597874b208375af4204bcf73d3a7",
+        "after": {
+          "q": "Viết lệnh xóa phần tử cuối cùng của danh sách A (khác rỗng) bằng lệnh del.",
+          "hint": "del A[len(A) - 1] (hoặc del A[-1])",
+          "pts": [
+            "Đáp án/kết quả: del A[len(A) - 1] (hoặc del A[-1])"
+          ]
+        }
+      },
+      "BAI22_GOC_TLN_03": {
+        "type": "short",
+        "before": "82507fd2652676841a05ce5ddfb133e682a79b23fced9d2a8c1b82a0dc6fa867",
+        "after": {
+          "q": "Có thể thêm phần tử x vào đầu danh sách A bằng phép nối danh sách không? Viết câu lệnh thực hiện.",
+          "hint": "Có, viết lệnh: A = [x] + A",
+          "pts": [
+            "Đáp án/kết quả: Có, viết lệnh: A = [x] + A"
+          ]
+        }
+      },
+      "BAI22_GOC_TL_01": {
+        "type": "essay",
+        "before": "18b0e495c6abbd9fc30c099b568a5cb90871078776fc4085a1a790abd4373319",
+        "after": {
+          "q": "Cho dãy số A (khác rỗng). Viết chương trình tìm giá trị lớn nhất và các chỉ số của phần tử lớn nhất trong A.",
+          "hint": "gt_max = A[0]\nfor i in range(len(A)):\n    if A[i] > gt_max:\n        gt_max = A[i]\nfor k in range(len(A)):\n    if A[k] == gt_max:\n        print('Giá trị lớn nhất là:', gt_max, 'tại chỉ số:', k)",
+          "pts": [
+            "Khởi tạo lớn nhất từ phần tử đầu của A khác rỗng",
+            "Duyệt tìm max rồi duyệt lấy tất cả chỉ số bằng max",
+            "Thử [3,7,7,1] cho max 7 và chỉ số 1,2"
+          ]
+        }
+      },
+      "BAI22_GOC_TL_02": {
+        "type": "essay",
+        "before": "226ded8d3a7432994dff938f00553905dfba4be1074ca9d8f3c43c015dfc7ce0",
+        "after": {
+          "q": "Cho dãy số nguyên A. Viết chương trình đếm và in ra các số chẵn có trong A.",
+          "hint": "dem = 0\nfor i in range(len(A)):\n    if A[i] % 2 == 0:\n        print(A[i], end=' ')\n        dem += 1\nprint('\\nSố lượng số chẵn:', dem)",
+          "pts": [
+            "Duyệt các phần tử nguyên trong A",
+            "Kiểm tra x%2==0, in và tăng bộ đếm",
+            "Thử [0,1,-2,3] cho 0,-2 và số lượng 2"
+          ]
+        }
+      },
+      "BAI22_BS_TLN_01": {
+        "type": "short",
+        "before": "329244319c04e0cf216e8a73e414b758bd52fb82e0a3e8dcd3fb0f6972babbbf",
+        "after": {
+          "q": "Sau đoạn lệnh sau, `len(A)` bằng bao nhiêu?\nA = [1, 2]\nA = A + [3, 4]\nA.append([5, 6])",
+          "hint": "5",
+          "pts": [
+            "Đáp án/kết quả: 5"
+          ]
+        }
+      },
+      "BAI22_BS_TL_01": {
+        "type": "essay",
+        "before": "4981102274cfacb2d5b7dd2283b7b34188a0274a2965957f7ef56ff523c1b93e",
+        "after": {
+          "q": "Nhập n số nguyên vào danh sách A (n > 0), tính trung bình cộng các phần tử ở chỉ số chẵn (0,2,4,...).",
+          "hint": "n=int(input())\nA=[int(input()) for _ in range(n)]\nB=A[::2]\nprint(sum(B)/len(B))",
+          "pts": [
+            "Nhập n>0 và đủ n phần tử",
+            "Chọn A[::2] hoặc duyệt chỉ số chẵn",
+            "Tổng chia số phần tử được chọn; [2,9,4] cho 3"
+          ]
+        }
+      }
+    },
+    "ICT10_B23": {
+      "BAI23_GOC_TLN_01": {
+        "type": "short",
+        "before": "a3c9a02648d67c25889b2d42b1bcc352b1e1741522cc06ab71b956dd115900b5",
+        "after": {
+          "q": "Trong trường hợp tổng quát, khi nào A.append(1) và A.insert(0,1) cho danh sách kết quả giống nhau?",
+          "hint": "Khi A rỗng hoặc mọi phần tử ban đầu đều bằng 1. Nếu A chứa phần tử khác 1, vị trí chèn khác nhau.",
+          "pts": [
+            "A rỗng hoặc chỉ chứa giá trị 1",
+            "Ví dụ [1,1] đều thành [1,1,1], [2] cho hai danh sách khác nhau"
+          ]
+        }
+      },
+      "BAI23_GOC_TLN_02": {
+        "type": "short",
+        "before": "12298561f29e1d79d350be1c45a7d489a0f8d067655d44e46fe07ce6a833a02f",
+        "after": {
+          "q": "Danh sách A trước và sau lệnh insert() là `[1, 4, 10, 0]` và `[1, 4, 10, 5, 0]`. Lệnh đã dùng là gì?",
+          "hint": "A.insert(3, 5)",
+          "pts": [
+            "Đáp án/kết quả: A.insert(3, 5)"
+          ]
+        }
+      },
+      "BAI23_GOC_TLN_03": {
+        "type": "short",
+        "before": "f404a4d1015fe6c44ed1edeb144260672dc055a2ae5012e38d32dd5a221bd611",
+        "after": {
+          "q": "Cho nhận định: 'Để xóa phần tử có giá trị x từ danh sách A ta dùng lệnh A.clear(x)'. Nhận định này đúng hay sai? Tại sao?",
+          "hint": "Sai. Vì clear() không nhận tham số và dùng để xóa toàn bộ danh sách; muốn xóa phần tử có giá trị x phải dùng A.remove(x).",
+          "pts": [
+            "Đáp án/kết quả: Sai. Vì clear() không nhận tham số và dùng để xóa toàn bộ danh sách; muốn xóa phần tử có giá trị x phải dùng A.remove(x)."
+          ]
+        }
+      },
+      "BAI23_GOC_TL_01": {
+        "type": "essay",
+        "before": "2a2186d6fd2ec58bbea790352094e01a601a1c918c1a56b9bee8294f7f341498",
+        "after": {
+          "q": "Cho trước dãy số A (khác rỗng). Viết chương trình xóa đi 1 phần tử ở chính giữa nếu số phần tử lẻ, và xóa đi 2 phần tử ở chính giữa nếu số phần tử chẵn.",
+          "hint": "C = len(A)\nif C % 2 != 0:\n    del A[C // 2]\nelse:\n    del A[C // 2 - 1 : C // 2 + 1]\nprint(A)",
+          "pts": [
+            "Lấy n=len(A), phân biệt lẻ và chẵn",
+            "Lẻ xóa chỉ số n//2; chẵn xóa lát [n//2-1:n//2+1]",
+            "Thử [1,2,3] còn [1,3], [1,2,3,4] còn [1,4]"
+          ]
+        }
+      },
+      "BAI23_GOC_TL_02": {
+        "type": "essay",
+        "before": "b9aec47b928601de7faee28805259aacc7c390dad31568d5ba5dc2975197366d",
+        "after": {
+          "q": "Dãy Fibonacci xác định bởi F0 = 0, F1 = 1, Fn = Fn-1 + Fn-2 (n >= 2). Viết chương trình nhập n (n >= 2) và tạo danh sách A gồm n số hạng đầu tiên của dãy Fibonacci.",
+          "hint": "n = int(input('Nhập n: '))\nA = [0, 1]\nfor i in range(2, n):\n    A.append(A[i - 1] + A[i - 2])\nprint(A[:n])",
+          "pts": [
+            "Khởi tạo [0,1]",
+            "Lặp đến đủ n, thêm tổng hai số gần nhất",
+            "n=2 cho [0,1], n=6 cho [0,1,1,2,3,5]"
+          ]
+        }
+      },
+      "BAI23_BS_TLN_01": {
+        "type": "short",
+        "before": "62d92c661ff347634efff6e489198aeacf4536c5b687b8ce4b5345bd136fbf2e",
+        "after": {
+          "q": "Cho `A = [1, 3, 5]`. Sau hai lệnh `A.insert(1, 2)` và `A.append(6)`, danh sách A có giá trị là gì?",
+          "hint": "[1, 2, 3, 5, 6]",
+          "pts": [
+            "Đáp án/kết quả: [1, 2, 3, 5, 6]"
+          ]
+        }
+      },
+      "BAI23_BS_TL_01": {
+        "type": "essay",
+        "before": "b92777a90544d5cf825b6d5e0af0eb6a26ec691ccf3f69c60ed4a166c3079a12",
+        "after": {
+          "q": "Viết chương trình nhập danh sách các số nguyên A và một số nguyên x. Nếu x có trong A thì xóa tất cả các phần tử có giá trị x khỏi A, ngược lại chèn x vào đầu danh sách A.",
+          "hint": "A = [int(k) for k in input('Nhập dãy số: ').split()]\nx = int(input('Nhập x: '))\nif x in A:\n    while x in A:\n        A.remove(x)\nelse:\n    A.insert(0, x)\nprint(A)",
+          "pts": [
+            "Kiểm tra x in A trước khi thay đổi",
+            "Nếu có, xóa tất cả giá trị x mà không bỏ sót; nếu không, insert(0,x)",
+            "Thử A=[2,2,1],x=2 còn [1]; A=[1],x=2 thành [2,1]"
+          ]
+        }
+      }
+    },
+    "ICT10_B24": {
+      "BAI24_GOC_TLN_01": {
+        "type": "short",
+        "before": "3671f7e641ff21478beeb33ae9911e37b2d85aa60305a6f4619d9cf86d8dd9a7",
+        "after": {
+          "q": "Các xâu kí tự sau có hợp lệ không? Nếu hợp lệ, cho biết độ dài:\na) \"123&*()+-ABC\"   b) \"1010110&0101001\"   c) \"Tây Nguyên\"   d) 11111111 = 256",
+          "hint": "Hợp lệ: a (12), b (15), c (10). Không hợp lệ: d (thiếu cặp dấu nháy).",
+          "pts": [
+            "Đáp án/kết quả: Hợp lệ: a (12), b (15), c (10). Không hợp lệ: d (thiếu cặp dấu nháy)."
+          ]
+        }
+      },
+      "BAI24_GOC_TLN_02": {
+        "type": "short",
+        "before": "dfae35423279b963591b0c70318b98cb8bbfca67b0d00fae552df0999edaeb10",
+        "after": {
+          "q": "Kết quả của biểu thức `'Hello' + ' World'` trong Python là gì?",
+          "hint": "'Hello World'",
+          "pts": [
+            "Đáp án/kết quả: 'Hello World'"
+          ]
+        }
+      },
+      "BAI24_GOC_TL_01": {
+        "type": "essay",
+        "before": "3dbf09a1c929b7e7bc2cdc34e0ede431ac12766e26a8e37e59db2001e977d610",
+        "after": {
+          "q": "Viết chương trình nhập vào xâu S và kiểm tra xem S có chứa chữ số nào không. Thông báo 'S có chứa chữ số' hoặc 'S không chứa chữ số nào'.",
+          "hint": "S = input('Nhập xâu S: ')\nco_so = False\nfor ch in S:\n    if '0' <= ch <= '9':\n        co_so = True\n        break\nif co_so:\n    print('S có chứa chữ số')\nelse:\n    print('S không chứa chữ số nào')",
+          "pts": [
+            "Duyệt ký tự xâu và kiểm tra chữ số theo phạm vi đề",
+            "Dùng cờ hoặc any để xác định tồn tại",
+            "In đúng một kết luận; thử abc, a1, xâu rỗng"
+          ]
+        }
+      },
+      "BAI24_GOC_TL_02": {
+        "type": "essay",
+        "before": "e9fc6a1b55eaba493106c0c6bde52db236f1613aa4e647278e0fc0e2ff6b2abb",
+        "after": {
+          "q": "Cho hai xâu s1, s2. Viết đoạn chương trình chèn xâu s1 vào giữa xâu s2 tại vị trí `len(s2) // 2` và in kết quả.",
+          "hint": "s1 = input('Nhập s1: ')\ns2 = input('Nhập s2: ')\nmid = len(s2) // 2\nkq = s2[:mid] + s1 + s2[mid:]\nprint(kq)",
+          "pts": [
+            "Tính mid=len(s2)//2",
+            "Ghép s2[:mid]+s1+s2[mid:]",
+            "Thử s1='X',s2='abcd' được abXcd"
+          ]
+        }
+      },
+      "BAI24_GOC_TL_03": {
+        "type": "essay",
+        "before": "df5e92ba56b48f72cc2c6c146210590e8043fd3083f3f0355615bffb4c9496ac",
+        "after": {
+          "q": "Phân tích sự khác nhau cơ bản giữa xâu kí tự (`str`) và danh sách (`list`) trong Python.",
+          "hint": "1) Danh sách có thể chứa phần tử thuộc nhiều kiểu dữ liệu khác nhau, còn xâu chỉ chứa các kí tự. 2) Danh sách có thể thay đổi trực tiếp từng phần tử (mutable), còn xâu là bất biến (immutable), không thể gán s[i] = ... hay dùng append/remove trực tiếp.",
+          "pts": [
+            "Nêu str là dãy ký tự, list có thể chứa nhiều kiểu phần tử",
+            "str bất biến, list thay đổi được tại chỉ số",
+            "Cho ví dụ tạo xâu mới và sửa list tại chỗ"
+          ]
+        }
+      },
+      "BAI24_BS_TLN_01": {
+        "type": "short",
+        "before": "503af0745dfa5a0fa90571fc7586a185c8622b981f3b689d3d0ad9664fee0fbb",
+        "after": {
+          "q": "Cho xâu `s = 'abcdef'`. Kết quả của `s[1:4]` là gì?",
+          "hint": "'bcd'",
+          "pts": [
+            "Đáp án/kết quả: 'bcd'"
+          ]
+        }
+      },
+      "BAI24_BS_TL_01": {
+        "type": "essay",
+        "before": "d653e9cd1ca1cb906ab845b73b10aa08a19bd6c13c2580f780969a481bba576a",
+        "after": {
+          "q": "Viết chương trình nhập vào một xâu kí tự `s`, tạo và in ra xâu đảo ngược của `s` bằng vòng lặp `for`.",
+          "hint": "s = input('Nhập xâu: ')\ndao = ''\nfor ch in s:\n    dao = ch + dao\nprint('Xâu đảo ngược:', dao)",
+          "pts": [
+            "Khởi tạo xâu đảo rỗng",
+            "Duyệt for và thêm ký tự vào đầu",
+            "Thử abc→cba và xâu rỗng"
+          ]
+        }
+      }
+    }
+  }
+}

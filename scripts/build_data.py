@@ -3,6 +3,8 @@
 Chay: python scripts/build_data.py nguon"""
 import csv, hashlib, json, re, sys, os, unicodedata
 from pathlib import Path
+from question_quality import quarantine_templates
+from lesson_corrections import correct_tree, correct_text
 SRC = sys.argv[1] if len(sys.argv) > 1 else 'nguon'
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
 rd = lambda f: open(os.path.join(SRC, f), encoding='utf-8').read()
@@ -119,14 +121,14 @@ for n in range(1, 29):
     lid = 'ICT12_B%02d' % n
     path = os.path.join(SRC, 'kien-thuc-chuan-hoa', 'BAI_%02d.md' % n)
     assert os.path.exists(path), 'Thieu hoc lieu chuan hoa: ' + path
-    text = open(path, encoding='utf-8').read()
+    text = correct_text(lid, open(path, encoding='utf-8').read())
     heads = list(re.finditer(r'^##\s+(I{1,3}|IV|V|VI|VII)\.\s+(.+)$', text, re.M))
     sections = {}
     for j, h in enumerate(heads):
         end = heads[j + 1].start() if j + 1 < len(heads) else len(text)
         sections[h.group(1)] = {'title': h.group(2).strip(), 'blocks': blocks(text[h.end():end].splitlines())}
     assert set(sections) == set(ROMAN), 'Bai %d phai co du 7 muc I-VII' % n
-    old = old_lesson(lid)
+    old = correct_tree(lid, old_lesson(lid))
     old_sec = old.get('sec', {})
     sec = {k: [] for k in ('obj', 'key', 'terms', 'ex', 'steps', 'err', 'rem')}
     for roman, key in ROMAN.items(): sec[key].extend(sections[roman]['blocks'])
@@ -233,6 +235,7 @@ def read_existing_questions(lid):
     return json.loads(m.group(1))
 
 integration_rows = []
+quarantined = []
 for n in range(1, 29):
     lid = 'ICT12_B%02d' % n
     jf = os.path.join(SRC, 'ngan-hang-cau-hoi', 'BAI_%02d_QUESTIONS.json' % n)
@@ -252,7 +255,7 @@ for n in range(1, 29):
             q['sts'] = [{'k': k, 'x': v, 'a': e['dap_an'][k], 'e': e.get('giai_thich', '')}
                         for k, v in e['y_kien'].items()]
         else:
-            q.update({'kind': 'Tự luận', 'ref': 'Ngân hàng câu hỏi đã duyệt',
+            q.update({'kind': 'Tự luận', 'ref': 'Ngân hàng câu hỏi nguồn',
                       'hint': e.get('dap_an_goi_y', ''), 'pts': [],
                       'nt': 'Học sinh tự trình bày và đối chiếu với đáp án gợi ý.'})
         if kind == 'mcq':
@@ -284,19 +287,36 @@ for n in range(1, 29):
             duplicates += 1
             continue
         merged.append(q); ids_seen.add(qid); signatures.add(sig)
-    # Keep template records in the source archive, outside student-facing data.
-    merged = [
-        q for q in merged
-        if not (re.match(r"Câu hỏi trắc nghiệm gốc [0-9]+ về ", q.get("q", ""))
-                and any(re.fullmatch(r"Phương án nhiễu [0-9]+", option.get("x", ""))
-                        for option in q.get("opts", [])))
-    ]
+    # Keep source records unchanged; only remove recognized templates from the
+    # student-facing bank. This is a technical quarantine, not teacher approval.
+    merged, excluded = quarantine_templates(merged)
+    quarantined.extend(excluded)
     present = len(source_ids & old_ids)
     added = len(source_ids - old_ids)
     integration_rows.append({'n': n, 'source': len(srcq), 'present': present, 'added': added,
                              'duplicates': duplicates, 'before': len(oldq), 'after': len(merged),
-                             'web_only': sum(1 for q in oldq if q.get('id') not in source_ids)})
+                             'web_only': sum(1 for q in merged if q.get('id') not in source_ids),
+                             'quarantined': len(excluded)})
     Q[lid] = merged
+
+# Teacher-approved replacements, written only by scripts/publish_reviewed_mcq.py after a
+# verified receipt. Absent file = nothing approved yet.
+REVIEWED = os.path.join(SRC, 'ngan-hang-cau-hoi', 'TIN12_REVIEWED_MCQ.json')
+reviewed_count = 0
+if os.path.exists(REVIEWED):
+    with open(REVIEWED, encoding='utf-8') as f: rbank = json.load(f)
+    assert rbank.get('schema') == 1 and isinstance(rbank.get('questions'), list), 'TIN12_REVIEWED_MCQ.json sai cấu trúc'
+    for r in rbank['questions']:
+        lid = r.get('lesson')
+        assert lid in Q and re.fullmatch(re.escape(lid) + r'-RV-[A-Z]\d{3}', r.get('id', '')), 'Câu đã duyệt sai mã/bài: %r' % r.get('id')
+        assert r.get('type') == 'mcq' and r.get('level') in ('NB', 'TH', 'VD', 'VDC'), 'Câu đã duyệt sai loại/mức: ' + r['id']
+        assert [o.get('k') for o in r.get('opts', [])] == list('ABCD') and r.get('ans') in 'ABCD' and len(r['ans']) == 1, 'Câu đã duyệt sai phương án: ' + r['id']
+        assert r.get('q', '').strip() and r.get('exp', '').strip() and r.get('review', {}).get('receipt_sha256'), 'Câu đã duyệt thiếu nội dung/minh chứng: ' + r['id']
+        assert all(x.get('id') != r['id'] for x in Q[lid]), 'Trùng mã câu đã duyệt: ' + r['id']
+        Q[lid].append({'id': r['id'], 'lesson': lid, 'q': r['q'], 'st': 'ok', 'src': r['src'], 'type': 'mcq',
+                       'level': r['level'], 'opts': r['opts'], 'ans': r['ans'], 'exp': r['exp'], 'rv': 1})
+        reviewed_count += 1
+    print('Câu Tin 12 đã được giáo viên thẩm định đưa vào ngân hàng:', reviewed_count)
 
 R = {i: {'pre': [], 'rel': [], 'nx': [], 'why': []} for i in ids}
 I = lambda n: 'ICT12_B%02d' % n
@@ -320,12 +340,15 @@ for d in ('lessons', 'questions'):
 reg = '(window.T=window.T||{L:{},Q:{}}).%s%s=%s;\n'
 for lid, L in lessons.items():
     open(os.path.join(OUT, 'lessons', lid + '.js'), 'w', encoding='utf-8').write(reg % ('L', '["%s"]' % lid, js({'sec': L['sec'], 'terms': L['terms'], 'txt': L['txt']})))
-    if Q[lid]: open(os.path.join(OUT, 'questions', lid + '.js'), 'w', encoding='utf-8').write(reg % ('Q', '["%s"]' % lid, js(Q[lid])))
+    # Always replace the generated file, even when every question was quarantined.
+    # Otherwise a stale bank containing placeholders remains on disk.
+    open(os.path.join(OUT, 'questions', lid + '.js'), 'w', encoding='utf-8').write(reg % ('Q', '["%s"]' % lid, js(Q[lid])))
 
-version_files = [Path(__file__)] + [p for p in Path(SRC).rglob('*') if p.is_file() and p.suffix.lower() in ('.md', '.csv', '.json')]
+builder_files = [Path(__file__), Path(__file__).with_name('question_quality.py'), Path(__file__).with_name('lesson_corrections.py')]
+version_files = [('scripts/'+p.name,p) for p in builder_files] + [('nguon/'+p.relative_to(Path(SRC)).as_posix(),p) for p in Path(SRC).rglob('*') if p.is_file() and p.suffix.lower() in ('.md', '.csv', '.json')]
 version_hash = hashlib.sha256()
-for version_file in sorted(version_files, key=lambda p: p.as_posix()):
-    version_hash.update(version_file.as_posix().encode('utf-8'))
+for name,version_file in sorted(version_files):
+    version_hash.update(name.encode('utf-8'))
     version_hash.update(version_file.read_bytes())
 data_version = version_hash.hexdigest()[:16]
 cat = {'dataVersion': data_version, 'topics': topics, 'rel': R, 'hk': {'HK1': [1, 14], 'HK2': [15, 28]}, 'qfiles': [i for i in ids if Q[i]],
@@ -353,7 +376,8 @@ missing_total = sum(max(0, x['source'] - x['present'] - x['added']) for x in int
 report_lines = [
     '# Báo cáo nghiệm thu hợp nhất học liệu Tin học 12', '',
     'Nguồn kiến thức: `nguon/kien-thuc-chuan-hoa/BAI_XX.md`; ngân hàng chuẩn: `nguon/ngan-hang-cau-hoi/BAI_XX_QUESTIONS.json`.',
-    'Câu chỉ có trên website được giữ lại. Câu mẫu có phương án giữ chỗ bị loại khỏi dữ liệu phát hành.',
+    'Câu hợp lệ về cấu trúc chỉ có trên website được giữ lại. Câu mẫu nhận diện được bị loại khỏi dữ liệu phát hành; hồ sơ nguồn vẫn giữ nguyên.',
+    'Nhãn kỹ thuật và kiểm tra cấu trúc không đồng nghĩa với phê duyệt chuyên môn.',
     '',
     '## Tổng hợp', '',
     '- Tổng câu nguồn: %d.' % source_total,
@@ -361,10 +385,11 @@ report_lines = [
     '- Câu nguồn đã có trước build (khớp ID): %d.' % sum(x['present'] for x in integration_rows),
     '- Câu nguồn nhập mới: %d.' % added_total,
     '- Bản ghi trùng thực sự được bỏ qua khi ghép: %d.' % duplicate_total,
-    '- Câu nguồn còn thiếu sau build: %d.' % missing_total,
+    '- Câu nguồn chưa đối chiếu được trong quá trình hợp nhất: %d.' % missing_total,
+    '- Câu mẫu bị cách ly khỏi dữ liệu phát hành: %d (gồm các MCQ mẫu đã loại trước đây).' % len(quarantined),
     '- Tổng câu sau build: %d (gồm %d câu chỉ có trên website được giữ lại).' %
         (after_total, sum(x['web_only'] for x in integration_rows)),
-    '- Phân loại toàn bộ sau build: %d MCQ, %d đúng/sai, %d tự luận.' %
+    '- Phân loại câu có trạng thái kỹ thuật ok sau build: %d MCQ, %d đúng/sai, %d tự luận.' %
         (total['mcq'], total['tf'], total['essay']),
     '- Bài có kiến thức nguồn: %d/28; bài có câu hỏi nguồn: %d/28.' %
         (len(lessons), sum(1 for i in ids if Q[i])),
@@ -374,7 +399,14 @@ report_lines = [
     '## Bảng đối chiếu theo bài', '',
     '| Bài | Câu nguồn | Câu đã có | Câu nhập mới | Câu trùng | Tổng sau hợp nhất | MCQ | Đúng/sai | Tự luận | Trạng thái |',
     '|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|'
-] + report_table
+] + report_table + [
+    '',
+    '## Danh sách câu mẫu cách ly (cần biên soạn và thẩm định chuyên môn)',
+    '',
+    '| ID | Bài | Dạng | Lý do |',
+    '|---|---|---|---|',
+] + ['| %s | %s | %s | %s |' %
+     (q['id'], q['lesson'], q['type'], q['reason']) for q in quarantined]
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'BAO_CAO_NGHIEM_THU.md'),
      'w', encoding='utf-8').write('\n'.join(report_lines) + '\n')
 print('TONG', total, '| so cau', after_total, '| cau nguon', source_total,
@@ -383,3 +415,4 @@ print('TONG', total, '| so cau', after_total, '| cau nguon', source_total,
 assert len(lessons) == 28 and sum(x['source'] for x in integration_rows) == 700
 assert sum(x['present'] + x['added'] for x in integration_rows) == 700
 assert missing_total == 0
+

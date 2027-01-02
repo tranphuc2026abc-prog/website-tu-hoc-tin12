@@ -1,0 +1,2886 @@
+{
+ "notice": "Lô duyệt 2 HK II (Tin 12 bài 19–22), trích nguyên văn từ 4 tệp nháp TIN12_MC_DRAFT_*.json; chưa được giáo viên duyệt. Không dùng trong trang học.",
+ "purpose": "Mở bằng docs/tools/review-mcq.html để thẩm định từng câu.",
+ "questions": [
+  {
+   "id": "DRAFT-T12-B19-MC-F001",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ mục tiêu của dịch vụ bảo trì.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.key · Vai trò Dịch vụ Sửa chữa & Bảo trì máy tính",
+   "source_section": "key",
+   "source_topic": "Vai trò Dịch vụ Sửa chữa & Bảo trì máy tính",
+   "q": "Mục tiêu dài hạn của bảo trì máy tính định kỳ là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Thay mọi linh kiện dù vẫn hoạt động tốt"
+    },
+    {
+     "k": "B",
+     "x": "Chỉ khôi phục thiết bị sau khi hỏng hoàn toàn"
+    },
+    {
+     "k": "C",
+     "x": "Chỉ cài thêm các ứng dụng mới nhất"
+    },
+    {
+     "k": "D",
+     "x": "Giữ thiết bị hoạt động ổn định và kéo dài tuổi thọ"
+    }
+   ],
+   "ans": "D",
+   "exp": "Bảo trì giúp phát hiện và xử lý sớm sự cố, duy trì độ tin cậy của thiết bị."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F002",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện linh kiện lưu trữ.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.key · tháo lắp, thay thế linh kiện",
+   "source_section": "key",
+   "source_topic": "tháo lắp, thay thế linh kiện",
+   "q": "Bộ phận nào là linh kiện phần cứng lưu trữ dữ liệu lâu dài?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Ứng dụng soạn thảo"
+    },
+    {
+     "k": "B",
+     "x": "Ổ SSD"
+    },
+    {
+     "k": "C",
+     "x": "Trình điều khiển máy in"
+    },
+    {
+     "k": "D",
+     "x": "Hệ điều hành Linux"
+    }
+   ],
+   "ans": "B",
+   "exp": "SSD lưu trữ dữ liệu không mất khi tắt máy; các phương án khác là phần mềm."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F003",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận ra phạm vi hỗ trợ người dùng.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.key · Liên quan đến hỗ trợ người dùng",
+   "source_section": "key",
+   "source_topic": "Liên quan đến hỗ trợ người dùng",
+   "q": "Việc hướng dẫn khách hàng sử dụng phần mềm an toàn thuộc nhóm nhiệm vụ nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Sản xuất linh kiện"
+    },
+    {
+     "k": "B",
+     "x": "Hỗ trợ người dùng"
+    },
+    {
+     "k": "C",
+     "x": "Thiết kế vi mạch"
+    },
+    {
+     "k": "D",
+     "x": "Phát triển hệ điều hành"
+    }
+   ],
+   "ans": "B",
+   "exp": "Giải thích cách vận hành cho khách hàng là một nhiệm vụ hỗ trợ kỹ thuật."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F004",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ thuật ngữ hỗ trợ từ xa.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.key · Hỗ trợ kỹ thuật từ xa",
+   "source_section": "key",
+   "source_topic": "Hỗ trợ kỹ thuật từ xa",
+   "q": "Tên gọi phương thức nhận trợ giúp qua kết nối mạng khi kỹ thuật viên không có mặt tại chỗ là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Sửa chữa linh kiện tại chỗ"
+    },
+    {
+     "k": "B",
+     "x": "Bảo dưỡng cơ khí định kỳ"
+    },
+    {
+     "k": "C",
+     "x": "Hỗ trợ kỹ thuật từ xa"
+    },
+    {
+     "k": "D",
+     "x": "Thay thế thiết bị ngoại vi"
+    }
+   ],
+   "ans": "C",
+   "exp": "Hỗ trợ từ xa sử dụng kết nối mạng để thực hiện công việc phù hợp mà không phải đến trực tiếp."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F005",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ nhóm kiến thức nghề nghiệp.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.key · Kiến thức chuyên môn",
+   "source_section": "key",
+   "source_topic": "Kiến thức chuyên môn",
+   "q": "Nhóm kiến thức nền tảng nào phù hợp nhất với kỹ thuật viên bảo trì máy tính?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chỉ thiết kế hình ảnh và biên tập video"
+    },
+    {
+     "k": "B",
+     "x": "Chỉ sử dụng trình chiếu và văn bản"
+    },
+    {
+     "k": "C",
+     "x": "Chỉ quản trị nội dung mạng xã hội"
+    },
+    {
+     "k": "D",
+     "x": "Phần cứng, phần mềm và mạng máy tính"
+    }
+   ],
+   "ans": "D",
+   "exp": "Kỹ thuật viên có thể gặp lỗi của cả phần cứng, phần mềm và mạng nên cần kiến thức về cả ba."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F006",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Chỉ ra kỹ năng giao tiếp.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.key · Kỹ năng mềm",
+   "source_section": "key",
+   "source_topic": "Kỹ năng mềm",
+   "q": "Kỹ năng nào giúp kỹ thuật viên khai thác mô tả triệu chứng lỗi từ khách hàng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Giao tiếp và lắng nghe"
+    },
+    {
+     "k": "B",
+     "x": "Định dạng phân vùng đĩa"
+    },
+    {
+     "k": "C",
+     "x": "Lắp ráp thùng máy"
+    },
+    {
+     "k": "D",
+     "x": "Vẽ sơ đồ mạch điện tử"
+    }
+   ],
+   "ans": "A",
+   "exp": "Lắng nghe và đặt câu hỏi giúp kỹ thuật viên hiểu thời điểm và dấu hiệu phát sinh lỗi."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F007",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ công cụ kiểm tra cấu hình.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.steps · ipconfig /all",
+   "source_section": "steps",
+   "source_topic": "ipconfig /all",
+   "q": "Trong Windows, lệnh nào được nêu để kiểm tra chi tiết cấu hình IP và DNS của card mạng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "ipconfig /all"
+    },
+    {
+     "k": "B",
+     "x": "cd"
+    },
+    {
+     "k": "C",
+     "x": "mkdir"
+    },
+    {
+     "k": "D",
+     "x": "tasklist"
+    }
+   ],
+   "ans": "A",
+   "exp": "ipconfig /all liệt kê thông tin cấu hình mạng; các lệnh kia phục vụ thư mục hoặc tiến trình."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F008",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Phân biệt nguyên nhân phần cứng và phần mềm.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.key · phần cứng",
+   "source_section": "key",
+   "source_topic": "phần cứng",
+   "q": "Vì sao cài lại hệ điều hành không phải là một cách sửa mọi lỗi máy tính?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Hệ điều hành không tham gia điều khiển thiết bị"
+    },
+    {
+     "k": "B",
+     "x": "Các lỗi máy tính chỉ xảy ra khi mất mạng"
+    },
+    {
+     "k": "C",
+     "x": "Lỗi có thể bắt nguồn từ linh kiện vật lý hỏng"
+    },
+    {
+     "k": "D",
+     "x": "Cài hệ điều hành không thể thay đổi tệp phần mềm"
+    }
+   ],
+   "ans": "C",
+   "exp": "Lỗi nguồn, ổ đĩa hay RAM cần chẩn đoán và có thể phải sửa phần cứng thay vì chỉ cài phần mềm."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F009",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích giới hạn phạm vi hỗ trợ.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.key · Hỗ trợ kỹ thuật từ xa",
+   "source_section": "key",
+   "source_topic": "Hỗ trợ kỹ thuật từ xa",
+   "q": "Vì sao không thể coi hỗ trợ qua mạng là giải pháp thay thế cho mọi lần bảo trì tại chỗ?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Mọi kết nối từ xa luôn làm hỏng thiết bị"
+    },
+    {
+     "k": "B",
+     "x": "Hỗ trợ từ xa chỉ dùng được với thiết bị chưa cài hệ điều hành"
+    },
+    {
+     "k": "C",
+     "x": "Hỗ trợ từ xa không thể kiểm tra cấu hình phần mềm"
+    },
+    {
+     "k": "D",
+     "x": "Thay một linh kiện vật lý hỏng vẫn cần thao tác trực tiếp"
+    }
+   ],
+   "ans": "D",
+   "exp": "Công cụ từ xa thuận lợi cho chẩn đoán phần mềm, nhưng không thực hiện được thao tác tháo lắp linh kiện."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F010",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích mối liên hệ lưu trữ và hiệu suất.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.ex · Tư vấn nâng cấp máy tính chạy chậm",
+   "source_section": "ex",
+   "source_topic": "Tư vấn nâng cấp máy tính chạy chậm",
+   "q": "Máy khởi động chậm vì truy xuất ổ HDD quá chậm, trong khi bộ nhớ còn đủ. Vì sao SSD có thể cải thiện tình huống này?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Tự động tăng tốc độ xung nhịp CPU"
+    },
+    {
+     "k": "B",
+     "x": "Thay thế chức năng của card mạng"
+    },
+    {
+     "k": "C",
+     "x": "Giảm thời gian đọc ghi dữ liệu khi tải hệ điều hành"
+    },
+    {
+     "k": "D",
+     "x": "Tăng dung lượng RAM vật lý mà không lắp RAM"
+    }
+   ],
+   "ans": "C",
+   "exp": "SSD có tốc độ truy xuất vượt trội HDD trong nhiều tình huống; không trực tiếp tăng xung nhịp CPU hay RAM."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F011",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích giá trị của giao tiếp nghề nghiệp.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.err · Lỗi coi nhẹ các kỹ năng mềm trong nghề bảo trì",
+   "source_section": "err",
+   "source_topic": "Lỗi coi nhẹ các kỹ năng mềm trong nghề bảo trì",
+   "q": "Vì sao nên xác nhận lại với người dùng những thay đổi trước khi thực hiện sửa chữa?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Để có thể bỏ qua bước sao lưu khi cần"
+    },
+    {
+     "k": "B",
+     "x": "Tránh hiểu sai nhu cầu và giảm rủi ro tác động ngoài phạm vi sửa"
+    },
+    {
+     "k": "C",
+     "x": "Để người dùng tự chịu trách nhiệm mọi lỗi phát sinh"
+    },
+    {
+     "k": "D",
+     "x": "Để khỏi cần kiểm tra lỗi đã hết hay chưa"
+    }
+   ],
+   "ans": "B",
+   "exp": "Thống nhất phạm vi công việc giúp bảo vệ tài sản và dữ liệu, đồng thời hỗ trợ chẩn đoán chính xác."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F012",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Diễn giải thông tin tuyển dụng.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.steps · Đọc và phân tích yêu cầu công việc",
+   "source_section": "steps",
+   "source_topic": "Đọc và phân tích yêu cầu công việc",
+   "q": "Hai thông báo tuyển IT Support có cùng chức danh nhưng yêu cầu kỹ năng khác nhau. Cách tìm hiểu phù hợp là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chọn thông báo có số chữ ít hơn"
+    },
+    {
+     "k": "B",
+     "x": "Giả định mọi công ty đều dùng một mô tả công việc"
+    },
+    {
+     "k": "C",
+     "x": "Chỉ so sánh nơi làm việc theo tên gọi"
+    },
+    {
+     "k": "D",
+     "x": "Đối chiếu nhiệm vụ và điều kiện tuyển dụng cụ thể của từng nơi"
+    }
+   ],
+   "ans": "D",
+   "exp": "Cùng chức danh không đồng nghĩa nhiệm vụ giống hệt; cần phân tích mô tả và kỹ năng yêu cầu."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F013",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng quy trình chẩn đoán theo dấu hiệu.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.steps · Kiểm tra phần cứng",
+   "source_section": "steps",
+   "source_topic": "Kiểm tra phần cứng",
+   "q": "Máy bàn không vào mạng sau khi chuyển chỗ ngồi, đèn cổng LAN không sáng. Bước kiểm tra ưu tiên là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Kiểm tra dây mạng và cổng kết nối"
+    },
+    {
+     "k": "B",
+     "x": "Thay ngay ổ lưu trữ"
+    },
+    {
+     "k": "C",
+     "x": "Cài lại toàn bộ hệ điều hành"
+    },
+    {
+     "k": "D",
+     "x": "Khôi phục trình duyệt về mặc định"
+    }
+   ],
+   "ans": "A",
+   "exp": "Dấu hiệu mất liên kết vật lý đòi hỏi kiểm tra dây và cổng trước các thay đổi phần mềm lớn."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F014",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Vận dụng nguyên tắc khoanh vùng sự cố.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.key · Sửa chữa sự cố phần mềm",
+   "source_section": "key",
+   "source_topic": "Sửa chữa sự cố phần mềm",
+   "q": "Một ứng dụng đứng khi mở tệp, máy vẫn chạy ổn và ứng dụng khác hoạt động bình thường. Việc làm phù hợp ban đầu là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Xóa toàn bộ phân vùng dữ liệu"
+    },
+    {
+     "k": "B",
+     "x": "Tháo tất cả thanh RAM ngay lập tức"
+    },
+    {
+     "k": "C",
+     "x": "Kiểm tra ứng dụng, thử tệp khác và xem lỗi có lặp lại không"
+    },
+    {
+     "k": "D",
+     "x": "Thay nguồn máy tính ngay"
+    }
+   ],
+   "ans": "C",
+   "exp": "Khoanh vùng lỗi bằng thử nghiệm nhỏ và có thể hoàn tác giúp tránh thay linh kiện không cần thiết."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F015",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Vận dụng quy trình phục hồi sau hỏng ổ.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.ex · khôi phục dữ liệu backup",
+   "source_section": "ex",
+   "source_topic": "khôi phục dữ liệu backup",
+   "q": "Một cửa hàng đã thay ổ đĩa hỏng và có bản sao dữ liệu đơn hàng tối qua. Sau khi cài lại ứng dụng, bước nào phù hợp để phục hồi công việc?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Khôi phục bản sao và kiểm tra dữ liệu trước khi bàn giao"
+    },
+    {
+     "k": "B",
+     "x": "Chép toàn bộ tệp của khách hàng khác vào hệ thống"
+    },
+    {
+     "k": "C",
+     "x": "Chỉ thử mở ứng dụng mà không nhập dữ liệu"
+    },
+    {
+     "k": "D",
+     "x": "Xóa bản sao cũ để tránh xung đột"
+    }
+   ],
+   "ans": "A",
+   "exp": "Sao lưu sẵn có giúp khôi phục dữ liệu; cần kiểm tra dữ liệu và chức năng ứng dụng phục hồi."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F016",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Tổng hợp yêu cầu chuyên môn, quyền riêng tư và xác nhận chất lượng.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.obj · tôn trọng tài sản và dữ liệu riêng tư",
+   "source_section": "obj",
+   "source_topic": "tôn trọng tài sản và dữ liệu riêng tư",
+   "q": "Laptop khách hàng cần sửa lỗi phần mềm, có ảnh riêng tư và dữ liệu công việc. Phương án nào cân bằng chẩn đoán, bảo mật và bàn giao?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Xin phép phạm vi sửa, sao lưu phần cần thiết với quyền phù hợp, kiểm thử rồi bàn giao"
+    },
+    {
+     "k": "B",
+     "x": "Chép toàn bộ thư mục cá nhân lên dịch vụ công cộng để tiện xem"
+    },
+    {
+     "k": "C",
+     "x": "Xem mọi tệp để tìm lỗi rồi giữ một bản sao vô thời hạn"
+    },
+    {
+     "k": "D",
+     "x": "Cài lại máy ngay, chỉ phục hồi dữ liệu nếu khách yêu cầu sau"
+    }
+   ],
+   "ans": "A",
+   "exp": "Phương án đúng giới hạn quyền truy cập, giảm nguy cơ mất dữ liệu và kiểm chứng kết quả sửa chữa."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-F017",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Phân tích nhiều triệu chứng và chọn quy trình phân biệt nguyên nhân.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.steps · Quy trình Chẩn đoán sự cố",
+   "source_section": "steps",
+   "source_topic": "Quy trình Chẩn đoán sự cố",
+   "q": "Hai máy ở cùng phòng đều không vào Internet. Máy A mất đèn LAN, máy B có đèn LAN và địa chỉ IP nhưng không phân giải được tên miền. Cách phân công kiểm tra nào hợp lý nhất?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Cài driver màn hình trên cả hai máy"
+    },
+    {
+     "k": "B",
+     "x": "Kiểm tra đường kết nối vật lý của A; kiểm tra cấu hình DNS và khả năng phân giải của B"
+    },
+    {
+     "k": "C",
+     "x": "Thay chung hai ổ cứng rồi cài lại Windows"
+    },
+    {
+     "k": "D",
+     "x": "Đặt cùng một địa chỉ IP tĩnh cho cả hai để kiểm tra"
+    }
+   ],
+   "ans": "B",
+   "exp": "Các dấu hiệu chỉ ra hai lớp vấn đề khác nhau; kiểm tra vật lý và DNS riêng giúp khoanh vùng, tránh xung đột IP."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-P001",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết khái niệm driver.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.key · Driver (Phần mềm điều khiển thiết bị)",
+   "source_section": "key",
+   "source_topic": "Driver (Phần mềm điều khiển thiết bị)",
+   "q": "Phần mềm trung gian giúp hệ điều hành giao tiếp với một thiết bị phần cứng được gọi là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Trình duyệt web."
+    },
+    {
+     "k": "B",
+     "x": "Trình nén dữ liệu."
+    },
+    {
+     "k": "C",
+     "x": "Bộ quản trị cơ sở dữ liệu."
+    },
+    {
+     "k": "D",
+     "x": "Driver (trình điều khiển thiết bị)."
+    }
+   ],
+   "ans": "D",
+   "exp": "Driver cung cấp giao diện để hệ điều hành điều khiển và trao đổi dữ liệu với thiết bị."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-P002",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Phân biệt nhiệm vụ bảo trì phần cứng và phần mềm.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.key · Các nhóm công việc chính",
+   "source_section": "key",
+   "source_topic": "Các nhóm công việc chính",
+   "q": "Công việc nào thuộc bảo trì phần mềm máy tính thay vì nâng cấp phần cứng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Thay ổ SSD đang lỗi bằng ổ SSD mới."
+    },
+    {
+     "k": "B",
+     "x": "Lắp thêm thanh RAM tương thích."
+    },
+    {
+     "k": "C",
+     "x": "Cập nhật trình điều khiển card mạng để cải thiện tính tương thích."
+    },
+    {
+     "k": "D",
+     "x": "Thay quạt tản nhiệt bị hỏng."
+    }
+   ],
+   "ans": "C",
+   "exp": "Driver là phần mềm điều khiển; cập nhật driver là công việc phần mềm."
+  },
+  {
+   "id": "DRAFT-T12-B19-MC-P003",
+   "lesson": "ICT12_B19",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Chọn bước chẩn đoán hợp lý, tránh thay linh kiện khi chưa có bằng chứng.",
+   "source_reference": "data/lessons/ICT12_B19.js · sec.key · Yêu cầu về kiến thức và kỹ năng",
+   "source_section": "key",
+   "source_topic": "Yêu cầu về kiến thức và kỹ năng",
+   "q": "Sau khi cập nhật hệ điều hành, một máy tính không in được dù máy in vẫn hoạt động bình thường với máy khác. Kỹ thuật viên nên làm gì trước khi cân nhắc thay linh kiện?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Thay ngay máy in vì đã có hiện tượng không in được."
+    },
+    {
+     "k": "B",
+     "x": "Kiểm tra trình điều khiển tương thích và cấu hình máy in trên máy lỗi."
+    },
+    {
+     "k": "C",
+     "x": "Đổi ổ SSD của máy lỗi mà chưa kiểm tra phần mềm."
+    },
+    {
+     "k": "D",
+     "x": "Cài lại toàn bộ ứng dụng văn phòng trước khi kiểm tra kết nối in."
+    }
+   ],
+   "ans": "B",
+   "exp": "Máy in hoạt động ở máy khác và lỗi xuất hiện sau cập nhật, nên ưu tiên kiểm tra driver/cấu hình trên máy lỗi."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F001",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ mục tiêu quản trị.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · Khái niệm Quản trị CNTT",
+   "source_section": "key",
+   "source_topic": "Khái niệm Quản trị CNTT",
+   "q": "Quản trị CNTT hướng tới kết quả nào trong một tổ chức?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chỉ tạo thêm phần mềm, không cần hạ tầng"
+    },
+    {
+     "k": "B",
+     "x": "Mọi bộ phận phải dùng chung một mật khẩu"
+    },
+    {
+     "k": "C",
+     "x": "Chỉ tăng dung lượng máy chủ bất kể nhu cầu"
+    },
+    {
+     "k": "D",
+     "x": "Hệ thống và dữ liệu vận hành an toàn, ổn định, hiệu quả"
+    }
+   ],
+   "ans": "D",
+   "exp": "Quản trị điều phối tài nguyên CNTT để phục vụ hoạt động đáng tin cậy của tổ chức."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F002",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện nhiệm vụ SysAdmin.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · Quản trị và bảo trì hệ thống",
+   "source_section": "key",
+   "source_topic": "Quản trị và bảo trì hệ thống",
+   "q": "Vai trò nào thường chịu trách nhiệm duy trì hệ điều hành máy chủ và các dịch vụ ứng dụng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Biên tập nội dung"
+    },
+    {
+     "k": "B",
+     "x": "Kỹ thuật dựng phim"
+    },
+    {
+     "k": "C",
+     "x": "Quản trị hệ thống"
+    },
+    {
+     "k": "D",
+     "x": "Thiết kế mỹ thuật"
+    }
+   ],
+   "ans": "C",
+   "exp": "Quản trị hệ thống trực tiếp quản lý máy chủ, hệ điều hành và dịch vụ chạy trên đó."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F003",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết vai trò an toàn thông tin.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · Bảo mật hệ thống thông tin",
+   "source_section": "key",
+   "source_topic": "Bảo mật hệ thống thông tin",
+   "q": "Nghề nào tập trung chuyên sâu vào phát hiện đe dọa và ứng cứu sự cố an toàn thông tin?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chuyên viên nhập liệu"
+    },
+    {
+     "k": "B",
+     "x": "Quản lý kho hàng"
+    },
+    {
+     "k": "C",
+     "x": "Thiết kế giao diện"
+    },
+    {
+     "k": "D",
+     "x": "Chuyên gia bảo mật hệ thống thông tin"
+    }
+   ],
+   "ans": "D",
+   "exp": "Chuyên gia bảo mật theo dõi nguy cơ, triển khai biện pháp bảo vệ và ứng cứu sự cố."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F004",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ thuật ngữ IDS.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.terms · Hệ thống phát hiện xâm nhập",
+   "source_section": "terms",
+   "source_topic": "Hệ thống phát hiện xâm nhập",
+   "q": "IDS trong quản trị an toàn thông tin có nghĩa là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Hệ thống phân phối điện"
+    },
+    {
+     "k": "B",
+     "x": "Hệ thống phát hiện xâm nhập"
+    },
+    {
+     "k": "C",
+     "x": "Hệ điều hành cho thiết bị di động"
+    },
+    {
+     "k": "D",
+     "x": "Hệ thống thiết kế hình ảnh"
+    }
+   ],
+   "ans": "B",
+   "exp": "Intrusion Detection System là hệ thống giám sát nhằm phát hiện dấu hiệu xâm nhập."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F005",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện chức năng thiết bị mạng.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · Router, Switch, Firewall",
+   "source_section": "key",
+   "source_topic": "Router, Switch, Firewall",
+   "q": "Thiết bị nào thường hỗ trợ kiểm soát lưu lượng mạng theo quy tắc bảo mật?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Tường lửa"
+    },
+    {
+     "k": "B",
+     "x": "Ổ đĩa ngoài"
+    },
+    {
+     "k": "C",
+     "x": "Máy chiếu"
+    },
+    {
+     "k": "D",
+     "x": "Máy quét tài liệu"
+    }
+   ],
+   "ans": "A",
+   "exp": "Tường lửa thực thi các quy tắc lưu lượng, hỗ trợ kiểm soát kết nối vào và ra."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F006",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ lĩnh vực chứng chỉ mạng.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · CCNA",
+   "source_section": "key",
+   "source_topic": "CCNA",
+   "q": "Chứng chỉ CCNA được nhắc tới thuộc mảng kiến thức nghề nghiệp nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Soạn thảo nội dung"
+    },
+    {
+     "k": "B",
+     "x": "Sản xuất hoạt hình"
+    },
+    {
+     "k": "C",
+     "x": "Mạng máy tính"
+    },
+    {
+     "k": "D",
+     "x": "Biên tập âm thanh"
+    }
+   ],
+   "ans": "C",
+   "exp": "CCNA liên quan các kiến thức nền tảng về mạng và thiết bị mạng Cisco."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F007",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết kỹ năng phối hợp.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · Kỹ năng mềm",
+   "source_section": "key",
+   "source_topic": "Kỹ năng mềm",
+   "q": "Kỹ năng nào giúp phối hợp hiệu quả khi một sự cố cần chuyên gia mạng và chuyên gia bảo mật cùng xử lý?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Thiết kế biểu trưng"
+    },
+    {
+     "k": "B",
+     "x": "Gõ bàn phím nhanh"
+    },
+    {
+     "k": "C",
+     "x": "Sắp xếp tài liệu theo màu"
+    },
+    {
+     "k": "D",
+     "x": "Làm việc nhóm và giao tiếp"
+    }
+   ],
+   "ans": "D",
+   "exp": "Phối hợp và chia sẻ thông tin giữa các vai trò giúp xử lý sự cố hiệu quả."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F008",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Phân biệt phát triển ứng dụng và quản trị mạng.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.err · Lỗi nhầm lẫn giữa Quản trị mạng và Lập trình phần mềm",
+   "source_section": "err",
+   "source_topic": "Lỗi nhầm lẫn giữa Quản trị mạng và Lập trình phần mềm",
+   "q": "Một lập trình viên hoàn thành ứng dụng quản lý, quản trị mạng vẫn có nhiệm vụ gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Duy trì đường truyền và hạ tầng để ứng dụng có thể được truy cập"
+    },
+    {
+     "k": "B",
+     "x": "Chấm điểm khả năng lập trình của người dùng"
+    },
+    {
+     "k": "C",
+     "x": "Viết lại mọi chức năng của ứng dụng"
+    },
+    {
+     "k": "D",
+     "x": "Thay thế giao diện ứng dụng theo sở thích"
+    }
+   ],
+   "ans": "A",
+   "exp": "Ứng dụng hoạt động phụ thuộc hạ tầng mạng, khác với việc lập trình nên phần mềm."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F009",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích mối liên hệ hiệu quả và bảo mật.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · an toàn thông tin & an ninh mạng",
+   "source_section": "key",
+   "source_topic": "an toàn thông tin & an ninh mạng",
+   "q": "Vì sao quản trị CNTT không thể chỉ tối ưu tốc độ mà bỏ qua an toàn thông tin?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Dữ liệu đã số hóa không thể bị đánh cắp"
+    },
+    {
+     "k": "B",
+     "x": "Chỉ thiết bị chậm mới bị tấn công mạng"
+    },
+    {
+     "k": "C",
+     "x": "Hệ thống nhanh nhưng dữ liệu có thể bị truy cập trái phép hoặc mất tính sẵn sàng"
+    },
+    {
+     "k": "D",
+     "x": "Tốc độ và an toàn luôn là cùng một chỉ số"
+    }
+   ],
+   "ans": "C",
+   "exp": "Hiệu suất là một phần mục tiêu; bảo vệ dữ liệu và dịch vụ cũng cần thiết."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F010",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích phân công theo nguyên nhân.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · Quản trị Hệ thống",
+   "source_section": "key",
+   "source_topic": "Quản trị Hệ thống",
+   "q": "Máy chủ gửi thư điện tử chạy bình thường nhưng các máy khác không liên lạc được do thiết bị chuyển mạch lỗi. Mảng nào cần được ưu tiên kiểm tra?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Biên tập nội dung thư"
+    },
+    {
+     "k": "B",
+     "x": "Quản trị cơ sở dữ liệu vì thư luôn ở cơ sở dữ liệu"
+    },
+    {
+     "k": "C",
+     "x": "Quản trị mạng vì dấu hiệu nằm ở kết nối"
+    },
+    {
+     "k": "D",
+     "x": "Thiết kế phần mềm thư điện tử vì lỗi nào cũng do ứng dụng"
+    }
+   ],
+   "ans": "C",
+   "exp": "Thiết bị chuyển mạch nằm ở hạ tầng mạng, nên cần kiểm tra kết nối trước khi sửa dịch vụ."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F011",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích nhu cầu cập nhật công nghệ.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · điện toán đám mây",
+   "source_section": "key",
+   "source_topic": "điện toán đám mây",
+   "q": "Tổ chức chuyển thêm dịch vụ lên đám mây. Vì sao nhân viên quản trị vẫn cần cập nhật kiến thức?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chuyển lên đám mây loại bỏ nhu cầu giám sát"
+    },
+    {
+     "k": "B",
+     "x": "Mô hình vận hành, quyền truy cập và công nghệ có thể thay đổi"
+    },
+    {
+     "k": "C",
+     "x": "Dịch vụ đám mây luôn hoạt động không cần mạng"
+    },
+    {
+     "k": "D",
+     "x": "Mọi tài nguyên đám mây đều tự cấu hình an toàn"
+    }
+   ],
+   "ans": "B",
+   "exp": "Quản trị môi trường mới đòi hỏi hiểu công nghệ, trách nhiệm vận hành và cơ chế bảo vệ dữ liệu."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F012",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích ý nghĩa tư duy hệ thống.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · tư duy hệ thống",
+   "source_section": "key",
+   "source_topic": "tư duy hệ thống",
+   "q": "Vì sao tư duy hệ thống quan trọng khi xử lý gián đoạn dịch vụ trực tuyến?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Giúp xét quan hệ giữa mạng, máy chủ, ứng dụng và dữ liệu trước khi thay đổi"
+    },
+    {
+     "k": "B",
+     "x": "Giúp thay mọi cấu hình cùng lúc mà không cần kiểm tra"
+    },
+    {
+     "k": "C",
+     "x": "Giúp tránh trao đổi với bộ phận khác"
+    },
+    {
+     "k": "D",
+     "x": "Giúp mặc định lỗi luôn do bộ định tuyến"
+    }
+   ],
+   "ans": "A",
+   "exp": "Gián đoạn có thể xuất phát từ nhiều thành phần phụ thuộc; phân tích hệ thống hạn chế chẩn đoán sai."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F013",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng phân công nghề trong sự cố dịch vụ.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.ex · Tấn công DDoS",
+   "source_section": "ex",
+   "source_topic": "Tấn công DDoS",
+   "q": "Trang đặt hàng của doanh nghiệp đột ngột quá tải vì lượng truy cập bất thường. Nhóm nào nên phối hợp điều tra lưu lượng và hạn chế gián đoạn dịch vụ?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Nhóm thiết kế logo cùng nhóm kế toán"
+    },
+    {
+     "k": "B",
+     "x": "Nhóm quản trị mạng cùng nhóm bảo mật"
+    },
+    {
+     "k": "C",
+     "x": "Nhóm nội dung viết thêm bài để giảm tải"
+    },
+    {
+     "k": "D",
+     "x": "Chỉ nhóm nhập dữ liệu đơn hàng"
+    }
+   ],
+   "ans": "B",
+   "exp": "Mạng và bảo mật phối hợp đánh giá lưu lượng bất thường, triển khai biện pháp phòng thủ thích hợp."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F014",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng phân công theo dấu hiệu máy chủ.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · Quản trị và bảo trì hệ thống",
+   "source_section": "key",
+   "source_topic": "Quản trị và bảo trì hệ thống",
+   "q": "Ứng dụng dùng chung mất dịch vụ sau khi máy chủ hết dung lượng đĩa, còn các máy khác truy cập Internet bình thường. Ai nên điều tra ban đầu?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Quản lý mạng xã hội"
+    },
+    {
+     "k": "B",
+     "x": "Quản trị hệ thống máy chủ"
+    },
+    {
+     "k": "C",
+     "x": "Lập trình giao diện di động"
+    },
+    {
+     "k": "D",
+     "x": "Thiết kế quảng cáo"
+    }
+   ],
+   "ans": "B",
+   "exp": "Dung lượng máy chủ và dịch vụ ứng dụng thuộc phạm vi quản trị hệ thống."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F015",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Vận dụng kiến thức để đề xuất lộ trình an toàn.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.steps · Thi lấy các chứng chỉ mạng nền tảng",
+   "source_section": "steps",
+   "source_topic": "Thi lấy các chứng chỉ mạng nền tảng",
+   "q": "Một học sinh muốn theo nghề an toàn thông tin, đã biết lập trình cơ bản nhưng thiếu kiến thức mạng. Lộ trình bổ sung phù hợp là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Học nền tảng mạng và hệ điều hành, rồi rèn kỹ năng bảo mật qua môi trường thực hành hợp pháp"
+    },
+    {
+     "k": "B",
+     "x": "Bỏ qua mạng để chỉ học thiết kế logo"
+    },
+    {
+     "k": "C",
+     "x": "Thực hành truy cập hệ thống trường không có phép để lấy kinh nghiệm"
+    },
+    {
+     "k": "D",
+     "x": "Chỉ học thuộc tên chứng chỉ rồi xin làm quản trị ngay"
+    }
+   ],
+   "ans": "A",
+   "exp": "Kiến thức mạng và hệ điều hành là nền tảng bảo mật; thực hành cần có quyền và môi trường phù hợp."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F016",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Tổng hợp phân công theo nhiều yêu cầu vận hành.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · phát hiện xâm nhập",
+   "source_section": "key",
+   "source_topic": "phát hiện xâm nhập",
+   "q": "Trường cần vận hành hệ thống đăng ký trực tuyến. Có nguy cơ gián đoạn mạng, máy chủ không đủ dung lượng và truy cập trái phép. Phương án phân công nào bao quát đúng ba rủi ro?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Nhóm hệ thống tăng dung lượng nhưng bỏ qua kết nối và quyền truy cập"
+    },
+    {
+     "k": "B",
+     "x": "Nhóm bảo mật tắt tất cả dịch vụ vô thời hạn; hai nhóm còn lại không tham gia"
+    },
+    {
+     "k": "C",
+     "x": "Chỉ nhóm mạng xử lý tất cả bằng cách thay cáp"
+    },
+    {
+     "k": "D",
+     "x": "Nhóm mạng giám sát kết nối, nhóm hệ thống kiểm tra tài nguyên và dịch vụ, nhóm bảo mật rà soát quyền và cảnh báo"
+    }
+   ],
+   "ans": "D",
+   "exp": "Ba nhóm có vai trò bổ trợ; giao nhiệm vụ theo loại rủi ro giúp phối hợp đầy đủ mà không bỏ qua an toàn."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-F017",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Phân tích bất định để chọn phản ứng vận hành cân bằng.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · ứng cứu",
+   "source_section": "key",
+   "source_topic": "ứng cứu",
+   "q": "Cảnh báo phát hiện lưu lượng bất thường đi kèm dịch vụ máy chủ chậm; chưa rõ đó là tấn công hay quá tải do đông người dùng. Kế hoạch nào hợp lý?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chặn tất cả người dùng vĩnh viễn chỉ vì có cảnh báo"
+    },
+    {
+     "k": "B",
+     "x": "Phối hợp đọc log và số liệu mạng/máy chủ, đánh giá nguyên nhân rồi áp dụng biện pháp phòng thủ phù hợp"
+    },
+    {
+     "k": "C",
+     "x": "Nâng cấp CPU ngay và bỏ qua cảnh báo an toàn"
+    },
+    {
+     "k": "D",
+     "x": "Xóa log để giảm dung lượng mà không lưu bằng chứng"
+    }
+   ],
+   "ans": "B",
+   "exp": "Cùng thu thập bằng chứng giúp phân biệt quá tải và hành vi bất thường; quyết định dựa trên bằng chứng hạn chế gián đoạn không cần thiết."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-P001",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết nhiệm vụ quản trị mạng.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · Các mảng nghề quản trị chính",
+   "source_section": "key",
+   "source_topic": "Các mảng nghề quản trị chính",
+   "q": "Nhóm nghề nào tập trung quản lý và duy trì hạ tầng Router, Switch và đường truyền LAN/WAN?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Quản trị mạng."
+    },
+    {
+     "k": "B",
+     "x": "Lập trình ứng dụng."
+    },
+    {
+     "k": "C",
+     "x": "Thiết kế đồ họa số."
+    },
+    {
+     "k": "D",
+     "x": "Biên tập nội dung website."
+    }
+   ],
+   "ans": "A",
+   "exp": "Quản trị mạng phụ trách hạ tầng kết nối và sự thông suốt của đường truyền."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-P002",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Phân biệt phạm vi công việc của hai nghề.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · Phân biệt Quản trị Mạng vs Quản trị Hệ thống",
+   "source_section": "key",
+   "source_topic": "Phân biệt Quản trị Mạng vs Quản trị Hệ thống",
+   "q": "Hoạt động nào đặc trưng hơn cho quản trị hệ thống so với quản trị mạng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Cấu hình cổng kết nối trên switch."
+    },
+    {
+     "k": "B",
+     "x": "Kiểm tra phân vùng VLAN của mạng LAN."
+    },
+    {
+     "k": "C",
+     "x": "Đo chất lượng kết nối Wi-Fi giữa các phòng."
+    },
+    {
+     "k": "D",
+     "x": "Cấu hình và duy trì dịch vụ, tài khoản trên hệ điều hành máy chủ."
+    }
+   ],
+   "ans": "D",
+   "exp": "Quản trị hệ thống tập trung vào máy chủ, hệ điều hành, ứng dụng và tài khoản; các việc còn lại thuộc hạ tầng mạng."
+  },
+  {
+   "id": "DRAFT-T12-B20-MC-P003",
+   "lesson": "ICT12_B20",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Chọn tác vụ ứng cứu phù hợp khi có dấu hiệu sự cố.",
+   "source_reference": "data/lessons/ICT12_B20.js · sec.key · Bảo mật hệ thống thông tin",
+   "source_section": "key",
+   "source_topic": "Bảo mật hệ thống thông tin",
+   "q": "Hệ thống của trường ghi nhận nhiều lần đăng nhập thất bại bất thường vào tài khoản quản trị. Nhân sự phụ trách bảo mật nên ưu tiên việc nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Tắt ghi nhật ký để máy chủ bớt tải."
+    },
+    {
+     "k": "B",
+     "x": "Mở rộng quyền quản trị cho mọi tài khoản để giảm số lần thất bại."
+    },
+    {
+     "k": "C",
+     "x": "Kiểm tra nhật ký, đánh giá nguy cơ và phối hợp bảo vệ tài khoản theo quy trình ứng cứu."
+    },
+    {
+     "k": "D",
+     "x": "Sửa giao diện website trước khi tìm nguyên nhân sự cố."
+    }
+   ],
+   "ans": "C",
+   "exp": "Xem nhật ký và áp dụng biện pháp bảo vệ tài khoản là bước phù hợp để nhận diện và khống chế sự cố; không vô hiệu hóa kiểm soát."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F001",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện ứng dụng theo ngành.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · Tài chính - Ngân hàng",
+   "source_section": "key",
+   "source_topic": "Tài chính - Ngân hàng",
+   "q": "Ứng dụng nào gắn trực tiếp với hoạt động tài chính ngân hàng số?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Thực hiện giao dịch và quản lý tài khoản trực tuyến"
+    },
+    {
+     "k": "B",
+     "x": "Quản lý cảm biến tưới vườn"
+    },
+    {
+     "k": "C",
+     "x": "Điều khiển robot hàn trong nhà máy"
+    },
+    {
+     "k": "D",
+     "x": "Lưu trữ phim làm tư liệu học tập"
+    }
+   ],
+   "ans": "A",
+   "exp": "Giao dịch qua nền tảng số là một ứng dụng điển hình của CNTT trong ngân hàng."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F002",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ ứng dụng IoT trong sản xuất.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · Công nghiệp & Sản xuất",
+   "source_section": "key",
+   "source_topic": "Công nghiệp & Sản xuất",
+   "q": "Công nghệ nào cho phép cảm biến trên dây chuyền sản xuất gửi số liệu qua mạng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Biểu tượng favicon"
+    },
+    {
+     "k": "B",
+     "x": "Trình soạn thảo ngoại tuyến"
+    },
+    {
+     "k": "C",
+     "x": "Dàn trang in sách"
+    },
+    {
+     "k": "D",
+     "x": "Internet vạn vật (IoT)"
+    }
+   ],
+   "ans": "D",
+   "exp": "IoT kết nối thiết bị và cảm biến để truyền dữ liệu, hỗ trợ theo dõi sản xuất."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F003",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết ý nghĩa CRM.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · quản lý dữ liệu khách hàng (CRM)",
+   "source_section": "key",
+   "source_topic": "quản lý dữ liệu khách hàng (CRM)",
+   "q": "Hệ thống CRM được nêu như một ví dụ CNTT trong lĩnh vực nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chỉnh hình ảnh chụp phong cảnh"
+    },
+    {
+     "k": "B",
+     "x": "Vận hành cổng trình chiếu trực tiếp"
+    },
+    {
+     "k": "C",
+     "x": "Quản lý quan hệ khách hàng của doanh nghiệp"
+    },
+    {
+     "k": "D",
+     "x": "Cài driver hệ điều hành"
+    }
+   ],
+   "ans": "C",
+   "exp": "CRM hỗ trợ lưu và khai thác thông tin quan hệ với khách hàng."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F004",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ các xu hướng được nêu.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · Ba trụ cột công nghệ xu hướng",
+   "source_section": "key",
+   "source_topic": "Ba trụ cột công nghệ xu hướng",
+   "q": "Bộ ba công nghệ xu hướng nào được nhấn mạnh trong định hướng nghề CNTT của bài học?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "VGA, HDMI và DisplayPort"
+    },
+    {
+     "k": "B",
+     "x": "AI, Big Data và IoT"
+    },
+    {
+     "k": "C",
+     "x": "Header, Footer và Favicon"
+    },
+    {
+     "k": "D",
+     "x": "Logo, phông chữ và bảng màu"
+    }
+   ],
+   "ans": "B",
+   "exp": "AI, dữ liệu lớn và IoT là ba xu hướng được bài học dùng để định hướng tìm hiểu nghề."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F005",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết vai trò giám đốc công nghệ.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · CTO (Chief Technology Officer)",
+   "source_section": "key",
+   "source_topic": "CTO (Chief Technology Officer)",
+   "q": "Chức danh CTO có trọng tâm công việc nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Định hướng công nghệ, nghiên cứu và phát triển sản phẩm kỹ thuật"
+    },
+    {
+     "k": "B",
+     "x": "Thiết kế lịch làm việc của bộ phận hành chính"
+    },
+    {
+     "k": "C",
+     "x": "Chỉ kiểm tra chính tả các văn bản"
+    },
+    {
+     "k": "D",
+     "x": "Quản lý riêng hồ sơ tuyển sinh"
+    }
+   ],
+   "ans": "A",
+   "exp": "CTO phụ trách định hướng và phát triển công nghệ ở cấp tổ chức."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F006",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết nhiệm vụ CIO.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · CIO (Chief Information Officer)",
+   "source_section": "key",
+   "source_topic": "CIO (Chief Information Officer)",
+   "q": "Vai trò CIO thường nhấn mạnh nhiệm vụ nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Định hướng sử dụng CNTT phục vụ quản trị và vận hành tổ chức"
+    },
+    {
+     "k": "B",
+     "x": "Vận chuyển thiết bị giữa các phòng"
+    },
+    {
+     "k": "C",
+     "x": "Tạo mọi bức ảnh cho website"
+    },
+    {
+     "k": "D",
+     "x": "Thay riêng từng ổ cứng máy trạm"
+    }
+   ],
+   "ans": "A",
+   "exp": "CIO tập trung chiến lược thông tin và ứng dụng CNTT hỗ trợ hoạt động tổ chức."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F007",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ bước tự đánh giá.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.steps · Đánh giá năng lực bản thân",
+   "source_section": "steps",
+   "source_topic": "Đánh giá năng lực bản thân",
+   "q": "Trong hoạt động định hướng nghề nghiệp cá nhân, việc nào được đề xuất trước khi xác định lộ trình học tập?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chọn ngành chỉ theo tên trường nổi tiếng"
+    },
+    {
+     "k": "B",
+     "x": "Đăng ký một chứng chỉ bất kỳ không cần mục tiêu"
+    },
+    {
+     "k": "C",
+     "x": "Tự đánh giá năng lực và khả năng học tập"
+    },
+    {
+     "k": "D",
+     "x": "Bỏ qua mọi môn học nền tảng"
+    }
+   ],
+   "ans": "C",
+   "exp": "Tự đánh giá giúp xác định điểm mạnh, điểm thiếu và mục tiêu học tập thực tế."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F008",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích lợi ích phân tích dữ liệu bán lẻ.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · phân tích dữ liệu bán hàng",
+   "source_section": "key",
+   "source_topic": "phân tích dữ liệu bán hàng",
+   "q": "Vì sao cơ sở dữ liệu giao dịch có ích cho người quản lý cửa hàng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chỉ dùng để thay đổi màu sắc website"
+    },
+    {
+     "k": "B",
+     "x": "Có thể phân tích xu hướng mua hàng để ra quyết định tồn kho phù hợp"
+    },
+    {
+     "k": "C",
+     "x": "Dữ liệu tự động bảo đảm mọi mặt hàng bán hết"
+    },
+    {
+     "k": "D",
+     "x": "Khi lưu dữ liệu thì không cần cập nhật số lượng hàng"
+    }
+   ],
+   "ans": "B",
+   "exp": "Phân tích dữ liệu giao dịch giúp phát hiện xu hướng; kết quả hỗ trợ chứ không thay thế mọi quyết định."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F009",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích vai trò CNTT ngoài ngành kỹ thuật.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · Khoa học xã hội & Nhân văn",
+   "source_section": "key",
+   "source_topic": "Khoa học xã hội & Nhân văn",
+   "q": "Các nhà nghiên cứu xã hội thu thập nhiều kết quả khảo sát. CNTT có thể hỗ trợ công việc nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Thay toàn bộ người tham gia khảo sát bằng kết quả giả định"
+    },
+    {
+     "k": "B",
+     "x": "Xóa mọi ý kiến khác số đông"
+    },
+    {
+     "k": "C",
+     "x": "Tổng hợp và phân tích dữ liệu để khám phá xu hướng trả lời"
+    },
+    {
+     "k": "D",
+     "x": "Bảo đảm dữ liệu luôn đúng mà không cần kiểm tra"
+    }
+   ],
+   "ans": "C",
+   "exp": "Công cụ dữ liệu hỗ trợ phân tích và tổng hợp, nhưng vẫn cần kiểm tra chất lượng thông tin."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F010",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích mối quan hệ CNTT và nghiệp vụ.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · phân tích dữ liệu thị trường",
+   "source_section": "key",
+   "source_topic": "phân tích dữ liệu thị trường",
+   "q": "Một công ty dùng phần mềm phân tích số liệu để tìm xu hướng. Vì sao người làm CNTT cần hiểu bối cảnh ngành ứng dụng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Vì mọi lĩnh vực có cùng loại dữ liệu và nhiệm vụ"
+    },
+    {
+     "k": "B",
+     "x": "Để hiểu ý nghĩa dữ liệu, yêu cầu của người dùng và lựa chọn giải pháp phù hợp"
+    },
+    {
+     "k": "C",
+     "x": "Vì hiểu bối cảnh sẽ không cần kỹ năng kỹ thuật nào"
+    },
+    {
+     "k": "D",
+     "x": "Để chỉ làm đẹp biểu đồ mà không kiểm tra số liệu"
+    }
+   ],
+   "ans": "B",
+   "exp": "Hiểu nghiệp vụ giúp lựa chọn công cụ và giải thích dữ liệu đúng mục tiêu; kỹ năng kỹ thuật vẫn cần."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F011",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích sự đa dạng lộ trình đào tạo.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · Đào tạo",
+   "source_section": "key",
+   "source_topic": "Đào tạo",
+   "q": "Vì sao không nên xem bằng đại học là con đường duy nhất để bắt đầu tìm hiểu nghề CNTT?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Mọi vị trí CNTT đều không cần kiến thức chuyên môn"
+    },
+    {
+     "k": "B",
+     "x": "Mọi ngành CNTT có điều kiện tuyển dụng giống nhau"
+    },
+    {
+     "k": "C",
+     "x": "Chỉ có chứng chỉ ngắn hạn mới có giá trị"
+    },
+    {
+     "k": "D",
+     "x": "Có nhiều hình thức đào tạo và lộ trình bổ sung kỹ năng tùy mục tiêu nghề"
+    }
+   ],
+   "ans": "D",
+   "exp": "Các lộ trình học tập gồm nhiều bậc học và khóa bổ sung; cần đối chiếu yêu cầu nghề dự định."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F012",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "So sánh hai hướng quản lý CNTT.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · CTO vs CIO",
+   "source_section": "key",
+   "source_topic": "CTO vs CIO",
+   "q": "Một tổ chức muốn cải tiến nền tảng sản phẩm kỹ thuật, đồng thời số hóa quy trình nội bộ. Cách phân biệt trọng tâm CTO và CIO nào phù hợp?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "CIO chỉ sửa router; CTO chỉ thay bàn phím"
+    },
+    {
+     "k": "B",
+     "x": "Cả hai chỉ phụ trách nhập dữ liệu"
+    },
+    {
+     "k": "C",
+     "x": "CTO chỉ làm kế toán, CIO chỉ thiết kế đồ họa"
+    },
+    {
+     "k": "D",
+     "x": "CTO định hướng sản phẩm và công nghệ; CIO định hướng ứng dụng CNTT trong vận hành"
+    }
+   ],
+   "ans": "D",
+   "exp": "Hai chức danh có thể phối hợp nhưng thường có trọng tâm chiến lược khác nhau."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F013",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng kỹ năng chọn nguồn cho hướng nghiệp.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.steps · Tìm kiếm trên trang web chính thức",
+   "source_section": "steps",
+   "source_topic": "Tìm kiếm trên trang web chính thức",
+   "q": "Nhóm học sinh muốn báo cáo về một ngành đào tạo CNTT. Nguồn nào nên ưu tiên để xác định chương trình học của một trường?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Trang chính thức công bố chương trình của chính trường đó"
+    },
+    {
+     "k": "B",
+     "x": "Quảng cáo không rõ đơn vị phát hành"
+    },
+    {
+     "k": "C",
+     "x": "Bài đăng đã cũ nhưng không rõ năm"
+    },
+    {
+     "k": "D",
+     "x": "Một bình luận ẩn danh không dẫn nguồn"
+    }
+   ],
+   "ans": "A",
+   "exp": "Nguồn chính thức cho biết thông tin chương trình; vẫn cần kiểm tra thời điểm cập nhật."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F014",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Vận dụng quy trình chuẩn bị hội thảo.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.steps · Lập dàn ý",
+   "source_section": "steps",
+   "source_topic": "Lập dàn ý",
+   "q": "Nhóm bốn bạn phải trình bày về nghề CNTT trong sản xuất. Cách tổ chức nào giảm trùng lặp và bỏ sót nội dung?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Mỗi bạn tự làm toàn bộ bài rồi ghép ngẫu nhiên"
+    },
+    {
+     "k": "B",
+     "x": "Làm slide trang trí trước rồi chọn thông tin sau"
+    },
+    {
+     "k": "C",
+     "x": "Phân công tìm hiểu ứng dụng, nhiệm vụ, yêu cầu nghề, cơ hội và thống nhất dàn ý trước"
+    },
+    {
+     "k": "D",
+     "x": "Chỉ một người tìm ảnh minh họa, các bạn khác chờ"
+    }
+   ],
+   "ans": "C",
+   "exp": "Dàn ý và phân công hỗ trợ phối hợp, kiểm soát độ đầy đủ và sự trùng lặp."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F015",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng cấu trúc nội dung hướng nghiệp.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · Phần III (2 phút)",
+   "source_section": "key",
+   "source_topic": "Phần III (2 phút)",
+   "q": "Bài thuyết trình nghề CNTT đã mô tả công việc và cơ sở đào tạo nhưng chưa bàn tới cơ hội và trở ngại. Nên bổ sung mục nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chép lại phần giới thiệu hai lần"
+    },
+    {
+     "k": "B",
+     "x": "Đổi toàn bộ hình nền mà không thêm nội dung"
+    },
+    {
+     "k": "C",
+     "x": "Nhu cầu việc làm, yêu cầu thay đổi kỹ năng và thách thức nghề"
+    },
+    {
+     "k": "D",
+     "x": "Thêm danh sách màu yêu thích của nhóm"
+    }
+   ],
+   "ans": "C",
+   "exp": "Cơ hội cùng thách thức giúp người nghe đánh giá nghề thực tế hơn, bổ sung trực tiếp mục còn thiếu."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F016",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Tổng hợp tự đánh giá, lựa chọn ngành và xây dựng lộ trình.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.steps · Xây dựng lộ trình học tập",
+   "source_section": "steps",
+   "source_topic": "Xây dựng lộ trình học tập",
+   "q": "Một học sinh thích phân tích dữ liệu kinh doanh, có thế mạnh Toán nhưng tiếng Anh và lập trình còn yếu. Kế hoạch một năm nào hợp lý nhất?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Học thuộc tên công nghệ mới nhưng không thực hành"
+    },
+    {
+     "k": "B",
+     "x": "Tìm hiểu chương trình phân tích dữ liệu, học lập trình nền tảng và tiếng Anh, làm dự án dữ liệu nhỏ rồi tự đánh giá"
+    },
+    {
+     "k": "C",
+     "x": "Chỉ ôn Toán vì các kỹ năng còn lại không cần thiết"
+    },
+    {
+     "k": "D",
+     "x": "Chọn ngay chức danh CIO mà không học nền tảng"
+    }
+   ],
+   "ans": "B",
+   "exp": "Kế hoạch kết hợp sở thích, năng lực hiện tại, yêu cầu nghề và khả năng theo dõi tiến bộ."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-F017",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "So sánh bối cảnh và đánh giá giải pháp theo mục tiêu.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · Ứng dụng CNTT trong các ngành nghề xã hội",
+   "source_section": "key",
+   "source_topic": "Ứng dụng CNTT trong các ngành nghề xã hội",
+   "q": "Nhóm báo cáo hai dự án: phân tích doanh số cửa hàng và theo dõi cảm biến dây chuyền. Kết luận nào thể hiện đúng việc lựa chọn công nghệ theo nhu cầu?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Cả hai chỉ cần dựng logo và không cần thu thập dữ liệu"
+    },
+    {
+     "k": "B",
+     "x": "Dự án bán lẻ nên dùng dữ liệu cảm biến bất kỳ, dự án sản xuất chỉ cần đổi thông tin khách hàng"
+    },
+    {
+     "k": "C",
+     "x": "Cả hai chỉ cần gắn nhãn AI, không cần xác định dữ liệu hay vấn đề"
+    },
+    {
+     "k": "D",
+     "x": "Dự án bán lẻ dùng dữ liệu giao dịch để tìm xu hướng; dự án sản xuất dùng IoT để thu số liệu thiết bị và phân tích vận hành"
+    }
+   ],
+   "ans": "D",
+   "exp": "Công nghệ phải gắn mục tiêu, loại dữ liệu và nhiệm vụ khác nhau của mỗi lĩnh vực."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-P001",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết một ứng dụng CNTT trong y tế.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · Ứng dụng CNTT trong các ngành nghề xã hội",
+   "source_section": "key",
+   "source_topic": "Ứng dụng CNTT trong các ngành nghề xã hội",
+   "q": "Ví dụ nào thuộc ứng dụng CNTT trong lĩnh vực y tế?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Điều khiển tự động dây chuyền đóng gói."
+    },
+    {
+     "k": "B",
+     "x": "Quản lý bệnh án điện tử."
+    },
+    {
+     "k": "C",
+     "x": "Tính toán đơn hàng thương mại điện tử."
+    },
+    {
+     "k": "D",
+     "x": "Quản lý giao dịch tài khoản ngân hàng."
+    }
+   ],
+   "ans": "B",
+   "exp": "Bệnh án điện tử hỗ trợ quản lý thông tin y tế và quá trình khám chữa bệnh."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-P002",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Liên hệ tốc độ thay đổi công nghệ với yêu cầu nghề nghiệp.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.key · Kỹ năng cốt lõi & Xu hướng tương lai",
+   "source_section": "key",
+   "source_topic": "Kỹ năng cốt lõi & Xu hướng tương lai",
+   "q": "Vì sao năng lực tự học và cập nhật kiến thức là quan trọng với người làm nghề CNTT?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Công nghệ, công cụ và yêu cầu an toàn thay đổi nhanh, khiến kiến thức cần được bổ sung liên tục."
+    },
+    {
+     "k": "B",
+     "x": "Mọi nghề CNTT đều chỉ sử dụng một công cụ trong suốt quá trình làm việc."
+    },
+    {
+     "k": "C",
+     "x": "Kỹ năng chuyên môn không cần thiết nếu đã có bằng cấp."
+    },
+    {
+     "k": "D",
+     "x": "Khi đã biết lập trình thì không cần tìm hiểu lĩnh vực ứng dụng."
+    }
+   ],
+   "ans": "A",
+   "exp": "Sự phát triển của công nghệ và thay đổi yêu cầu thực tiễn đòi hỏi năng lực học hỏi suốt đời."
+  },
+  {
+   "id": "DRAFT-T12-B21-MC-P003",
+   "lesson": "ICT12_B21",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Ứng dụng khuyến nghị trình bày vào nhiệm vụ hội thảo hướng nghiệp.",
+   "source_reference": "data/lessons/ICT12_B21.js · sec.err · Lỗi Slide quá nhiều chữ, nói vượt quá thời lượng quy định",
+   "source_section": "err",
+   "source_topic": "Lỗi Slide quá nhiều chữ, nói vượt quá thời lượng quy định",
+   "q": "Nhóm có 5 phút báo cáo nghề CNTT, nhưng bản nháp gồm 12 slide văn bản dài. Cách chỉnh sửa nào phù hợp nhất?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Giữ tất cả nội dung và tăng tốc độ đọc từng dòng."
+    },
+    {
+     "k": "B",
+     "x": "Bỏ phần kỹ năng và đào tạo, chỉ tăng kích thước tiêu đề."
+    },
+    {
+     "k": "C",
+     "x": "Chèn thêm chữ nhỏ để toàn bộ nội dung chi tiết nằm trong 3 slide."
+    },
+    {
+     "k": "D",
+     "x": "Chọn các ý trọng tâm về nhiệm vụ, kỹ năng và đào tạo; dùng từ khóa, sơ đồ và luyện thời gian."
+    }
+   ],
+   "ans": "D",
+   "exp": "Tóm tắt bằng từ khóa/sơ đồ và luyện phân bổ thời gian giúp trình bày đủ nội dung cốt lõi, vẫn dễ theo dõi."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F001",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ đặc trưng chuẩn VGA.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · Cổng VGA",
+   "source_section": "key",
+   "source_topic": "Cổng VGA",
+   "q": "Cáp VGA truyền loại tín hiệu nào đến máy chiếu truyền thống?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Hình ảnh tương tự, không kèm âm thanh"
+    },
+    {
+     "k": "B",
+     "x": "Hình ảnh và âm thanh số đồng thời"
+    },
+    {
+     "k": "C",
+     "x": "Chỉ âm thanh số"
+    },
+    {
+     "k": "D",
+     "x": "Dữ liệu Bluetooth không dây"
+    }
+   ],
+   "ans": "A",
+   "exp": "VGA truyền tín hiệu hình ảnh analog; âm thanh cần đường truyền riêng."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F002",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ ý nghĩa chế độ trình chiếu.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · PC screen only",
+   "source_section": "key",
+   "source_topic": "PC screen only",
+   "q": "Chế độ nào trong Windows + P chỉ hiển thị nội dung trên màn hình máy tính?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Second screen only"
+    },
+    {
+     "k": "B",
+     "x": "Duplicate"
+    },
+    {
+     "k": "C",
+     "x": "PC screen only"
+    },
+    {
+     "k": "D",
+     "x": "Extend"
+    }
+   ],
+   "ans": "C",
+   "exp": "PC screen only tắt hiển thị ở màn hình ngoài nhưng vẫn dùng màn hình máy tính."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F003",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện chế độ màn hình ngoài.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · Second screen only",
+   "source_section": "key",
+   "source_topic": "Second screen only",
+   "q": "Chế độ nào phù hợp khi cần chỉ hiển thị hình ảnh trên màn hình ngoài thay vì màn hình laptop?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "PC screen only"
+    },
+    {
+     "k": "B",
+     "x": "Duplicate"
+    },
+    {
+     "k": "C",
+     "x": "Extend"
+    },
+    {
+     "k": "D",
+     "x": "Second screen only"
+    }
+   ],
+   "ans": "D",
+   "exp": "Second screen only chọn màn hình ngoài làm nơi hiển thị duy nhất."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F004",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ bản chất kết nối Bluetooth.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · Kết nối không dây Bluetooth",
+   "source_section": "key",
+   "source_topic": "Kết nối không dây Bluetooth",
+   "q": "Bluetooth kết nối trực tiếp các thiết bị ở gần nhau nhờ phương tiện nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Sóng vô tuyến tầm ngắn"
+    },
+    {
+     "k": "B",
+     "x": "Cáp VGA"
+    },
+    {
+     "k": "C",
+     "x": "Cáp HDMI"
+    },
+    {
+     "k": "D",
+     "x": "Tia sáng từ máy chiếu"
+    }
+   ],
+   "ans": "A",
+   "exp": "Bluetooth sử dụng kết nối vô tuyến trong phạm vi phù hợp giữa các thiết bị."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F005",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ thao tác ghép đôi.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · ghép đôi (Pairing)",
+   "source_section": "key",
+   "source_topic": "ghép đôi (Pairing)",
+   "q": "Thuật ngữ Pairing trong kết nối thiết bị Bluetooth chỉ thao tác gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Đổi mật khẩu mạng Wi-Fi"
+    },
+    {
+     "k": "B",
+     "x": "Ghép đôi hai thiết bị để thiết lập quan hệ kết nối"
+    },
+    {
+     "k": "C",
+     "x": "Định dạng ổ USB"
+    },
+    {
+     "k": "D",
+     "x": "Thiết lập chế độ hai màn hình"
+    }
+   ],
+   "ans": "B",
+   "exp": "Ghép đôi là một bước nhận diện và thiết lập kết nối Bluetooth giữa các thiết bị phù hợp."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F006",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận diện thiết bị IoT gia đình.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · Nhà thông minh (Smart Home)",
+   "source_section": "key",
+   "source_topic": "Nhà thông minh (Smart Home)",
+   "q": "Thiết bị nào là ví dụ phù hợp của thành phần nhà thông minh có thể điều khiển qua ứng dụng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Bìa giấy hồ sơ"
+    },
+    {
+     "k": "B",
+     "x": "Thước kẻ cơ học"
+    },
+    {
+     "k": "C",
+     "x": "Cáp VGA thụ động"
+    },
+    {
+     "k": "D",
+     "x": "Ổ điện thông minh có kết nối mạng"
+    }
+   ],
+   "ans": "D",
+   "exp": "Ổ điện thông minh có thể nhận lệnh điều khiển và tham gia tự động hóa."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F007",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhớ công dụng cơ bản của kết nối USB.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · USB / Type-C",
+   "source_section": "key",
+   "source_topic": "USB / Type-C",
+   "q": "Kết nối USB-C thường được sử dụng cho nhóm chức năng nào, tùy khả năng thiết bị và cáp?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chỉ ghép đôi Bluetooth"
+    },
+    {
+     "k": "B",
+     "x": "Chỉ truyền hình ảnh analog"
+    },
+    {
+     "k": "C",
+     "x": "Chỉ chuyển tín hiệu qua sóng Wi-Fi"
+    },
+    {
+     "k": "D",
+     "x": "Trao đổi dữ liệu và cấp nguồn"
+    }
+   ],
+   "ans": "D",
+   "exp": "USB-C có thể truyền dữ liệu và cấp nguồn khi thiết bị và cáp hỗ trợ."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F008",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích vai trò thiết lập nguồn.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.steps · Input/Source: HDMI",
+   "source_section": "steps",
+   "source_topic": "Input/Source: HDMI",
+   "q": "Vì sao khi laptop đã nối HDMI nhưng máy chiếu vẫn hiện thông báo không có tín hiệu, cần kiểm tra nguồn đầu vào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Máy chiếu không thể nhận dữ liệu số"
+    },
+    {
+     "k": "B",
+     "x": "Chọn sai đầu vào luôn làm xóa dữ liệu laptop"
+    },
+    {
+     "k": "C",
+     "x": "Máy chiếu có thể đang chờ tín hiệu từ cổng khác"
+    },
+    {
+     "k": "D",
+     "x": "Cáp HDMI chỉ hoạt động khi có Internet"
+    }
+   ],
+   "ans": "C",
+   "exp": "Nguồn tín hiệu được chọn phải khớp cổng thực tế để máy chiếu nhận hình ảnh."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F009",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích sự khác nhau đường xuất hình và tiếng.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.err · Tivi hiển thị hình ảnh nhưng không có tiếng",
+   "source_section": "err",
+   "source_topic": "Tivi hiển thị hình ảnh nhưng không có tiếng",
+   "q": "Laptop xuất hình qua HDMI lên tivi nhưng âm thanh vẫn phát ở loa laptop. Nguyên nhân nào phù hợp?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Tivi chỉ phát được âm thanh từ cổng VGA"
+    },
+    {
+     "k": "B",
+     "x": "Hệ điều hành chưa chọn tivi làm thiết bị phát âm thanh"
+    },
+    {
+     "k": "C",
+     "x": "Phải cài Bluetooth để HDMI truyền hình"
+    },
+    {
+     "k": "D",
+     "x": "HDMI về nguyên tắc chỉ truyền hình ảnh analog"
+    }
+   ],
+   "ans": "B",
+   "exp": "HDMI hỗ trợ âm thanh; hệ điều hành có thể vẫn xuất tiếng qua loa laptop nếu chưa chọn đích khác."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F010",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 2,
+   "updated": "2026-12-27",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích chức năng kết nối Cloud.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · đăng ký lên Cloud",
+   "source_section": "key",
+   "source_topic": "đăng ký lên Cloud",
+   "q": "Vì sao một thiết bị nhà thông minh chỉ hỗ trợ kết nối Internet qua Wi-Fi cần kết nối vào mạng Wi-Fi gia đình để điều khiển từ xa qua dịch vụ đám mây?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Để loại bỏ hoàn toàn nhu cầu cấu hình thiết bị"
+    },
+    {
+     "k": "B",
+     "x": "Để gửi nhận lệnh và trạng thái qua dịch vụ đám mây"
+    },
+    {
+     "k": "C",
+     "x": "Để chuyển đổi cổng USB thành VGA"
+    },
+    {
+     "k": "D",
+     "x": "Để mọi điện thoại luôn điều khiển mà không cần quyền"
+    }
+   ],
+   "ans": "B",
+   "exp": "Kết nối Internet cho phép thiết bị liên lạc với dịch vụ từ xa; quyền truy cập vẫn cần được kiểm soát."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F011",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Giải thích ý nghĩa bước xác nhận.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · Accept (Chấp nhận)",
+   "source_section": "key",
+   "source_topic": "Accept (Chấp nhận)",
+   "q": "Vì sao người nhận cần xác nhận khi thiết bị Bluetooth yêu cầu truyền một tệp theo quy trình thông thường?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Để người nhận chủ động đồng ý nhận dữ liệu từ thiết bị gửi"
+    },
+    {
+     "k": "B",
+     "x": "Để xóa bản tệp của người gửi"
+    },
+    {
+     "k": "C",
+     "x": "Để Bluetooth chuyển sang truyền video HDMI"
+    },
+    {
+     "k": "D",
+     "x": "Để tăng độ phân giải máy chiếu"
+    }
+   ],
+   "ans": "A",
+   "exp": "Xác nhận giúp người nhận kiểm soát dữ liệu đến thay vì tự động chấp nhận mọi yêu cầu."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F012",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Phân biệt hai cách trình chiếu.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · Miracast / AirPlay / Chromecast",
+   "source_section": "key",
+   "source_topic": "Miracast / AirPlay / Chromecast",
+   "q": "Điểm khác biệt nào phù hợp giữa trình chiếu không dây qua công nghệ tương thích và trình chiếu qua HDMI?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Cả hai bắt buộc dùng cổng VGA analog"
+    },
+    {
+     "k": "B",
+     "x": "Một cách dùng kết nối không dây, cách kia dùng cáp nối trực tiếp"
+    },
+    {
+     "k": "C",
+     "x": "Không dây luôn hoạt động với mọi máy chiếu"
+    },
+    {
+     "k": "D",
+     "x": "HDMI cần truyền qua mạng Internet công cộng"
+    }
+   ],
+   "ans": "B",
+   "exp": "Chiếu không dây cần thiết bị và giao thức tương thích; HDMI dùng kết nối vật lý trực tiếp."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F013",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Vận dụng cài đặt hiệu chỉnh hiển thị.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.steps · Display Settings",
+   "source_section": "steps",
+   "source_topic": "Display Settings",
+   "q": "Hai màn hình đã nối đúng cáp, hình ảnh hiển thị nhưng độ phân giải màn hình ngoài không phù hợp. Em nên thử kiểm tra mục nào?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Display Settings của hệ điều hành, chọn màn hình và độ phân giải phù hợp"
+    },
+    {
+     "k": "B",
+     "x": "Xóa các tệp ảnh trong máy"
+    },
+    {
+     "k": "C",
+     "x": "Đặt lại mật khẩu tài khoản email"
+    },
+    {
+     "k": "D",
+     "x": "Cài đặt phông chữ tài liệu văn bản"
+    }
+   ],
+   "ans": "A",
+   "exp": "Display Settings hỗ trợ cấu hình độ phân giải và màn hình mục tiêu."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F014",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Chọn chế độ hiển thị theo mục tiêu thực tế.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · Extend",
+   "source_section": "key",
+   "source_topic": "Extend",
+   "q": "Giáo viên cần xem ghi chú riêng trên laptop trong khi chỉ đưa bài giảng ra máy chiếu. Cách thiết lập nào phù hợp?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Dùng Duplicate và mở ghi chú toàn màn hình trên laptop"
+    },
+    {
+     "k": "B",
+     "x": "Dùng PC screen only và tắt máy chiếu"
+    },
+    {
+     "k": "C",
+     "x": "Dùng Extend rồi đưa cửa sổ trình chiếu sang màn hình ngoài"
+    },
+    {
+     "k": "D",
+     "x": "Dùng Second screen only rồi tắt hiển thị ngoài"
+    }
+   ],
+   "ans": "C",
+   "exp": "Extend cho phép hai màn hình có nội dung khác nhau; cần đặt cửa sổ đúng nơi."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F015",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng quy trình xử lý lỗi tiếng.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.err · Sound Settings",
+   "source_section": "err",
+   "source_topic": "Sound Settings",
+   "q": "Máy tính đã nhận tivi HDMI, tivi không bị tắt tiếng nhưng loa laptop đang phát bài giảng. Em nên làm gì trước khi thay cáp?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chuyển sang cổng VGA để lấy âm thanh"
+    },
+    {
+     "k": "B",
+     "x": "Xóa driver bàn phím"
+    },
+    {
+     "k": "C",
+     "x": "Đổi đuôi tệp bài giảng thành .html"
+    },
+    {
+     "k": "D",
+     "x": "Chọn đầu ra âm thanh HDMI tương ứng tivi trong Sound Settings"
+    }
+   ],
+   "ans": "D",
+   "exp": "Cần hướng âm thanh đến tivi trong danh sách đầu ra trước khi kết luận có lỗi dây hay thiết bị."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F016",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Tổng hợp giới hạn chuẩn kết nối và phương án trình chiếu.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.steps · Kết nối Laptop với Máy chiếu qua HDMI",
+   "source_section": "steps",
+   "source_topic": "Kết nối Laptop với Máy chiếu qua HDMI",
+   "q": "Phòng họp có máy chiếu cũ chỉ nhận VGA, loa ngoài nhận cổng âm thanh riêng; laptop xuất được VGA có dây. Cấu hình nào đáp ứng đồng thời hình ảnh và tiếng?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chỉ bật Bluetooth dù loa và máy chiếu không hỗ trợ"
+    },
+    {
+     "k": "B",
+     "x": "Chọn Extend mà không nối bất kỳ cáp nào"
+    },
+    {
+     "k": "C",
+     "x": "Chỉ nối VGA vì cáp này mang cả tiếng số"
+    },
+    {
+     "k": "D",
+     "x": "Nối VGA để xuất hình, nối đường âm thanh riêng và kiểm tra hai đầu ra"
+    }
+   ],
+   "ans": "D",
+   "exp": "VGA không mang tiếng; phải kết hợp đường tín hiệu âm thanh tương thích và kiểm tra hiển thị."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-F017",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VDC",
+   "level_rationale": "Phân tích nhiều điều kiện kết nối Cloud và chọn kiểm tra an toàn.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · Quy trình kết nối thiết bị lần đầu",
+   "source_section": "key",
+   "source_topic": "Quy trình kết nối thiết bị lần đầu",
+   "q": "Ổ thông minh điều khiển được trong nhà bằng ứng dụng nhưng không nhận lệnh từ mạng ngoài; nhà cung cấp hỗ trợ điều khiển qua Cloud. Cách kiểm tra nào đầy đủ và hạn chế rủi ro nhất?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Chỉ ghép đôi Bluetooth lại rồi bỏ qua dịch vụ Cloud"
+    },
+    {
+     "k": "B",
+     "x": "Thay cáp HDMI của tivi rồi thử mạng ngoài"
+    },
+    {
+     "k": "C",
+     "x": "Kiểm tra thiết bị lên Internet, trạng thái đăng ký Cloud và quyền tài khoản; thử lại sau khi khắc phục"
+    },
+    {
+     "k": "D",
+     "x": "Mở toàn bộ quyền truy cập từ Internet và chia sẻ mật khẩu công khai"
+    }
+   ],
+   "ans": "C",
+   "exp": "Điều khiển qua Cloud phụ thuộc kết nối Internet, đăng ký và quyền hợp lệ; không cần mở quyền tùy tiện."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-P001",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "NB",
+   "level_rationale": "Nhận biết đặc trưng các cổng kết nối.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · Thiết bị hiển thị & Cổng kết nối",
+   "source_section": "key",
+   "source_topic": "Thiết bị hiển thị & Cổng kết nối",
+   "q": "Cổng nào có thể truyền đồng thời hình ảnh số và âm thanh số đến màn hình hỗ trợ chỉ bằng một cáp?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "VGA."
+    },
+    {
+     "k": "B",
+     "x": "Cổng audio 3,5 mm analog."
+    },
+    {
+     "k": "C",
+     "x": "HDMI."
+    },
+    {
+     "k": "D",
+     "x": "Cổng PS/2."
+    }
+   ],
+   "ans": "C",
+   "exp": "HDMI hỗ trợ cả hình ảnh và âm thanh số; VGA chỉ truyền hình ảnh analog."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-P002",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "TH",
+   "level_rationale": "Phân biệt sao chép và mở rộng hiển thị.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · Các chế độ hiển thị màn hình mở rộng",
+   "source_section": "key",
+   "source_topic": "Các chế độ hiển thị màn hình mở rộng",
+   "q": "Điểm khác nhau chính giữa chế độ Duplicate và Extend khi dùng hai màn hình là gì?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Duplicate hiện nội dung khác nhau; Extend luôn tắt màn hình máy tính."
+    },
+    {
+     "k": "B",
+     "x": "Duplicate hiện cùng nội dung; Extend mở rộng không gian để hiển thị nội dung khác nhau."
+    },
+    {
+     "k": "C",
+     "x": "Duplicate chỉ hiện ở máy chiếu; Extend chỉ hiện ở máy tính."
+    },
+    {
+     "k": "D",
+     "x": "Duplicate và Extend giống nhau, chỉ khác độ sáng màn hình."
+    }
+   ],
+   "ans": "B",
+   "exp": "Duplicate nhân bản một màn hình, Extend tạo không gian làm việc mở rộng có thể bố trí nội dung khác nhau."
+  },
+  {
+   "id": "DRAFT-T12-B22-MC-P003",
+   "lesson": "ICT12_B22",
+   "grade": 12,
+   "type": "mcq",
+   "review_status": "needs-review",
+   "version": 1,
+   "updated": "2026-12-26",
+   "orientation": "ICT (dự kiến)",
+   "cognitive_level": "VD",
+   "level_rationale": "Áp dụng quy trình kết nối tự nguyện và không cần mạng Internet.",
+   "source_reference": "data/lessons/ICT12_B22.js · sec.key · Kết nối không dây Bluetooth",
+   "source_section": "key",
+   "source_topic": "Kết nối không dây Bluetooth",
+   "q": "Hai máy tính hỗ trợ Bluetooth và nằm gần nhau, Internet đang mất kết nối. Muốn truyền một tệp trực tiếp qua Bluetooth, cách nào phù hợp?",
+   "opts": [
+    {
+     "k": "A",
+     "x": "Bật Bluetooth ở hai máy, ghép đôi đúng thiết bị, thực hiện gửi và chấp nhận ở máy nhận."
+    },
+    {
+     "k": "B",
+     "x": "Đăng ký cả hai máy lên dịch vụ đám mây trước khi bật Bluetooth."
+    },
+    {
+     "k": "C",
+     "x": "Chỉ mở Bluetooth ở máy gửi và chuyển tệp khi máy nhận còn tắt Bluetooth."
+    },
+    {
+     "k": "D",
+     "x": "Sử dụng cáp HDMI thay cho bước ghép đôi Bluetooth."
+    }
+   ],
+   "ans": "A",
+   "exp": "Bluetooth là kết nối tầm ngắn không cần Internet; cần bật, ghép đôi thích hợp và xác nhận truyền tệp."
+  }
+ ]
+}

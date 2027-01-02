@@ -1,0 +1,2217 @@
+{
+  "notice": "NHÁP – NEEDS_HUMAN_REVIEW. Không được đưa trực tiếp vào ngân hàng công bố, không tương đương phê duyệt của giáo viên. Định hướng và mức độ nhận thức chưa được xác nhận. Đối chiếu chính xác từng câu với PPCT và nguồn học liệu trường trước khi duyệt.",
+  "questions": [
+    {
+      "lesson": "ICT12_B01",
+      "grade": 12,
+      "topic_title": "Bài 1. Làm quen với Trí tuệ nhân tạo",
+      "review_status": "needs-review",
+      "version": 2,
+      "updated": "2026-12-27",
+      "source_reference": "data/lessons/ICT12_B01.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B01-TF-001",
+      "replaces": "T12-B01-ORIG-TF-001",
+      "type": "tf",
+      "q": "Một trường sử dụng nhận dạng giọng nói để tự động ghi nội dung thảo luận. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Chuyển lời nói thành văn bản là một ứng dụng xử lí và nhận dạng tiếng nói, có thể kết hợp xử lí ngôn ngữ tự nhiên.",
+          "a": true,
+          "e": "Hệ thống nhận dạng các đặc trưng âm thanh và suy ra văn bản; mô hình ngôn ngữ có thể giúp xác định chuỗi từ phù hợp."
+        },
+        {
+          "k": "b",
+          "x": "Hệ thống nhận dạng một lúc không sai thì chắc chắn hiểu mọi nội dung như con người.",
+          "a": false,
+          "e": "Độ chính xác trên vài mẫu không chứng minh khả năng hiểu tổng quát."
+        },
+        {
+          "k": "c",
+          "x": "Kết quả có thể bị ảnh hưởng bởi tiếng ồn.",
+          "a": true,
+          "e": "Tiếng ồn làm thay đổi tín hiệu đầu vào cần nhận dạng."
+        },
+        {
+          "k": "d",
+          "x": "Máy tính có thể thực hiện phép cộng mà không sử dụng AI.",
+          "a": true,
+          "e": "Thực thi phép tính theo quy tắc cố định không tự nó là một khả năng trí tuệ nhân tạo."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B01",
+      "grade": 12,
+      "topic_title": "Bài 1. Làm quen với Trí tuệ nhân tạo",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B01.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B01-SA-001",
+      "replaces": "T12-B01-ORIG-SA-001",
+      "type": "essay",
+      "q": "Phân biệt một máy tính bỏ túi và công cụ dịch văn bản về cách thực hiện nhiệm vụ.",
+      "answer_hint": "Máy tính bỏ túi thực hiện phép tính đã xác định; công cụ dịch tự động phân tích dữ liệu ngôn ngữ và đưa ra bản dịch, có thể mắc lỗi theo ngữ cảnh.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B01",
+      "grade": 12,
+      "topic_title": "Bài 1. Làm quen với Trí tuệ nhân tạo",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B01.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B01-SA-002",
+      "replaces": "T12-B01-ORIG-SA-002",
+      "type": "essay",
+      "q": "Đề xuất cách kiểm tra chất lượng một công cụ nhận dạng giọng nói dùng trong lớp.",
+      "answer_hint": "Thử nhiều người đọc cùng đoạn, thêm điều kiện có tiếng ồn; so sánh văn bản nhận dạng với bản gốc; ghi lỗi và không kết luận từ một mẫu.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B02",
+      "grade": 12,
+      "topic_title": "Bài 2. Trí tuệ nhân tạo trong khoa học và đời sống",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B02.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B02-TF-001",
+      "replaces": "T12-B02-ORIG-TF-001",
+      "type": "tf",
+      "q": "Một học sinh dùng AI tạo sinh để lập dàn ý báo cáo. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Mọi trích dẫn AI đưa ra đều chắc chắn tồn tại.",
+          "a": false,
+          "e": "AI tạo sinh có thể đưa ra thông tin hoặc nguồn không chính xác."
+        },
+        {
+          "k": "b",
+          "x": "Cần đối chiếu dữ kiện quan trọng với tài liệu có nguồn rõ ràng.",
+          "a": true,
+          "e": "Kiểm chứng độc lập làm giảm rủi ro dùng thông tin sai."
+        },
+        {
+          "k": "c",
+          "x": "Có thể đăng công khai dữ liệu cá nhân của bạn học nếu AI yêu cầu.",
+          "a": false,
+          "e": "Việc cung cấp dữ liệu cá nhân phải phù hợp mục đích và được bảo vệ; gợi ý của AI không tạo quyền."
+        },
+        {
+          "k": "d",
+          "x": "AI tạo nội dung thay học sinh thì học sinh không còn chịu trách nhiệm.",
+          "a": false,
+          "e": "Người sử dụng vẫn phải chịu trách nhiệm đối với sản phẩm của mình."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B02",
+      "grade": 12,
+      "topic_title": "Bài 2. Trí tuệ nhân tạo trong khoa học và đời sống",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B02.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B02-SA-001",
+      "replaces": "T12-B02-ORIG-SA-001",
+      "type": "essay",
+      "q": "Nêu một lợi ích và một rủi ro của AI trong giáo dục.",
+      "answer_hint": "Ví dụ lợi ích: giải thích theo nhu cầu; rủi ro: đáp án sai hoặc làm thay tư duy. Cần kiểm chứng và tự làm phần đánh giá.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B02",
+      "grade": 12,
+      "topic_title": "Bài 2. Trí tuệ nhân tạo trong khoa học và đời sống",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B02.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B02-SA-002",
+      "replaces": "T12-B02-ORIG-SA-002",
+      "type": "essay",
+      "q": "Đề xuất quy trình dùng AI hỗ trợ báo cáo khoa học nhỏ.",
+      "answer_hint": "Tự xác định câu hỏi; dùng AI gợi ý từ khóa; tìm nguồn thật; kiểm tra dữ kiện; tự viết và nêu việc có sử dụng AI theo quy định.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B03",
+      "grade": 12,
+      "topic_title": "Bài 3. Một số thiết bị mạng thông dụng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B03.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B03-TF-001",
+      "replaces": "T12-B03-ORIG-TF-001",
+      "type": "tf",
+      "q": "Một phòng máy có 20 máy tính có cổng Ethernet và cần truy cập Internet. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Switch có thể kết nối các thiết bị trong mạng cục bộ.",
+          "a": true,
+          "e": "Switch chuyển tiếp khung dữ liệu giữa các cổng."
+        },
+        {
+          "k": "b",
+          "x": "Router hỗ trợ kết nối giữa các mạng.",
+          "a": true,
+          "e": "Router quyết định chuyển tiếp gói tin qua các mạng phù hợp."
+        },
+        {
+          "k": "c",
+          "x": "Hub thông thường chỉ chuyển dữ liệu đến đúng cổng đích đã học được.",
+          "a": false,
+          "e": "Hub phát tín hiệu đến nhiều cổng khác, không có cơ chế chuyển mạch như switch."
+        },
+        {
+          "k": "d",
+          "x": "Điểm truy cập không dây bắt buộc tất cả máy tính phải cắm dây vào nó.",
+          "a": false,
+          "e": "Điểm truy cập phục vụ thiết bị kết nối không dây."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B03",
+      "grade": 12,
+      "topic_title": "Bài 3. Một số thiết bị mạng thông dụng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B03.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B03-SA-001",
+      "replaces": "T12-B03-ORIG-SA-001",
+      "type": "essay",
+      "q": "So sánh chức năng của switch và router trong phòng máy.",
+      "answer_hint": "Switch nối các thiết bị LAN; router chuyển tiếp giữa các mạng, chẳng hạn LAN và mạng nhà cung cấp Internet. Thiết bị gia đình có thể tích hợp cả hai chức năng.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B03",
+      "grade": 12,
+      "topic_title": "Bài 3. Một số thiết bị mạng thông dụng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B03.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B03-SA-002",
+      "replaces": "T12-B03-ORIG-SA-002",
+      "type": "essay",
+      "q": "Đề xuất sơ đồ kết nối 20 máy tính có dây và một máy chiếu không dây với mạng trường.",
+      "answer_hint": "Máy tính nối cổng switch đủ số cổng; switch nối router/mạng trường; nếu máy chiếu hỗ trợ kết nối qua mạng không dây, dùng access point phù hợp, kiểm tra xác thực và vùng phủ.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B04",
+      "grade": 12,
+      "topic_title": "Bài 4. Giao thức mạng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B04.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B04-TF-001",
+      "replaces": "T12-B04-ORIG-TF-001",
+      "type": "tf",
+      "q": "Máy tính truy cập một trang web thông qua tên miền. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "DNS hỗ trợ ánh xạ tên miền thành địa chỉ IP.",
+          "a": true,
+          "e": "Máy cần xác định địa chỉ mạng tương ứng để kết nối."
+        },
+        {
+          "k": "b",
+          "x": "Địa chỉ IPv4 192.168.0.300 là hợp lệ.",
+          "a": false,
+          "e": "Mỗi nhóm thập phân trong IPv4 chỉ nhận giá trị từ 0 đến 255."
+        },
+        {
+          "k": "c",
+          "x": "Ping có thể hỗ trợ kiểm tra khả năng nhận phản hồi từ thiết bị mạng.",
+          "a": true,
+          "e": "Ping kiểm tra phản hồi mạng theo ICMP nhưng không kiểm chứng dịch vụ web cụ thể."
+        },
+        {
+          "k": "d",
+          "x": "Giao thức quy định các quy tắc trao đổi dữ liệu.",
+          "a": true,
+          "e": "Các thiết bị tuân thủ quy tắc chung để hiểu và xử lí dữ liệu trao đổi."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B04",
+      "grade": 12,
+      "topic_title": "Bài 4. Giao thức mạng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B04.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B04-SA-001",
+      "replaces": "T12-B04-ORIG-SA-001",
+      "type": "essay",
+      "q": "Giải thích sự khác nhau giữa địa chỉ IP và tên miền.",
+      "answer_hint": "IP là địa chỉ mạng dạng số; tên miền dễ ghi nhớ và có thể được DNS phân giải thành địa chỉ IP.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B04",
+      "grade": 12,
+      "topic_title": "Bài 4. Giao thức mạng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B04.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B04-SA-002",
+      "replaces": "T12-B04-ORIG-SA-002",
+      "type": "essay",
+      "q": "Máy không mở được website nhưng ping router thành công. Nêu ba bước kiểm tra tiếp theo.",
+      "answer_hint": "Kiểm tra cấu hình IP/DNS; thử phân giải tên miền; thử truy cập trang khác hoặc kiểm tra chính dịch vụ web. Không kết luận toàn Internet hỏng chỉ từ một triệu chứng.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B05",
+      "grade": 12,
+      "topic_title": "Bài 5. Thực hành chia sẻ tài nguyên trên mạng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B05.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B05-TF-001",
+      "replaces": "T12-B05-ORIG-TF-001",
+      "type": "tf",
+      "q": "Giáo viên chia sẻ thư mục tài liệu trong mạng nội bộ. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Cấp quyền sửa cho mọi người luôn là lựa chọn bảo mật nhất.",
+          "a": false,
+          "e": "Quyền quá rộng tăng rủi ro sửa hoặc xóa tệp ngoài chủ ý."
+        },
+        {
+          "k": "b",
+          "x": "Quyền chỉ đọc cho phép xem nội dung nhưng hạn chế sửa.",
+          "a": true,
+          "e": "Người chỉ cần nhận tài liệu không nhất thiết cần quyền ghi."
+        },
+        {
+          "k": "c",
+          "x": "Nên kiểm tra truy cập bằng tài khoản có quyền phù hợp.",
+          "a": true,
+          "e": "Việc kiểm tra giúp xác nhận cấu hình thật đúng yêu cầu."
+        },
+        {
+          "k": "d",
+          "x": "Nên tắt tường lửa của tất cả máy để chia sẻ nhanh hơn.",
+          "a": false,
+          "e": "Tắt mọi bảo vệ tạo rủi ro; cần dùng quy tắc chia sẻ phù hợp."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B05",
+      "grade": 12,
+      "topic_title": "Bài 5. Thực hành chia sẻ tài nguyên trên mạng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B05.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B05-SA-001",
+      "replaces": "T12-B05-ORIG-SA-001",
+      "type": "essay",
+      "q": "Trình bày nguyên tắc cấp quyền cho thư mục học tập chung.",
+      "answer_hint": "Chỉ cấp quyền cho nhóm cần truy cập; học sinh đọc, người phụ trách sửa; kiểm tra lại quyền, không chia sẻ dữ liệu riêng tư.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B05",
+      "grade": 12,
+      "topic_title": "Bài 5. Thực hành chia sẻ tài nguyên trên mạng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B05.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B05-SA-002",
+      "replaces": "T12-B05-ORIG-SA-002",
+      "type": "essay",
+      "q": "Mô tả cách kiểm thử một thư mục sau khi cấu hình chia sẻ.",
+      "answer_hint": "Dùng máy và tài khoản được cấp phép để mở tệp; kiểm tra có bị từ chối khi ghi nếu chỉ đọc; dùng tài khoản thử không được cấp quyền để xác nhận từ chối.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B06",
+      "grade": 12,
+      "topic_title": "Bài 6. Giao tiếp và ứng xử trong không gian mạng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B06.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B06-TF-001",
+      "replaces": "T12-B06-ORIG-TF-001",
+      "type": "tf",
+      "q": "Nhóm lớp nhận được tin nhắn chưa rõ nguồn và ảnh của một bạn. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Cần xác minh tin nhắn trước khi gửi tiếp.",
+          "a": true,
+          "e": "Chia sẻ chưa kiểm chứng có thể lan truyền tin sai."
+        },
+        {
+          "k": "b",
+          "x": "Ảnh gửi vào nhóm nhỏ thì không cần tôn trọng quyền riêng tư.",
+          "a": false,
+          "e": "Ảnh vẫn có thể được sao chép và phát tán."
+        },
+        {
+          "k": "c",
+          "x": "Trả đũa bằng lời xúc phạm là cách xử lí an toàn khi bị bắt nạt.",
+          "a": false,
+          "e": "Điều này có thể làm tình huống nghiêm trọng hơn."
+        },
+        {
+          "k": "d",
+          "x": "Có thể lưu bằng chứng phù hợp và báo người có trách nhiệm khi bị quấy rối.",
+          "a": true,
+          "e": "Báo cáo đúng nơi hỗ trợ xử lí mà không làm tăng xung đột."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B06",
+      "grade": 12,
+      "topic_title": "Bài 6. Giao tiếp và ứng xử trong không gian mạng",
+      "review_status": "needs-review",
+      "version": 2,
+      "updated": "2026-12-27",
+      "source_reference": "data/lessons/ICT12_B06.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B06-SA-001",
+      "replaces": "T12-B06-ORIG-SA-001",
+      "type": "essay",
+      "q": "Nêu hai nguyên tắc giao tiếp trực tuyến có trách nhiệm và minh họa mỗi nguyên tắc bằng một ví dụ.",
+      "answer_hint": "Tôn trọng người khác và riêng tư; kiểm chứng thông tin; không dùng lời công kích. Nêu ví dụ cụ thể.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B06",
+      "grade": 12,
+      "topic_title": "Bài 6. Giao tiếp và ứng xử trong không gian mạng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B06.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B06-SA-002",
+      "replaces": "T12-B06-ORIG-SA-002",
+      "type": "essay",
+      "q": "Em nhận đường liên kết lạ trong nhóm lớp yêu cầu đăng nhập. Em xử lí thế nào?",
+      "answer_hint": "Không mở hoặc đăng nhập ngay; xác minh qua kênh độc lập với người gửi; báo giáo viên/quản trị nếu nghi giả mạo.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B07",
+      "grade": 12,
+      "topic_title": "Bài 7. HTML và cấu trúc trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B07.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B07-TF-001",
+      "replaces": "T12-B07-ORIG-TF-001",
+      "type": "tf",
+      "q": "Một trang HTML được dùng để giới thiệu câu lạc bộ trường. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Nội dung hiển thị chính đặt trong phần body.",
+          "a": true,
+          "e": "Body chứa nội dung trang dành cho người xem."
+        },
+        {
+          "k": "b",
+          "x": "Thẻ title thay thế hoàn toàn thẻ h1 hiển thị tiêu đề trong nội dung.",
+          "a": false,
+          "e": "Title thường xuất hiện trên tab; h1 là tiêu đề trong nội dung."
+        },
+        {
+          "k": "c",
+          "x": "Phần tử p thường dùng để tạo liên kết siêu văn bản.",
+          "a": false,
+          "e": "p mang ngữ nghĩa đoạn văn; a tạo siêu liên kết."
+        },
+        {
+          "k": "d",
+          "x": "Chỉ cần đổi đuôi một ảnh sang .html thì ảnh trở thành mã HTML.",
+          "a": false,
+          "e": "Đổi phần mở rộng không chuyển đổi định dạng nội dung."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B07",
+      "grade": 12,
+      "topic_title": "Bài 7. HTML và cấu trúc trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B07.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B07-SA-001",
+      "replaces": "T12-B07-ORIG-SA-001",
+      "type": "essay",
+      "q": "Viết một tài liệu HTML tối giản có tiêu đề tab và tiêu đề nội dung.",
+      "answer_hint": "Ví dụ: `<!doctype html><html lang=\"vi\"><head><meta charset=\"utf-8\"><title>CLB</title></head><body><h1>Câu lạc bộ</h1><p>Chào bạn!</p></body></html>`.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B07",
+      "grade": 12,
+      "topic_title": "Bài 7. HTML và cấu trúc trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B07.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B07-SA-002",
+      "replaces": "T12-B07-ORIG-SA-002",
+      "type": "essay",
+      "q": "Nêu quy trình kiểm tra một tệp HTML mới viết.",
+      "answer_hint": "Lưu tệp đuôi .html mã hóa UTF-8; mở bằng trình duyệt; kiểm tra tiêu đề, đoạn văn, lỗi cú pháp và sửa/lưu/tải lại.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B08",
+      "grade": 12,
+      "topic_title": "Bài 8. Định dạng văn bản",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B08.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B08-TF-001",
+      "replaces": "T12-B08-ORIG-TF-001",
+      "type": "tf",
+      "q": "Một trang giới thiệu dùng các đoạn văn, số mũ và chỉ số hóa học. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Thẻ sub hiển thị chỉ số trên.",
+          "a": false,
+          "e": "sub biểu diễn chỉ số dưới."
+        },
+        {
+          "k": "b",
+          "x": "Thẻ sup có thể biểu diễn số mũ.",
+          "a": true,
+          "e": "Ví dụ x<sup>2</sup>."
+        },
+        {
+          "k": "c",
+          "x": "Thẻ strong mang ý nghĩa nội dung quan trọng.",
+          "a": true,
+          "e": "Không chỉ là chữ đậm về trình bày."
+        },
+        {
+          "k": "d",
+          "x": "Thẻ br tạo một đoạn văn mới hoàn chỉnh.",
+          "a": false,
+          "e": "br chỉ tạo ngắt dòng, đoạn văn nên dùng p."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B08",
+      "grade": 12,
+      "topic_title": "Bài 8. Định dạng văn bản",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B08.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B08-SA-001",
+      "replaces": "T12-B08-ORIG-SA-001",
+      "type": "essay",
+      "q": "Viết HTML hiển thị x bình phương và công thức nước H₂O.",
+      "answer_hint": "Dùng `x<sup>2</sup>` và `H<sub>2</sub>O`.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B08",
+      "grade": 12,
+      "topic_title": "Bài 8. Định dạng văn bản",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B08.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B08-SA-002",
+      "replaces": "T12-B08-ORIG-SA-002",
+      "type": "essay",
+      "q": "Giải thích khi nào dùng strong và em thay vì chỉ định kiểu chữ.",
+      "answer_hint": "strong thể hiện tính quan trọng, em thể hiện nhấn mạnh; ngữ nghĩa có ích cho công nghệ hỗ trợ và cấu trúc tài liệu.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B09",
+      "grade": 12,
+      "topic_title": "Bài 9. Tạo danh sách bảng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B09.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B09-TF-001",
+      "replaces": "T12-B09-ORIG-TF-001",
+      "type": "tf",
+      "q": "Một trang có danh sách bước thực hành và bảng kết quả. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Danh sách ol phù hợp với các bước cần thứ tự.",
+          "a": true,
+          "e": "ol biểu diễn danh sách có thứ tự."
+        },
+        {
+          "k": "b",
+          "x": "Phần tử th dùng cho ô tiêu đề bảng.",
+          "a": true,
+          "e": "Ô tiêu đề cung cấp ngữ nghĩa phân biệt với dữ liệu."
+        },
+        {
+          "k": "c",
+          "x": "Phần tử li có thể thay mọi hàng tr của bảng.",
+          "a": false,
+          "e": "li biểu diễn mục danh sách; tr biểu diễn hàng bảng."
+        },
+        {
+          "k": "d",
+          "x": "colspan=\"2\" có thể cho một ô chiếm hai cột.",
+          "a": true,
+          "e": "colspan mở rộng ô theo cột; rowspan theo hàng."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B09",
+      "grade": 12,
+      "topic_title": "Bài 9. Tạo danh sách bảng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B09.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B09-SA-001",
+      "replaces": "T12-B09-ORIG-SA-001",
+      "type": "essay",
+      "q": "Viết HTML danh sách hai bước lưu tệp và mở bằng trình duyệt.",
+      "answer_hint": "Dùng `<ol><li>Lưu tệp</li><li>Mở bằng trình duyệt</li></ol>`.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B09",
+      "grade": 12,
+      "topic_title": "Bài 9. Tạo danh sách bảng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B09.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B09-SA-002",
+      "replaces": "T12-B09-ORIG-SA-002",
+      "type": "essay",
+      "q": "Tạo bảng hai cột Họ tên (dùng tên mẫu) và Điểm, có một hàng dữ liệu.",
+      "answer_hint": "Ví dụ `<table><caption>Kết quả mẫu</caption><tr><th>Họ tên</th><th>Điểm</th></tr><tr><td>Học sinh A</td><td>8</td></tr></table>`.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B10",
+      "grade": 12,
+      "topic_title": "Bài 10. Tạo liên kết",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B10.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B10-TF-001",
+      "replaces": "T12-B10-ORIG-TF-001",
+      "type": "tf",
+      "q": "Website gồm index.html và một trang help.html trong cùng thư mục. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "href=\"help.html\" là đường dẫn tương đối tới tệp cùng thư mục.",
+          "a": true,
+          "e": "Trình duyệt phân giải đường dẫn từ vị trí hiện tại."
+        },
+        {
+          "k": "b",
+          "x": "href=\"https://example.com\" là đường dẫn tương đối.",
+          "a": false,
+          "e": "Địa chỉ có scheme và host là URL tuyệt đối."
+        },
+        {
+          "k": "c",
+          "x": "href=\"#huongdan\" luôn mở một trang web ngoài.",
+          "a": false,
+          "e": "Đây là liên kết tới fragment cùng tài liệu."
+        },
+        {
+          "k": "d",
+          "x": "Cần kiểm tra tên tệp và vị trí tương ứng của liên kết.",
+          "a": true,
+          "e": "Tên hoặc đường dẫn sai có thể gây liên kết hỏng."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B10",
+      "grade": 12,
+      "topic_title": "Bài 10. Tạo liên kết",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B10.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B10-SA-001",
+      "replaces": "T12-B10-ORIG-SA-001",
+      "type": "essay",
+      "q": "Viết một liên kết tới help.html và một liên kết tới phần có id=\"huongdan\".",
+      "answer_hint": "Dùng `<a href=\"help.html\">Trợ giúp</a>` và `<a href=\"#huongdan\">Hướng dẫn</a>`; phần đích có id tương ứng.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B10",
+      "grade": 12,
+      "topic_title": "Bài 10. Tạo liên kết",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B10.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B10-SA-002",
+      "replaces": "T12-B10-ORIG-SA-002",
+      "type": "essay",
+      "q": "Chỉ ra cách sửa liên kết ảnh có đường dẫn tương đối sai khi chuyển tệp HTML sang thư mục con.",
+      "answer_hint": "Xác định vị trí mới và đường dẫn tới ảnh; dùng ../ nếu thư mục ảnh nằm ở cấp cha; kiểm thử sau sửa.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B11",
+      "grade": 12,
+      "topic_title": "Bài 11. Chèn tệp tin đa phương tiện và khung nội tuyến vào trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B11.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B11-TF-001",
+      "replaces": "T12-B11-ORIG-TF-001",
+      "type": "tf",
+      "q": "Trang web có ảnh minh họa, video hướng dẫn và âm thanh. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Mọi ảnh đều nên dùng kích thước gốc dù ảnh rất lớn.",
+          "a": false,
+          "e": "Ảnh quá lớn làm tăng thời gian tải, cần tối ưu."
+        },
+        {
+          "k": "b",
+          "x": "Thuộc tính alt chỉ thay thế đường dẫn src khi ảnh hiển thị tốt.",
+          "a": false,
+          "e": "Alt thích hợp là văn bản thay thế, không phải đường dẫn ảnh."
+        },
+        {
+          "k": "c",
+          "x": "Thuộc tính controls có thể cung cấp điều khiển phát video.",
+          "a": true,
+          "e": "Trình duyệt hiển thị các điều khiển phù hợp."
+        },
+        {
+          "k": "d",
+          "x": "Mọi iframe từ bất kỳ URL nào đều an toàn để nhúng.",
+          "a": false,
+          "e": "Nguồn nhúng có thể không đáng tin; cần kiểm tra và giới hạn quyền phù hợp."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B11",
+      "grade": 12,
+      "topic_title": "Bài 11. Chèn tệp tin đa phương tiện và khung nội tuyến vào trang web",
+      "review_status": "needs-review",
+      "version": 2,
+      "updated": "2026-12-27",
+      "source_reference": "data/lessons/ICT12_B11.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B11-SA-001",
+      "replaces": "T12-B11-ORIG-SA-001",
+      "type": "essay",
+      "q": "Viết HTML cho ảnh minh họa phong cảnh đồi núi từ tệp canh.jpg, có mô tả thay thế.",
+      "answer_hint": "Dùng `<img src=\"canh.jpg\" alt=\"Phong cảnh đồi núi\">`.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B11",
+      "grade": 12,
+      "topic_title": "Bài 11. Chèn tệp tin đa phương tiện và khung nội tuyến vào trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B11.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B11-SA-002",
+      "replaces": "T12-B11-ORIG-SA-002",
+      "type": "essay",
+      "q": "Đề xuất cách nhúng video hướng dẫn mà không làm trang nặng quá.",
+      "answer_hint": "Dùng tệp nén hợp lý hoặc nguồn được phép nhúng; dùng controls, preload phù hợp; kiểm thử kết nối chậm và tránh tự phát không cần thiết.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B12",
+      "grade": 12,
+      "topic_title": "Bài 12. Tạo biểu mẫu",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B12.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B12-TF-001",
+      "replaces": "T12-B12-ORIG-TF-001",
+      "type": "tf",
+      "q": "Một biểu mẫu đăng ký câu lạc bộ sử dụng HTML. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "label liên kết với id của điều khiển giúp người dùng nhận biết trường.",
+          "a": true,
+          "e": "Thuộc tính for của label trỏ tới id tương ứng."
+        },
+        {
+          "k": "b",
+          "x": "type=\"password\" mã hóa mật khẩu khi gửi qua mạng.",
+          "a": false,
+          "e": "Nó chủ yếu che nội dung hiển thị; không thay thế HTTPS hoặc cơ chế bảo mật phía máy chủ."
+        },
+        {
+          "k": "c",
+          "x": "required có thể bắt buộc nhập dữ liệu trước khi trình duyệt gửi biểu mẫu.",
+          "a": true,
+          "e": "Đây là một kiểm tra phía trình duyệt."
+        },
+        {
+          "k": "d",
+          "x": "Kiểm tra HTML đủ để đảm bảo dữ liệu gửi lên máy chủ hoàn toàn hợp lệ.",
+          "a": false,
+          "e": "Máy chủ vẫn phải kiểm tra dữ liệu vì trình duyệt có thể bị bỏ qua."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B12",
+      "grade": 12,
+      "topic_title": "Bài 12. Tạo biểu mẫu",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B12.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B12-SA-001",
+      "replaces": "T12-B12-ORIG-SA-001",
+      "type": "essay",
+      "q": "Tạo hai trường nhập tên (bắt buộc) và ghi chú kèm nhãn.",
+      "answer_hint": "Dùng label/for với input id=\"ten\" name=\"ten\" required và textarea id=\"ghichu\" name=\"ghichu\".",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B12",
+      "grade": 12,
+      "topic_title": "Bài 12. Tạo biểu mẫu",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B12.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B12-SA-002",
+      "replaces": "T12-B12-ORIG-SA-002",
+      "type": "essay",
+      "q": "Thiết kế biểu mẫu đăng ký với dữ liệu tối thiểu và nêu cách kiểm tra.",
+      "answer_hint": "Chỉ thu trường cần thiết, thí dụ tên mẫu và câu lạc bộ; xác minh trường bắt buộc, độ dài hợp lí và quy trình xử lí an toàn; không thử bằng thông tin thật.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B13",
+      "grade": 12,
+      "topic_title": "Bài 13. Khái niệm vai trò của CSS",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B13.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B13-TF-001",
+      "replaces": "T12-B13-ORIG-TF-001",
+      "type": "tf",
+      "q": "Hai trang HTML dùng chung tệp style.css. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "CSS quy định cách trình bày của tài liệu HTML.",
+          "a": true,
+          "e": "CSS xử lí kiểu chữ, màu sắc, bố cục và các thuộc tính trình bày."
+        },
+        {
+          "k": "b",
+          "x": "Có thể dùng link để liên kết tệp CSS ngoài.",
+          "a": true,
+          "e": "Đặt link rel=\"stylesheet\" trong head với href đúng."
+        },
+        {
+          "k": "c",
+          "x": "CSS ngoài chỉ có thể áp dụng cho một trang HTML.",
+          "a": false,
+          "e": "Nhiều trang có thể liên kết cùng tệp CSS."
+        },
+        {
+          "k": "d",
+          "x": "Bộ chọn p{} có thể chọn các phần tử p để áp dụng quy tắc CSS.",
+          "a": true,
+          "e": "Bộ chọn phần tử p áp dụng định dạng cho các đoạn văn phù hợp."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B13",
+      "grade": 12,
+      "topic_title": "Bài 13. Khái niệm vai trò của CSS",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B13.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B13-SA-001",
+      "replaces": "T12-B13-ORIG-SA-001",
+      "type": "essay",
+      "q": "Giải thích lợi ích của tệp CSS ngoài cho website nhiều trang.",
+      "answer_hint": "Dùng chung quy tắc, giữ giao diện nhất quán và giảm việc phải sửa lặp ở nhiều tệp HTML.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B13",
+      "grade": 12,
+      "topic_title": "Bài 13. Khái niệm vai trò của CSS",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B13.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B13-SA-002",
+      "replaces": "T12-B13-ORIG-SA-002",
+      "type": "essay",
+      "q": "Viết tệp CSS quy định p có màu navy và mã liên kết từ HTML cùng thư mục.",
+      "answer_hint": "CSS: `p { color: navy; }`; HTML: `<link rel=\"stylesheet\" href=\"style.css\">` trong head.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B14",
+      "grade": 12,
+      "topic_title": "Bài 14. Định dạng văn bản bằng CSS",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B14.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B14-TF-001",
+      "replaces": "T12-B14-ORIG-TF-001",
+      "type": "tf",
+      "q": "Trang học tập có văn bản dài và tiêu đề. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "font-size điều chỉnh kích cỡ chữ.",
+          "a": true,
+          "e": "Đây là thuộc tính CSS về độ lớn chữ."
+        },
+        {
+          "k": "b",
+          "x": "text-align:center thay đổi phông chữ thành phông có chân.",
+          "a": false,
+          "e": "Nó căn giữa nội dung nội tuyến, không chọn phông."
+        },
+        {
+          "k": "c",
+          "x": "line-height chỉnh màu đường viền quanh đoạn văn.",
+          "a": false,
+          "e": "line-height điều chỉnh chiều cao dòng."
+        },
+        {
+          "k": "d",
+          "x": "font-weight:bold có thể hiển thị chữ đậm.",
+          "a": true,
+          "e": "Thuộc tính này quy định độ đậm của chữ."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B14",
+      "grade": 12,
+      "topic_title": "Bài 14. Định dạng văn bản bằng CSS",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B14.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B14-SA-001",
+      "replaces": "T12-B14-ORIG-SA-001",
+      "type": "essay",
+      "q": "Viết CSS để h1 căn giữa, p có chiều cao dòng 1.6.",
+      "answer_hint": "Dùng `h1 { text-align:center; } p { line-height:1.6; }`.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B14",
+      "grade": 12,
+      "topic_title": "Bài 14. Định dạng văn bản bằng CSS",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B14.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B14-SA-002",
+      "replaces": "T12-B14-ORIG-SA-002",
+      "type": "essay",
+      "q": "Đề xuất hai cách làm đoạn văn dễ đọc hơn bằng CSS.",
+      "answer_hint": "Ví dụ chọn phông dễ đọc và cỡ chữ phù hợp, tăng khoảng cách dòng, tránh căn giữa cả đoạn dài; nêu lý do.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B15",
+      "grade": 12,
+      "topic_title": "Bài 15. Tạo màu cho chữ và nền",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B15.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B15-TF-001",
+      "replaces": "T12-B15-ORIG-TF-001",
+      "type": "tf",
+      "q": "Một thẻ thông báo cần chữ dễ đọc trên nền màu. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "color đặt màu nền phần tử.",
+          "a": false,
+          "e": "color đặt màu chữ và một số giá trị màu kế thừa; background-color đặt màu nền."
+        },
+        {
+          "k": "b",
+          "x": "#ffffff và white có thể biểu diễn cùng màu trắng.",
+          "a": true,
+          "e": "Đây là hai cách viết giá trị màu CSS."
+        },
+        {
+          "k": "c",
+          "x": "Màu chữ và nền cần đủ tương phản.",
+          "a": true,
+          "e": "Tương phản giúp đọc được nội dung, đặc biệt với thị lực hạn chế."
+        },
+        {
+          "k": "d",
+          "x": "Chỉ đổi màu chữ thành màu rất nhạt luôn làm tăng khả năng đọc.",
+          "a": false,
+          "e": "Trên nền sáng, chữ quá nhạt có thể giảm tương phản."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B15",
+      "grade": 12,
+      "topic_title": "Bài 15. Tạo màu cho chữ và nền",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B15.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B15-SA-001",
+      "replaces": "T12-B15-ORIG-SA-001",
+      "type": "essay",
+      "q": "Viết CSS cho thẻ class notice với chữ trắng trên nền xanh đậm.",
+      "answer_hint": "Ví dụ `.notice { color:#fff; background-color:#163b70; }`.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B15",
+      "grade": 12,
+      "topic_title": "Bài 15. Tạo màu cho chữ và nền",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B15.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B15-SA-002",
+      "replaces": "T12-B15-ORIG-SA-002",
+      "type": "essay",
+      "q": "Nêu cách kiểm tra lựa chọn màu cho trang học tập.",
+      "answer_hint": "Kiểm tra độ tương phản chữ/nền bằng công cụ phù hợp; thử nhiều màn hình; không dùng màu làm dấu hiệu duy nhất cho đúng/sai.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B16",
+      "grade": 12,
+      "topic_title": "Bài 16. Định dạng khung",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B16.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B16-TF-001",
+      "replaces": "T12-B16-ORIG-TF-001",
+      "type": "tf",
+      "q": "Một thẻ card có nội dung, padding và border. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Padding luôn nằm ngoài đường viền của hộp.",
+          "a": false,
+          "e": "Padding tạo khoảng đệm bên trong đường viền; margin nằm ngoài."
+        },
+        {
+          "k": "b",
+          "x": "Margin luôn nằm giữa nội dung và border.",
+          "a": false,
+          "e": "Margin là khoảng ngoài border; padding là khoảng trong."
+        },
+        {
+          "k": "c",
+          "x": "border-radius có thể bo góc khung.",
+          "a": true,
+          "e": "Thuộc tính này quy định bán kính góc."
+        },
+        {
+          "k": "d",
+          "x": "display:block làm phần tử chắc chắn có chiều rộng đúng bằng 100 px.",
+          "a": false,
+          "e": "display chọn kiểu hộp; chiều rộng phụ thuộc quy tắc khác."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B16",
+      "grade": 12,
+      "topic_title": "Bài 16. Định dạng khung",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B16.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B16-SA-001",
+      "replaces": "T12-B16-ORIG-SA-001",
+      "type": "essay",
+      "q": "Tính chiều rộng ngoài border hộp content-box có width:100px, padding trái/phải 10px, border trái/phải 2px.",
+      "answer_hint": "100+10+10+2+2=124 px, không tính margin.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B16",
+      "grade": 12,
+      "topic_title": "Bài 16. Định dạng khung",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B16.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B16-SA-002",
+      "replaces": "T12-B16-ORIG-SA-002",
+      "type": "essay",
+      "q": "Viết CSS cho class card có padding 12px, viền 1px solid và margin-bottom 10px.",
+      "answer_hint": "Dùng `.card { padding:12px; border:1px solid #888; margin-bottom:10px; }`.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B17",
+      "grade": 12,
+      "topic_title": "Bài 17. Các mức ưu tiên của bộ chọn",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B17.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B17-TF-001",
+      "replaces": "T12-B17-ORIG-TF-001",
+      "type": "tf",
+      "q": "Một phần tử p có id=\"note\" và class=\"warning\". Các quy tắc CSS cùng nguồn, không !important. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Bộ chọn p có độ đặc hiệu cao hơn #note.",
+          "a": false,
+          "e": "Bộ chọn ID có ưu tiên đặc hiệu cao hơn bộ chọn phần tử."
+        },
+        {
+          "k": "b",
+          "x": ".warning đặc hiệu cao hơn p.",
+          "a": true,
+          "e": "Bộ chọn lớp có trọng số cao hơn phần tử."
+        },
+        {
+          "k": "c",
+          "x": ":hover thường áp dụng khi phần tử hoàn toàn không được trỏ tới.",
+          "a": false,
+          "e": ":hover thường phản ứng khi con trỏ ở trên phần tử."
+        },
+        {
+          "k": "d",
+          "x": ":focus giúp định dạng điều khiển đang nhận tiêu điểm.",
+          "a": true,
+          "e": "Điều này có thể hỗ trợ người sử dụng bàn phím."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B17",
+      "grade": 12,
+      "topic_title": "Bài 17. Các mức ưu tiên của bộ chọn",
+      "review_status": "needs-review",
+      "version": 2,
+      "updated": "2026-12-27",
+      "source_reference": "data/lessons/ICT12_B17.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B17-SA-001",
+      "replaces": "T12-B17-ORIG-SA-001",
+      "type": "essay",
+      "q": "Cho <p id=\"note\" class=\"warning\">Tin học</p> và CSS p{color:blue}.warning{color:red}#note{color:green}. Giả sử các quy tắc cùng nguồn/layer, không !important và không có quy tắc khác. Xác định màu chữ và giải thích.",
+      "answer_hint": "Xanh lá (green), vì trong điều kiện đề bài bộ chọn ID có đặc hiệu cao nhất.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B17",
+      "grade": 12,
+      "topic_title": "Bài 17. Các mức ưu tiên của bộ chọn",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B17.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B17-SA-002",
+      "replaces": "T12-B17-ORIG-SA-002",
+      "type": "essay",
+      "q": "Viết CSS để liên kết có gạch chân khi hover hoặc focus.",
+      "answer_hint": "Dùng `a:hover, a:focus { text-decoration:underline; }`; kiểm tra cả chuột và bàn phím.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B18",
+      "grade": 12,
+      "topic_title": "Bài 18. Thực hành tổng hợp thiết kế trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B18.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B18-TF-001",
+      "replaces": "T12-B18-ORIG-TF-001",
+      "type": "tf",
+      "q": "Nhóm xây website gồm trang chủ và hai trang con sử dụng CSS chung. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Tệp CSS chung giúp đồng nhất giao diện.",
+          "a": true,
+          "e": "Nhiều trang có thể liên kết cùng tệp định dạng."
+        },
+        {
+          "k": "b",
+          "x": "Mỗi trang con bắt buộc có màu khác nhau để liên kết hoạt động.",
+          "a": false,
+          "e": "Liên kết phụ thuộc href, không phụ thuộc màu nền."
+        },
+        {
+          "k": "c",
+          "x": "Cần kiểm tra quyền sử dụng ảnh lấy từ Internet trước khi đưa vào website.",
+          "a": true,
+          "e": "Tài nguyên trực tuyến có thể có điều kiện cấp phép khác nhau."
+        },
+        {
+          "k": "d",
+          "x": "Nên kiểm tra liên kết và bố cục trên màn hình nhỏ trước khi bàn giao.",
+          "a": true,
+          "e": "Kiểm thử giúp phát hiện đường dẫn gãy và tràn bố cục."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B18",
+      "grade": 12,
+      "topic_title": "Bài 18. Thực hành tổng hợp thiết kế trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B18.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B18-SA-001",
+      "replaces": "T12-B18-ORIG-SA-001",
+      "type": "essay",
+      "q": "Lập cấu trúc thư mục tối thiểu cho website 3 trang.",
+      "answer_hint": "Ví dụ `index.html`, `activities.html`, `contact.html`, `style.css`, thư mục `images/`; xác định mỗi trang liên kết đúng tệp.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B18",
+      "grade": 12,
+      "topic_title": "Bài 18. Thực hành tổng hợp thiết kế trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B18.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B18-SA-002",
+      "replaces": "T12-B18-ORIG-SA-002",
+      "type": "essay",
+      "q": "Đề xuất bốn tiêu chí nghiệm thu website nhóm.",
+      "answer_hint": "Đủ nội dung, liên kết đúng, bố cục dễ đọc trên điện thoại, tài nguyên hợp pháp; nêu phép thử cụ thể cho từng tiêu chí.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B19",
+      "grade": 12,
+      "topic_title": "Bài 19. Dịch vụ sửa chữa và bảo trì máy tính",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B19.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B19-TF-001",
+      "replaces": "T12-B19-ORIG-TF-001",
+      "type": "tf",
+      "q": "Máy tính của phòng học phản hồi chậm và người dùng lo mất dữ liệu. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Cần ghi nhận triệu chứng và tình huống trước khi thay linh kiện.",
+          "a": true,
+          "e": "Thông tin giúp khoanh vùng lỗi."
+        },
+        {
+          "k": "b",
+          "x": "Sao lưu dữ liệu quan trọng trước thao tác có nguy cơ mất dữ liệu.",
+          "a": true,
+          "e": "Sao lưu làm giảm hậu quả nếu sửa lỗi thất bại."
+        },
+        {
+          "k": "c",
+          "x": "Mọi lỗi chạy chậm đều do RAM hỏng.",
+          "a": false,
+          "e": "Nhiều nguyên nhân phần cứng, phần mềm hoặc tài nguyên có thể tác động."
+        },
+        {
+          "k": "d",
+          "x": "Kỹ thuật viên được tự do sao chép dữ liệu cá nhân của người dùng.",
+          "a": false,
+          "e": "Cần sự cho phép và chỉ truy cập dữ liệu cần thiết."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B19",
+      "grade": 12,
+      "topic_title": "Bài 19. Dịch vụ sửa chữa và bảo trì máy tính",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B19.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B19-SA-001",
+      "replaces": "T12-B19-ORIG-SA-001",
+      "type": "essay",
+      "q": "Nêu sự khác nhau giữa bảo trì phòng ngừa và sửa chữa khi có lỗi.",
+      "answer_hint": "Bảo trì phòng ngừa định kỳ để giảm hỏng hóc; sửa chữa xác định và xử lí lỗi đã phát sinh.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B19",
+      "grade": 12,
+      "topic_title": "Bài 19. Dịch vụ sửa chữa và bảo trì máy tính",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B19.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B19-SA-002",
+      "replaces": "T12-B19-ORIG-SA-002",
+      "type": "essay",
+      "q": "Đề xuất bước xử lí an toàn khi máy chạy chậm.",
+      "answer_hint": "Ghi triệu chứng; kiểm tra dung lượng, ứng dụng và tài nguyên; sao lưu trước thay đổi lớn; thử từng biện pháp có thể đảo ngược và kiểm tra lại.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B20",
+      "grade": 12,
+      "topic_title": "Bài 20. Nhóm nghề quản trị trong ngành Công nghệ thông tin",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B20.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B20-TF-001",
+      "replaces": "T12-B20-ORIG-TF-001",
+      "type": "tf",
+      "q": "Trường duy trì mạng, máy chủ và dữ liệu học tập. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Quản trị mạng không cần hiểu kết nối và địa chỉ mạng.",
+          "a": false,
+          "e": "Hiểu cấu hình và các giao thức là phần quan trọng của công việc."
+        },
+        {
+          "k": "b",
+          "x": "Sao lưu và thử khôi phục là nhiệm vụ quan trọng khi quản trị hệ thống.",
+          "a": true,
+          "e": "Bản sao lưu chỉ hữu ích nếu có thể khôi phục khi cần."
+        },
+        {
+          "k": "c",
+          "x": "Mọi dữ liệu học tập đều phải cho phép bất cứ tài khoản nào ghi sửa.",
+          "a": false,
+          "e": "Giới hạn truy cập và quyền ghi giúp bảo vệ tính bí mật và toàn vẹn."
+        },
+        {
+          "k": "d",
+          "x": "Chia sẻ mật khẩu quản trị cho tất cả thành viên là thực hành tốt.",
+          "a": false,
+          "e": "Tài khoản phải được cấp riêng và giới hạn theo nhiệm vụ."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B20",
+      "grade": 12,
+      "topic_title": "Bài 20. Nhóm nghề quản trị trong ngành Công nghệ thông tin",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B20.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B20-SA-001",
+      "replaces": "T12-B20-ORIG-SA-001",
+      "type": "essay",
+      "q": "Phân biệt vai trò quản trị mạng, quản trị hệ thống và an toàn thông tin.",
+      "answer_hint": "Quản trị mạng duy trì kết nối; quản trị hệ thống vận hành máy chủ/dịch vụ; an toàn thông tin quản lí rủi ro, kiểm soát truy cập và ứng phó sự cố. Vai trò có thể giao thoa.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B20",
+      "grade": 12,
+      "topic_title": "Bài 20. Nhóm nghề quản trị trong ngành Công nghệ thông tin",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B20.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B20-SA-002",
+      "replaces": "T12-B20-ORIG-SA-002",
+      "type": "essay",
+      "q": "Nêu một kế hoạch ứng phó khi phát hiện tài khoản dùng chung chứa nhiều quyền.",
+      "answer_hint": "Xác định người phụ trách, đánh giá phạm vi; lập tài khoản cá nhân quyền tối thiểu theo phê duyệt; kiểm thử và thu hồi quyền dùng chung khi có phương án dự phòng.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B21",
+      "grade": 12,
+      "topic_title": "Bài 21. Hội thảo hướng nghiệp",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B21.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B21-TF-001",
+      "replaces": "T12-B21-ORIG-TF-001",
+      "type": "tf",
+      "q": "Nhóm học sinh chuẩn bị một buổi hướng nghiệp về CNTT. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Nên đối chiếu thông tin tuyển sinh với nguồn chính thức.",
+          "a": true,
+          "e": "Thông tin về điều kiện tuyển sinh có thể thay đổi."
+        },
+        {
+          "k": "b",
+          "x": "Tất cả nghề CNTT đều có nhiệm vụ và yêu cầu kỹ năng giống nhau.",
+          "a": false,
+          "e": "Các vai trò thiết kế, phát triển, vận hành và dữ liệu có đặc trưng riêng."
+        },
+        {
+          "k": "c",
+          "x": "Chỉ dựa vào một bài quảng cáo việc làm là đủ để kết luận về cả ngành.",
+          "a": false,
+          "e": "Một mẫu đơn lẻ không đại diện cho toàn bộ thị trường."
+        },
+        {
+          "k": "d",
+          "x": "Kỹ năng làm việc nhóm và tự học có giá trị trong nhiều nghề CNTT.",
+          "a": true,
+          "e": "Các dự án thường cần hợp tác và cập nhật công nghệ."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B21",
+      "grade": 12,
+      "topic_title": "Bài 21. Hội thảo hướng nghiệp",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B21.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B21-SA-001",
+      "replaces": "T12-B21-ORIG-SA-001",
+      "type": "essay",
+      "q": "Chọn một nghề CNTT, nêu nhiệm vụ và hai kỹ năng cần học.",
+      "answer_hint": "Ví dụ phát triển web: thiết kế và xây website; kỹ năng HTML/CSS/JS, kiểm thử và hợp tác. Chấp nhận nghề khác có giải thích sát thực tế.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B21",
+      "grade": 12,
+      "topic_title": "Bài 21. Hội thảo hướng nghiệp",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B21.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B21-SA-002",
+      "replaces": "T12-B21-ORIG-SA-002",
+      "type": "essay",
+      "q": "Lập kế hoạch tìm hiểu nghề trong một tuần.",
+      "answer_hint": "Xác định nghề, tìm nguồn đào tạo chính thức, khảo sát mô tả công việc, phỏng vấn hoặc xem chia sẻ nghề, đối chiếu kỹ năng với sở thích và tổng hợp.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B22",
+      "grade": 12,
+      "topic_title": "Bài 22. Thực hành kết nối các thiết bị số",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B22.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B22-TF-001",
+      "replaces": "T12-B22-ORIG-TF-001",
+      "type": "tf",
+      "q": "Một lớp cần kết nối máy tính với màn hình và trao đổi tệp. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "HDMI thường truyền cả tín hiệu hình ảnh và âm thanh.",
+          "a": true,
+          "e": "Thiết bị và cáp phù hợp có thể truyền hai loại tín hiệu."
+        },
+        {
+          "k": "b",
+          "x": "Thiết bị Bluetooth có thể yêu cầu xác nhận ghép nối.",
+          "a": true,
+          "e": "Nhiều thiết bị yêu cầu xác nhận hoặc mã ghép nối."
+        },
+        {
+          "k": "c",
+          "x": "Duplicate thường hiển thị cùng nội dung trên hai màn hình.",
+          "a": true,
+          "e": "Chế độ này hữu ích khi trình chiếu."
+        },
+        {
+          "k": "d",
+          "x": "Nên chấp nhận mọi yêu cầu ghép nối từ thiết bị lạ.",
+          "a": false,
+          "e": "Việc ghép nối không kiểm soát có thể tạo rủi ro truy cập."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B22",
+      "grade": 12,
+      "topic_title": "Bài 22. Thực hành kết nối các thiết bị số",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B22.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B22-SA-001",
+      "replaces": "T12-B22-ORIG-SA-001",
+      "type": "essay",
+      "q": "Phân biệt hai chế độ Duplicate và Extend.",
+      "answer_hint": "Duplicate lặp nội dung trên các màn hình; Extend mở rộng không gian làm việc.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B22",
+      "grade": 12,
+      "topic_title": "Bài 22. Thực hành kết nối các thiết bị số",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B22.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B22-SA-002",
+      "replaces": "T12-B22-ORIG-SA-002",
+      "type": "essay",
+      "q": "Nêu cách kiểm tra nếu máy chiếu không có hình.",
+      "answer_hint": "Kiểm tra nguồn, cáp và cổng, chọn đúng nguồn vào, chọn chế độ hiển thị, thử cáp/thiết bị phù hợp; không tự tháo thiết bị đang cấp điện.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B23",
+      "grade": 12,
+      "topic_title": "Bài 23. Chuẩn bị xây dựng trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B23.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B23-TF-001",
+      "replaces": "T12-B23-ORIG-TF-001",
+      "type": "tf",
+      "q": "Nhóm muốn xây trang thông tin câu lạc bộ cho học sinh. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Có thể bỏ qua việc xác định người đọc và mục đích khi lập kế hoạch.",
+          "a": false,
+          "e": "Mục đích và người dùng giúp quyết định nội dung/cấu trúc."
+        },
+        {
+          "k": "b",
+          "x": "Thanh điều hướng nên dẫn đến những trang quan trọng.",
+          "a": true,
+          "e": "Người đọc cần tìm thông tin nhanh."
+        },
+        {
+          "k": "c",
+          "x": "Tư liệu cần được kiểm tra quyền sử dụng trước khi đưa lên web.",
+          "a": true,
+          "e": "Không phải mọi tài nguyên trực tuyến đều được phép tái sử dụng."
+        },
+        {
+          "k": "d",
+          "x": "Footer luôn phải chứa toàn bộ nội dung chính của trang.",
+          "a": false,
+          "e": "Footer thường là phần cuối chứa thông tin bổ trợ."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B23",
+      "grade": 12,
+      "topic_title": "Bài 23. Chuẩn bị xây dựng trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B23.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B23-SA-001",
+      "replaces": "T12-B23-ORIG-SA-001",
+      "type": "essay",
+      "q": "Lập dàn ý website câu lạc bộ gồm ba phần và ba trang.",
+      "answer_hint": "Header: tên điều hướng; body: nội dung; footer: thông tin phù hợp. Trang chủ, hoạt động, tham gia; nêu người đọc mục tiêu.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B23",
+      "grade": 12,
+      "topic_title": "Bài 23. Chuẩn bị xây dựng trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B23.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B23-SA-002",
+      "replaces": "T12-B23-ORIG-SA-002",
+      "type": "essay",
+      "q": "Liệt kê các tư liệu cần chuẩn bị và cách kiểm tra quyền sử dụng.",
+      "answer_hint": "Văn bản, ảnh được phép, logo nếu có quyền dùng, liên kết; lưu nguồn và điều kiện sử dụng; ưu tiên ảnh tự tạo.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B24",
+      "grade": 12,
+      "topic_title": "Bài 24. Xây dựng phần đầu trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B24.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B24-TF-001",
+      "replaces": "T12-B24-ORIG-TF-001",
+      "type": "tf",
+      "q": "Nhóm xây phần đầu trang trong Google Sites. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Logo và tiêu đề giúp nhận diện website.",
+          "a": true,
+          "e": "Chúng giúp người xem hiểu trang thuộc chủ đề nào."
+        },
+        {
+          "k": "b",
+          "x": "Nên xem trước trang trên màn hình nhỏ trước khi xuất bản.",
+          "a": true,
+          "e": "Phần đầu trang có thể bố trí khác nhau theo kích thước."
+        },
+        {
+          "k": "c",
+          "x": "Favicon thay thế toàn bộ nội dung phần đầu trang.",
+          "a": false,
+          "e": "Favicon thường là biểu tượng nhận diện nhỏ trên giao diện trình duyệt."
+        },
+        {
+          "k": "d",
+          "x": "Muốn kiểm tra bản nháp thì bắt buộc xuất bản công khai trước.",
+          "a": false,
+          "e": "Có thể dùng chức năng xem trước mà không cần công khai."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B24",
+      "grade": 12,
+      "topic_title": "Bài 24. Xây dựng phần đầu trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B24.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B24-SA-001",
+      "replaces": "T12-B24-ORIG-SA-001",
+      "type": "essay",
+      "q": "Đề xuất các thành phần phần đầu trang của website câu lạc bộ.",
+      "answer_hint": "Tên website, logo được phép sử dụng, tiêu đề ngắn, thanh điều hướng và ảnh nền phù hợp nếu cần; không đưa dữ liệu riêng tư.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B24",
+      "grade": 12,
+      "topic_title": "Bài 24. Xây dựng phần đầu trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B24.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B24-SA-002",
+      "replaces": "T12-B24-ORIG-SA-002",
+      "type": "essay",
+      "q": "Mô tả quy trình kiểm tra phần đầu trang Google Sites.",
+      "answer_hint": "Thiết lập tiêu đề/ảnh thích hợp; kiểm tra tương phản, logo, cách hiển thị trên điện thoại; kiểm tra nút điều hướng, quyền chia sẻ trước công bố.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B25",
+      "grade": 12,
+      "topic_title": "Bài 25. Xây dựng phần thân và chân trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B25.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B25-TF-001",
+      "replaces": "T12-B25-ORIG-TF-001",
+      "type": "tf",
+      "q": "Nhóm thêm nội dung hoạt động và chân trang trong Google Sites. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Khối nội dung trong Google Sites chỉ có thể chứa một loại tệp ảnh.",
+          "a": false,
+          "e": "Khối bố cục có thể tổ chức văn bản, hình ảnh và các nội dung khác."
+        },
+        {
+          "k": "b",
+          "x": "Video dài luôn tự động làm website dễ đọc hơn.",
+          "a": false,
+          "e": "Hiệu quả tùy liên quan nội dung, khả năng truy cập và kết nối."
+        },
+        {
+          "k": "c",
+          "x": "Footer chỉ được chứa ảnh, không thể có văn bản hay liên kết.",
+          "a": false,
+          "e": "Chân trang có thể chứa thông tin bổ trợ bằng văn bản/liên kết."
+        },
+        {
+          "k": "d",
+          "x": "Cần kiểm tra tài nguyên nhúng có quyền xem cho đối tượng đích.",
+          "a": true,
+          "e": "Tệp nhúng có thể yêu cầu quyền truy cập riêng."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B25",
+      "grade": 12,
+      "topic_title": "Bài 25. Xây dựng phần thân và chân trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B25.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B25-SA-001",
+      "replaces": "T12-B25-ORIG-SA-001",
+      "type": "essay",
+      "q": "Thiết kế hai khối nội dung và một chân trang cho trang hoạt động.",
+      "answer_hint": "Khối giới thiệu ngắn; khối lịch/ảnh minh họa; chân trang gồm thông tin liên hệ công khai được phép hoặc liên kết hữu ích.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B25",
+      "grade": 12,
+      "topic_title": "Bài 25. Xây dựng phần thân và chân trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B25.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B25-SA-002",
+      "replaces": "T12-B25-ORIG-SA-002",
+      "type": "essay",
+      "q": "Mô tả cách xử lí nếu tệp Google Drive nhúng không hiển thị với người xem thử.",
+      "answer_hint": "Kiểm tra đường dẫn và quyền tài liệu bằng tài khoản thử được phép; điều chỉnh quyền theo chính sách, không công khai tài liệu cá nhân; kiểm thử lại.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B26",
+      "grade": 12,
+      "topic_title": "Bài 26. Liên kết và thanh điều hướng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B26.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B26-TF-001",
+      "replaces": "T12-B26-ORIG-TF-001",
+      "type": "tf",
+      "q": "Website có trang chủ, hoạt động, tài liệu và liên hệ. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Mọi trang đều phải nằm ở cấp sâu nhất của cây trang.",
+          "a": false,
+          "e": "Phân cấp theo nội dung và nhu cầu tìm kiếm."
+        },
+        {
+          "k": "b",
+          "x": "Liên kết nội bộ có thể dẫn tới trang khác trong cùng website.",
+          "a": true,
+          "e": "Giúp người đọc chuyển giữa các phần."
+        },
+        {
+          "k": "c",
+          "x": "Tên mục điều hướng nên ngắn, rõ nghĩa.",
+          "a": true,
+          "e": "Người dùng dễ dự đoán đích trước khi nhấp."
+        },
+        {
+          "k": "d",
+          "x": "Liên kết ngoài luôn dẫn đến trang nằm cùng website.",
+          "a": false,
+          "e": "Liên kết ngoài dẫn tới tài nguyên khác website."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B26",
+      "grade": 12,
+      "topic_title": "Bài 26. Liên kết và thanh điều hướng",
+      "review_status": "needs-review",
+      "version": 2,
+      "updated": "2026-12-27",
+      "source_reference": "data/lessons/ICT12_B26.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B26-SA-001",
+      "replaces": "T12-B26-ORIG-SA-001",
+      "type": "essay",
+      "q": "Vẽ cây điều hướng gồm bốn mục cấp chính: Trang chủ, Hoạt động, Tài liệu, Liên hệ; trong Tài liệu có hai trang con là Tài liệu học và Tài liệu tham khảo.",
+      "answer_hint": "Trang chủ; hoạt động; tài liệu → tài liệu học, tài liệu tham khảo; liên hệ. Chọn cấu trúc dễ tìm.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B26",
+      "grade": 12,
+      "topic_title": "Bài 26. Liên kết và thanh điều hướng",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B26.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B26-SA-002",
+      "replaces": "T12-B26-ORIG-SA-002",
+      "type": "essay",
+      "q": "Mô tả cách kiểm thử điều hướng và liên kết trước khi xuất bản.",
+      "answer_hint": "Duyệt từng mục trên máy và điện thoại; kiểm tra đích nội bộ/ngoài; thử nút quay về trang chủ; ghi lỗi liên kết và sửa.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B27",
+      "grade": 12,
+      "topic_title": "Bài 27. Biểu mẫu trên trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B27.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B27-TF-001",
+      "replaces": "T12-B27-ORIG-TF-001",
+      "type": "tf",
+      "q": "Nhóm nhúng biểu mẫu khảo sát hoạt động vào Google Sites. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Biểu mẫu có thể thu ý kiến người dùng có cấu trúc.",
+          "a": true,
+          "e": "Các trường và lựa chọn hỗ trợ thống kê phản hồi."
+        },
+        {
+          "k": "b",
+          "x": "Nên thu mật khẩu của người tham gia khảo sát để dễ tổng hợp.",
+          "a": false,
+          "e": "Đây là dữ liệu nhạy cảm không cần thiết."
+        },
+        {
+          "k": "c",
+          "x": "Cần kiểm tra ai có quyền xem phản hồi.",
+          "a": true,
+          "e": "Quyền phản hồi và quyền quản lí dữ liệu cần được kiểm soát."
+        },
+        {
+          "k": "d",
+          "x": "Quyền truy cập biểu mẫu và quyền truy cập bảng phản hồi cần được kiểm tra riêng.",
+          "a": true,
+          "e": "Quyền trả lời hoặc xem biểu mẫu không mặc định cấp quyền xem phản hồi."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B27",
+      "grade": 12,
+      "topic_title": "Bài 27. Biểu mẫu trên trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B27.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B27-SA-001",
+      "replaces": "T12-B27-ORIG-SA-001",
+      "type": "essay",
+      "q": "Thiết kế khảo sát ngắn về chủ đề hoạt động mà không thu dữ liệu cá nhân không cần thiết.",
+      "answer_hint": "Ví dụ lựa chọn chủ đề, mức độ quan tâm, góp ý tùy chọn; không hỏi mật khẩu hoặc thông tin nhận diện nếu không cần.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B27",
+      "grade": 12,
+      "topic_title": "Bài 27. Biểu mẫu trên trang web",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B27.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B27-SA-002",
+      "replaces": "T12-B27-ORIG-SA-002",
+      "type": "essay",
+      "q": "Mô tả cách thử biểu mẫu vừa nhúng bằng dữ liệu giả.",
+      "answer_hint": "Mở bằng tài khoản thử, nhập giá trị mẫu, gửi, kiểm tra phản hồi đã nhận và không lộ bảng dữ liệu cho người không có quyền; xóa bản ghi mẫu theo quy trình được phép.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B28",
+      "grade": 12,
+      "topic_title": "Bài 28. Thực hành tổng hợp",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B28.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B28-TF-001",
+      "replaces": "T12-B28-ORIG-TF-001",
+      "type": "tf",
+      "q": "Nhóm hoàn thành website chủ đề học tập bằng Google Sites. Xác định mỗi nhận định sau đúng hay sai.",
+      "sts": [
+        {
+          "k": "a",
+          "x": "Nên kiểm thử các liên kết và biểu mẫu trước khi phát hành.",
+          "a": true,
+          "e": "Lỗi liên kết hoặc quyền form làm giảm khả năng sử dụng."
+        },
+        {
+          "k": "b",
+          "x": "Website đẹp trên máy tính chắc chắn không cần kiểm tra điện thoại.",
+          "a": false,
+          "e": "Bố cục có thể thay đổi theo kích thước."
+        },
+        {
+          "k": "c",
+          "x": "Xuất bản công khai tài liệu chứa dữ liệu học sinh là việc bắt buộc khi nghiệm thu.",
+          "a": false,
+          "e": "Có thể nghiệm thu bản chia sẻ hạn chế hoặc dữ liệu mẫu; cần bảo vệ riêng tư."
+        },
+        {
+          "k": "d",
+          "x": "Phân công và lưu bằng chứng kiểm thử giúp nhóm nghiệm thu có căn cứ.",
+          "a": true,
+          "e": "Nhóm có thể xác định ai phụ trách hạng mục và lỗi còn lại."
+        }
+      ],
+      "suggested_cognitive_level": "Thông hiểu / vận dụng theo cách sử dụng; chưa duyệt"
+    },
+    {
+      "lesson": "ICT12_B28",
+      "grade": 12,
+      "topic_title": "Bài 28. Thực hành tổng hợp",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B28.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B28-SA-001",
+      "replaces": "T12-B28-ORIG-SA-001",
+      "type": "essay",
+      "q": "Lập checklist nghiệm thu website nhóm gồm ít nhất năm tiêu chí.",
+      "answer_hint": "Mục đích/nội dung, điều hướng, responsive, tài nguyên có quyền dùng, biểu mẫu, quyền truy cập, khả năng đọc; ghi kết quả và lỗi.",
+      "suggested_cognitive_level": "Thông hiểu (chưa duyệt)"
+    },
+    {
+      "lesson": "ICT12_B28",
+      "grade": 12,
+      "topic_title": "Bài 28. Thực hành tổng hợp",
+      "review_status": "needs-review",
+      "version": 1,
+      "updated": "2026-12-26",
+      "source_reference": "data/lessons/ICT12_B28.js (baseline d86202963a0d23bc992906394ed67b8d9b8a1586, nội dung mục tiêu để tham chiếu; câu hỏi do AI biên soạn mới)",
+      "curriculum_mapping": "Cần giáo viên đối chiếu PPCT và yêu cầu cần đạt trước duyệt",
+      "orientation": "needs-review",
+      "cognitive_level": "needs-review",
+      "id": "DRAFT-T12-B28-SA-002",
+      "replaces": "T12-B28-ORIG-SA-002",
+      "type": "essay",
+      "q": "Lập phương án bàn giao website mà không cần chia sẻ thông tin cá nhân hay quyền quá rộng.",
+      "answer_hint": "Bàn giao cho người phụ trách được phép, hướng dẫn chỉnh sửa và kiểm thử, tài nguyên có nguồn; dùng dữ liệu mẫu, cấp quyền tối thiểu, chỉ xuất bản sau xét duyệt.",
+      "suggested_cognitive_level": "Vận dụng (chưa duyệt)"
+    }
+  ]
+}

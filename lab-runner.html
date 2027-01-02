@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<!-- Opaque iframe (sandbox="allow-scripts") and inherited worker policy:
+     code has no same-origin access, no outgoing network, no external navigation.
+     unsafe-eval is needed by Pyodide's Emscripten runtime; wasm only in this frame. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob: 'unsafe-eval'; worker-src blob:; connect-src 'none'; style-src 'none'; img-src 'none'; font-src 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Lab runtime sandbox</title>
+<script defer src="assets/js/lab-runner.js?v=1"></script>
+</head>
+<body></body>
+</html>

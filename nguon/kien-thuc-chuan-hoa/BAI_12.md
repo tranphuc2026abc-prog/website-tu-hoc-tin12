@@ -18,7 +18,7 @@
    - `<label for="id_input">Tên nhãn</label>`: Đặt nhãn hướng dẫn cho ô nhập liệu. Khi bấm vào nhãn, con trỏ sẽ nhảy vào ô tương ứng.
    - `<input type="..." name="..." id="...">`:
      + `type="text"`: Ô nhập văn bản 1 dòng.
-     + `type="password"`: Ô nhập mật khẩu (mã hóa ký tự dạng dấu chấm/sao).
+     + `type="password"`: Ô nhập mật khẩu (che ký tự hiển thị bằng dấu chấm/sao; không tự mã hóa dữ liệu).
      + `type="radio"`: Nút chọn 1 trong nhiều lựa chọn (các nút cùng nhóm phải có chung thuộc tính `name`).
      + `type="checkbox"`: Hộp kiểm cho phép chọn nhiều lựa chọn đồng thời.
      + `type="submit"`: Nút bấm gửi biểu mẫu đi.
@@ -93,3 +93,4 @@
 1. Thẻ `<form>` tạo biểu mẫu; thuộc tính `action` chứa URL xử lý, `method` chọn cách gửi.
 2. Thuộc tính `type` trong `<input>` quyết định kiểu ô nhập (text, password, radio, checkbox, submit).
 3. Luôn gán `<label for="id">` kết nối với `<input id="...">` và thêm `required` cho các trường bắt buộc.
+

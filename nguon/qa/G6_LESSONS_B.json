@@ -1,0 +1,932 @@
+{
+  "schema": 1,
+  "review_status": "needs-teacher-review",
+  "lessons": {
+    "ICT10_B16": {
+      "key_before": "da5a684e366bfd9a8af58f8be2829ced2a6b87e7a81775a7dca04c3178353392",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Python",
+          "d": "Ngôn ngữ lập trình bậc cao."
+        },
+        {
+          "t": "Shell",
+          "d": "Môi trường nhập và thử lệnh tương tác."
+        },
+        {
+          "t": "Mã nguồn",
+          "d": "Tệp chứa lệnh viết bằng ngôn ngữ lập trình."
+        },
+        {
+          "t": "SyntaxError",
+          "d": "Lỗi vi phạm cú pháp."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Python là ngôn ngữ bậc cao; trình thông dịch thực thi chương trình theo cơ chế của môi trường Python."
+              },
+              {
+                "x": "Shell giúp thử biểu thức; tệp .py lưu nhiều lệnh để chạy lại. Dấu nháy, ngoặc và thụt lề ảnh hưởng cú pháp."
+              },
+              {
+                "x": "print xuất dữ liệu; toán tử số học phải dùng đúng thứ tự ưu tiên."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Python:** Ngôn ngữ lập trình bậc cao."
+              },
+              {
+                "x": "**Shell:** Môi trường nhập và thử lệnh tương tác."
+              },
+              {
+                "x": "**Mã nguồn:** Tệp chứa lệnh viết bằng ngôn ngữ lập trình."
+              },
+              {
+                "x": "**SyntaxError:** Lỗi vi phạm cú pháp."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: thử 10 + 7/2 trong Shell và lưu tệp .py in kết quả cùng nhãn."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Lưu tệp với tên hợp lệ, viết print('Kết quả:',10+7/2); chạy; thử sửa nhầm dấu ngoặc rồi khôi phục."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: 13.5, phân biệt giá trị biểu thức in tự động trong Shell và print của chương trình."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: 13.5, phân biệt giá trị biểu thức in tự động trong Shell và print của chương trình."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B17": {
+      "key_before": "42dd277a3105faf8af52dd7ead8bc621acf857e56d3d01bf3e46deb0456957fd",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Biến",
+          "d": "Tên tham chiếu đến đối tượng."
+        },
+        {
+          "t": "Định danh",
+          "d": "Tên hợp lệ để gọi một đối tượng/chức năng."
+        },
+        {
+          "t": "Lệnh gán",
+          "d": "Liên kết tên với giá trị qua =."
+        },
+        {
+          "t": "Toán tử //",
+          "d": "Thương làm tròn xuống."
+        },
+        {
+          "t": "Toán tử %",
+          "d": "Phần dư theo quy tắc Python."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tên biến là định danh tham chiếu đối tượng; gán dùng =, so sánh dùng ==. Python phân biệt chữ hoa/thường."
+              },
+              {
+                "x": "Tên dùng ký tự định danh hợp lệ, không bắt đầu bằng chữ số và không trùng từ khóa; Unicode được hỗ trợ."
+              },
+              {
+                "x": "Kiểu thuộc giá trị đối tượng; // chia lấy phần nguyên theo sàn, % phần dư; phép gán nhiều tên đánh giá vế phải trước."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Biến:** Tên tham chiếu đến đối tượng."
+              },
+              {
+                "x": "**Định danh:** Tên hợp lệ để gọi một đối tượng/chức năng."
+              },
+              {
+                "x": "**Lệnh gán:** Liên kết tên với giá trị qua =."
+              },
+              {
+                "x": "**Toán tử //:** Thương làm tròn xuống."
+              },
+              {
+                "x": "**Toán tử %:** Phần dư theo quy tắc Python."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: đổi 3671 giây thành giờ, phút, giây bằng // và %."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tính h=s//3600, r=s%3600, m=r//60, g=r%60; kiểm tra tổng quy đổi lại."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: 1 giờ 1 phút 11 giây; không nhầm = với == hoặc // với /."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: 1 giờ 1 phút 11 giây; không nhầm = với == hoặc // với /."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B18": {
+      "key_before": "93421cf04c026eb362a497812622abbddd68b9748cb24c16329761eb98cca2fe",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "input",
+          "d": "Đọc một dòng và trả xâu."
+        },
+        {
+          "t": "int",
+          "d": "Chuyển thành số nguyên nếu hợp lệ."
+        },
+        {
+          "t": "float",
+          "d": "Số dấu phẩy động hoặc hàm chuyển kiểu."
+        },
+        {
+          "t": "print",
+          "d": "In giá trị; trả None."
+        },
+        {
+          "t": "f-string",
+          "d": "Xâu có biểu thức trong ngoặc nhọn."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "input() trả str; int/float chuyển đổi dữ liệu phù hợp và có thể sinh ValueError nếu chuỗi không hợp lệ."
+              },
+              {
+                "x": "print nhận nhiều đối số; sep điều khiển phân cách, end điều khiển kết thúc; f-string định dạng đầu ra."
+              },
+              {
+                "x": "Xác định kiểu dữ liệu và miền giá trị trước khi tính toán."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**input:** Đọc một dòng và trả xâu."
+              },
+              {
+                "x": "**int:** Chuyển thành số nguyên nếu hợp lệ."
+              },
+              {
+                "x": "**float:** Số dấu phẩy động hoặc hàm chuyển kiểu."
+              },
+              {
+                "x": "**print:** In giá trị; trả None."
+              },
+              {
+                "x": "**f-string:** Xâu có biểu thức trong ngoặc nhọn."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: nhập chiều dài 3.5, chiều rộng 2; in diện tích và chu vi."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Dùng float(input()) hai lần; tính tích và 2*(a+b); thử đầu vào không phải số và ghi nhận lỗi."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: diện tích 7.0, chu vi 11.0; không dùng nối chuỗi thay cho phép cộng số."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: diện tích 7.0, chu vi 11.0; không dùng nối chuỗi thay cho phép cộng số."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B19": {
+      "key_before": "24e0138705b80ea3199830cf09d2cda0e92330dcd09d6d8996fcf487b86f28b2",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "if",
+          "d": "Câu lệnh điều kiện."
+        },
+        {
+          "t": "elif",
+          "d": "Nhánh kiểm tra tiếp nếu trước đó sai."
+        },
+        {
+          "t": "else",
+          "d": "Nhánh khi các điều kiện trước không thỏa."
+        },
+        {
+          "t": "Biểu thức logic",
+          "d": "Biểu thức có kết quả True hoặc False."
+        },
+        {
+          "t": "Điểm biên",
+          "d": "Giá trị ở ranh giới điều kiện."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "if kiểm tra điều kiện, thực hiện khối khi đúng; else cho nhánh còn lại; elif thêm điều kiện sau."
+              },
+              {
+                "x": "Quan hệ <,<=,==,!= kết hợp and/or/not. Thụt lề xác định khối; ngoặc làm rõ điều kiện."
+              },
+              {
+                "x": "Kiểm thử ở ngưỡng: ngay dưới, bằng, ngay trên ngưỡng; xét miền dữ liệu."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**if:** Câu lệnh điều kiện."
+              },
+              {
+                "x": "**elif:** Nhánh kiểm tra tiếp nếu trước đó sai."
+              },
+              {
+                "x": "**else:** Nhánh khi các điều kiện trước không thỏa."
+              },
+              {
+                "x": "**Biểu thức logic:** Biểu thức có kết quả True hoặc False."
+              },
+              {
+                "x": "**Điểm biên:** Giá trị ở ranh giới điều kiện."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: nếu mua dưới 5 kg giá 12000/kg, từ 5 kg giá 10000/kg."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Viết if x<5, else; thử x=4,5,5.1; dùng đơn vị tiền rõ ràng."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: 48000, 50000, 51000 đồng (sai số dấu phẩy động có thể định dạng); nhánh tại 5 không thuộc mức dưới 5."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: 48000, 50000, 51000 đồng (sai số dấu phẩy động có thể định dạng); nhánh tại 5 không thuộc mức dưới 5."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B20": {
+      "key_before": "1886596b6b551f13c7bb561b501d722a66f971c6b35c0e13330a42028315203d",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "for",
+          "d": "Lặp qua các phần tử iterable."
+        },
+        {
+          "t": "range",
+          "d": "Dãy số nguyên theo start,stop,step."
+        },
+        {
+          "t": "Iterable",
+          "d": "Đối tượng có thể duyệt tuần tự."
+        },
+        {
+          "t": "Biến tích lũy",
+          "d": "Giữ tổng hoặc tích qua từng vòng."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "for duyệt các phần tử của một iterable, không nhất thiết biết trước số lần; range tạo dãy số với điểm dừng không bao gồm."
+              },
+              {
+                "x": "Biến lặp nhận lần lượt giá trị; khối lệnh thụt lề. Tích lũy tổng khởi tạo 0, tích khởi tạo 1."
+              },
+              {
+                "x": "Kiểm tra điểm đầu, điểm cuối và bước nhảy; range với bước khác 0."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**for:** Lặp qua các phần tử iterable."
+              },
+              {
+                "x": "**range:** Dãy số nguyên theo start,stop,step."
+              },
+              {
+                "x": "**Iterable:** Đối tượng có thể duyệt tuần tự."
+              },
+              {
+                "x": "**Biến tích lũy:** Giữ tổng hoặc tích qua từng vòng."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: tính tổng bình phương từ 1 đến n bằng for; n=4."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "S=0; for k in range(1,n+1): S+=k*k; in sau vòng."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: 30; kiểm thử n=1 và n=0 nếu đặc tả cho phép; không bỏ n do stop loại trừ."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: 30; kiểm thử n=1 và n=0 nếu đặc tả cho phép; không bỏ n do stop loại trừ."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B21": {
+      "key_before": "5c0e7bbfe97f42ca6251ebc8b5f33d20e458270f68eb0a8279a4bdbedbb36f98",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "while",
+          "d": "Lặp trong khi điều kiện còn đúng."
+        },
+        {
+          "t": "Điều kiện dừng",
+          "d": "Mệnh đề làm vòng kết thúc khi không còn tiếp tục."
+        },
+        {
+          "t": "Vòng lặp vô hạn",
+          "d": "Vòng không đạt điều kiện dừng."
+        },
+        {
+          "t": "Biến đếm",
+          "d": "Biến theo dõi số phần tử hoặc số vòng."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "while kiểm tra điều kiện trước mỗi vòng; nếu sai ngay từ đầu thì không thực hiện thân vòng."
+              },
+              {
+                "x": "Cập nhật trạng thái hoặc dùng điều kiện dừng rõ để tránh lặp vô hạn; một số bài có số lần biết được vẫn dùng while."
+              },
+              {
+                "x": "So sánh với for: chọn dạng thuận lợi cho đặc tả, kiểm tra giá trị biên và bất biến tích lũy."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**while:** Lặp trong khi điều kiện còn đúng."
+              },
+              {
+                "x": "**Điều kiện dừng:** Mệnh đề làm vòng kết thúc khi không còn tiếp tục."
+              },
+              {
+                "x": "**Vòng lặp vô hạn:** Vòng không đạt điều kiện dừng."
+              },
+              {
+                "x": "**Biến đếm:** Biến theo dõi số phần tử hoặc số vòng."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: tìm n nhỏ nhất sao cho 1+...+n>100."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Khởi tạo n=0,S=0; while S<=100 tăng n rồi cộng n; in n,S."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: n=14, S=105; n=13 có S=91. Kiểm tra thứ tự tăng/cộng."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: n=14, S=105; n=13 có S=91. Kiểm tra thứ tự tăng/cộng."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B22": {
+      "key_before": "9a6bf590dd9dd844894cced213ece84a7e314a5ddf455427fc1cb61d416342be",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "list",
+          "d": "Danh sách có thứ tự, mutable."
+        },
+        {
+          "t": "Chỉ số",
+          "d": "Vị trí của phần tử tính từ 0."
+        },
+        {
+          "t": "Lát cắt",
+          "d": "Trích một dãy con theo start:stop:step."
+        },
+        {
+          "t": "append",
+          "d": "Thêm một phần tử vào cuối."
+        },
+        {
+          "t": "IndexError",
+          "d": "Chỉ số nằm ngoài phạm vi hợp lệ."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "list là dãy có thứ tự, thay đổi được, chứa nhiều kiểu; chỉ số bắt đầu 0, chỉ số âm đếm từ cuối."
+              },
+              {
+                "x": "len trả số phần tử, lát cắt không gồm stop; append thêm một đối tượng, nối list tạo list mới."
+              },
+              {
+                "x": "Với danh sách rỗng hoặc chỉ số ngoài phạm vi phải xử lý theo đặc tả; không nhầm giá trị với chỉ số."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**list:** Danh sách có thứ tự, mutable."
+              },
+              {
+                "x": "**Chỉ số:** Vị trí của phần tử tính từ 0."
+              },
+              {
+                "x": "**Lát cắt:** Trích một dãy con theo start:stop:step."
+              },
+              {
+                "x": "**append:** Thêm một phần tử vào cuối."
+              },
+              {
+                "x": "**IndexError:** Chỉ số nằm ngoài phạm vi hợp lệ."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: A=[3,7,7,1]; tìm giá trị lớn nhất và toàn bộ chỉ số của nó."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Duyệt để tìm max, rồi liệt kê i khi A[i]==max; thử thêm A=[9] và đặc tả A rỗng."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: max 7, chỉ số [1,2]; không chỉ trả chỉ số xuất hiện đầu."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: max 7, chỉ số [1,2]; không chỉ trả chỉ số xuất hiện đầu."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B23": {
+      "key_before": "e281e446b8346a5a290bb36da4edd9cb5de9af5188f1dba2fd395e1f5668d442",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "in",
+          "d": "Kiểm tra phần tử thuộc dãy."
+        },
+        {
+          "t": "insert",
+          "d": "Chèn tại vị trí."
+        },
+        {
+          "t": "remove",
+          "d": "Xóa lần xuất hiện đầu của giá trị."
+        },
+        {
+          "t": "clear",
+          "d": "Xóa toàn bộ phần tử."
+        },
+        {
+          "t": "pop",
+          "d": "Xóa và trả phần tử ở chỉ số."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "in kiểm tra thành viên; append, insert, remove, pop, clear sửa danh sách tại chỗ với tác dụng khác nhau."
+              },
+              {
+                "x": "remove(x) xóa lần đầu và có thể ValueError khi x không có; clear() không nhận giá trị; del có thể xóa lát cắt."
+              },
+              {
+                "x": "Không duyệt trực tiếp list đang xóa nếu dễ bỏ sót; dùng lọc tạo list mới hoặc chiến lược dừng rõ."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**in:** Kiểm tra phần tử thuộc dãy."
+              },
+              {
+                "x": "**insert:** Chèn tại vị trí."
+              },
+              {
+                "x": "**remove:** Xóa lần xuất hiện đầu của giá trị."
+              },
+              {
+                "x": "**clear:** Xóa toàn bộ phần tử."
+              },
+              {
+                "x": "**pop:** Xóa và trả phần tử ở chỉ số."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: xóa mọi số 5 trong [1,5,2,5,5] và nếu không có số cần tìm thì chèn đầu."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kiểm tra x in A; dùng while x in A với remove, hoặc lọc; thử x=9 trên list ban đầu."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả x=5 còn [1,2]; x=9 thành [9,1,5,2,5,5]; tránh bỏ sót hai số 5 liền nhau."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả x=5 còn [1,2]; x=9 thành [9,1,5,2,5,5]; tránh bỏ sót hai số 5 liền nhau."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B24": {
+      "key_before": "0b956f61a3aac1bb93f03893edacc624e0289f4a61dea7aa490ddc2b55b4ef4d",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "str",
+          "d": "Kiểu xâu ký tự bất biến."
+        },
+        {
+          "t": "Chỉ số âm",
+          "d": "Vị trí tính từ cuối chuỗi."
+        },
+        {
+          "t": "Substring",
+          "d": "Đoạn liên tiếp của xâu."
+        },
+        {
+          "t": "Bất biến",
+          "d": "Không sửa trực tiếp phần tử của đối tượng."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "str là dãy mã ký tự Unicode bất biến; indexing cho xâu độ dài 1, slicing cho xâu con."
+              },
+              {
+                "x": "Ghép bằng +, lặp bằng *, kiểm tra len và duyệt từng ký tự; không gán s[i] để sửa xâu."
+              },
+              {
+                "x": "Dùng cắt ghép để tạo xâu mới; lưu ý chữ số ASCII với chữ số Unicode tùy mục tiêu."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**str:** Kiểu xâu ký tự bất biến."
+              },
+              {
+                "x": "**Chỉ số âm:** Vị trí tính từ cuối chuỗi."
+              },
+              {
+                "x": "**Substring:** Đoạn liên tiếp của xâu."
+              },
+              {
+                "x": "**Bất biến:** Không sửa trực tiếp phần tử của đối tượng."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: chèn 'X' vào giữa 'abcde' tại len(s)//2, sau đó đảo xâu gốc."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tính mid=2; ghép s[:mid]+'X'+s[mid:]; thử s[::-1] hoặc for."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả abXcde và edcba; không dùng s[2]='X' để sửa trực tiếp."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả abXcde và edcba; không dùng s[2]='X' để sửa trực tiếp."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

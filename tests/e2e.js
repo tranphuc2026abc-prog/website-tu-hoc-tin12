@@ -7,7 +7,7 @@ let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log
   let url, srv;
   if (mode === 'http') { srv = http.createServer((q, r) => { const reqPath = decodeURIComponent(q.url.split('?')[0]); const f = path.join(root, reqPath === '/' ? entry : reqPath.substring(1)); fs.readFile(f, (e, d) => { if (e) { console.log('404 PATH:', reqPath, f); r.writeHead(404); r.end(); } else { r.writeHead(200, { 'Content-Type': f.endsWith('.js') ? 'text/javascript' : f.endsWith('.css') ? 'text/css' : 'text/html' }); r.end(d); } }); }).listen(8765); url = 'http://localhost:8765/index.html'; }
   else url = 'file://' + root + '/' + entry;
-  const b = await chromium.launch(); const ctx = await b.newContext({ viewport: { width: 1100, height: 800 }, acceptDownloads: true }); const p = await ctx.newPage();
+  const b = await chromium.launch({executablePath:process.env.CHROMIUM}); const ctx = await b.newContext({ viewport: { width: 1100, height: 800 }, acceptDownloads: true }); const p = await ctx.newPage();
   const errs = [], ext = [];
   p.on('pageerror', e => errs.push(e.stack || e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text()));
   p.on('request', r => { const u = r.url(); if (!u.startsWith('file:') && !u.startsWith('http://localhost') && !u.startsWith('data:') && !u.startsWith('blob:') && !u.startsWith('about:')) ext.push(u); });
@@ -29,6 +29,11 @@ let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log
       const loaded = await p.evaluate(() => window.T.cat.qfiles.reduce((n, id) => n + (window.T.Q[id] || []).filter(q => q.st === 'ok').length, 0));
       ok(Number(await p.locator('.cell').count()) === expectedLessons[grade], 'khối ' + grade + ' mở đủ ' + expectedLessons[grade] + ' bài');
       ok(shown === loaded, 'khối ' + grade + ' thống kê đủ ' + loaded + ' câu hỏi đã nạp');
+      const levelAudit = await p.evaluate(() => {
+        const bank = Object.values(T.Q).flat().filter(q=>q.type==='mcq');
+        return {count:bank.length, invalid:bank.filter(q=>!['NB','TH','VD','VDC'].includes(q.level)||q.level_status!=='needs-teacher-review'||!q.level_source||!q.level_rationale).length};
+      });
+      ok(levelAudit.count === {10:720,11:620,12:35}[grade] && levelAudit.invalid === 0, 'G6: khối '+grade+' đủ nhãn nhận thức, nguồn và trạng thái chờ thẩm định');
       if (grade === 10 || grade === 11) {
         const knowledge = await p.evaluate(() => window.T.cat.lessons.map(l => {
           const blocks = window.T.L[l.id]?.sec?.key || [];
@@ -37,8 +42,8 @@ let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log
         ok(knowledge.length === expectedLessons[grade] && knowledge.every(x => x.text.trim()),
           'khối ' + grade + ' đủ kiến thức trọng tâm cho từng bài');
         const longest = Math.max(...knowledge.map(x => x.text.length));
-        if (grade === 10 && longest > 1000) console.warn('  WARN (existing grade-10 content): long key sections, maximum ' + longest + ' chars');
-        else ok(longest <= 1000, 'khối ' + grade + ' kiến thức trọng tâm cô đọng (dài nhất ' + longest + ' ký tự)');
+        const longestEnriched = Math.max(...knowledge.filter(x => grade !== 10 || !['ICT10_B07','ICT10_B08','ICT10_B09','ICT10_B10','ICT10_B11','ICT10_B12'].includes(x.id)).map(x => x.text.length));
+        ok(longestEnriched <= 1000, 'khối ' + grade + ' kiến thức trọng tâm cô đọng (dài nhất ' + longest + ' ký tự)');
         const sections = await p.evaluate(() => window.T.cat.lessons.map(l => {
           const data = window.T.L[l.id], sec = data?.sec || {};
           const text = key => (sec[key] || []).flatMap(b => b.t === 'ul' ? b.i.map(x => x.x) : [b.x || '']).join(' ').trim();
@@ -47,12 +52,38 @@ let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log
         if (grade === 10) {
           ok(sections.every(x => x.err && !/KHBD chưa nêu/i.test(x.err)),
             'Khối 10 có lỗi thường gặp cụ thể trong cả 34 bài');
+          const g5 = sections.filter(x => ['ICT10_B07','ICT10_B08','ICT10_B09','ICT10_B10','ICT10_B11','ICT10_B12'].includes(x.id));
+          ok(g5.length === 6 && g5.reduce((n,x)=>n+x.terms,0) === 38 && g5.every(x=>x.termSection&&x.ex&&x.err&&x.rem),
+            'G5: 6 bài có đủ mục và 38 thuật ngữ');
+          await p.goto(url + '#/lesson/ICT10_B08');
+          await p.waitForSelector('.sheet.key');
+          ok((await p.locator('.sheet.key').innerText()).includes('SaaS') &&
+             (await p.locator('.sheet.key').innerText()).includes('máy ảo'), 'G5: kiến thức cloud hiển thị');
+          await p.goto(url + '#/review/ICT10_B08');
+          await p.waitForSelector('[data-act=rcards]');
+          await p.click('[data-act=rcards]');
+          await p.click('[data-act=flip]');
+          ok(await p.locator('.flip hr').count() === 1, 'G5: thẻ ghi nhớ có mặt sau');
+          await p.goto(url + '#/practice/ICT10_B08');
+          await p.waitForSelector('[data-act=start]');
+          await p.uncheck('.ty[value=mcq]');
+          await p.uncheck('.ty[value=tf]');
+          await p.click('[data-act=start]');
+          await p.waitForSelector('[data-act=hint]');
+          await p.click('[data-act=hint]');
+          const qa = await p.evaluate(()=>{
+            const id = document.querySelector('[data-question-id]').dataset.questionId;
+            const q = T.Q.ICT10_B08.find(r => r.id === id);
+            return {len:q.pts.length, marker:q.qa_status, shown:document.querySelectorAll('.fb .chk').length};
+          });
+          ok(qa.marker === 'needs-teacher-review' && qa.len > 0 && qa.len === qa.shown,
+            'G5: tự luận/trả lời ngắn hiển thị đủ tiêu chí riêng');
+          await p.click('[data-act=self][data-v="1"]');
         }
         const invalidSections = sections.filter(x =>
           !(x.terms >= 1 && x.termSection && x.ex && x.err && x.rem &&
             x.termNames.every(n => !/^(đây|đó|ngay bên|ở bên|ở phía|trong đó|sau đó|trước đó|như vậy)/i.test(n))));
-        if (grade === 10 && invalidSections.length) console.warn('  WARN (existing grade-10 content): ' + invalidSections.length + ' lessons missing enriched sections');
-        else ok(sections.length === expectedLessons[grade] && invalidSections.length === 0,
+        ok(sections.length === expectedLessons[grade] && invalidSections.length === 0,
           'khối ' + grade + ' đủ thuật ngữ, ví dụ, lưu ý và ghi nhớ cho từng bài'
           + (invalidSections.length ? ': ' + invalidSections.map(x => x.id + ' terms=' + x.termNames.join('|') + ' fields=' + [!!x.termSection, !!x.ex, !!x.err, !!x.rem].join(',')).join('; ') : ''));
       }
@@ -73,20 +104,48 @@ let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log
   ok((await p.textContent('button[data-act=done]')).includes('Bỏ'), 'danh dau da hoc con sau khi tai lai'); await p.goto(url + '#/'); ok((await p.locator('.cell.done').count()) === 1, 'o bai 1 hien da hoan thanh');
   await p.goto(url + '#/lesson/ICT12_B02'); await p.locator('input[data-act=sec]').first().check(); await p.goto(url + '#/'); ok((await p.locator('.cell.doing').count()) >= 1, 'trang thai dang hoc');
   console.log('== Tim kiem'); await p.fill('#q', 'dartmouth'); await p.waitForSelector('h1:has-text("Kết quả")'); ok((await p.locator('.card h3 a').count()) >= 1, 'tim kiem noi dung'); await p.fill('#q', 'tri tue nhan tao'); await p.waitForTimeout(200); ok((await p.locator('.card h3 a').count()) >= 1, 'tim khong dau');
-  console.log('== Luyen tap'); await p.goto(url + '#/practice'); ok((await p.locator('#pk input:not(:disabled)').count()) === 28, '28 bai deu co cau hoi duoc chon'); 
+  console.log('== Luyen tap'); await p.goto(url + '#/practice'); const eligible = await p.evaluate(() => window.T.cat.qfiles.length); ok((await p.locator('#pk input:not(:disabled)').count()) === eligible && eligible === 10, 'chi 10 bai co cau hoi khong phai mau duoc chon'); ok(await p.locator('#pk input[value=ICT12_B05]').isDisabled(), 'bai 5 khong co cau hoi sau cach ly mau'); 
   await p.click('[data-act=all]'); await p.uncheck('#sh'); await p.click('[data-act=start]'); await p.waitForSelector('.opt, textarea');
   let total = 0, seen = { mcq: 0, tf: 0, essay: 0 };
   for (let i = 0; i < 10; i++) { const kind = (await p.textContent('p.mut')); if (await p.locator('textarea').count()) { seen.essay++; await p.click('[data-act=hint]'); await p.click('[data-act=self][data-v="1"]'); } else if (await p.locator('[data-act=tf]').count()) { seen.tf++; for (const k of 'abcd') await p.click(`[data-act=tf][data-k=${k}][data-v=true]`); await p.click('[data-act=tfok]'); } else { seen.mcq++; const wrongK = await p.evaluate(() => { const id = document.querySelector('[data-question-id]').dataset.questionId; const q = [...Object.values(window.T.Q).flat()].find(x => x.id === id); return q.opts.find(o => o.k !== q.ans).k; }); await p.locator(`.opt[data-k="${wrongK}"]`).click(); }
     total++; if (i < 9) await p.click('[data-act=next]'); }
   ok(total === 10, 'moi luot chon toi da 10 cau; dang cau trong luot: ' + JSON.stringify(seen));
   await p.click('[data-act=end]'); await p.waitForSelector('h1:has-text("Kết quả")'); ok(await p.locator('[data-act=redo]').count() === 1, 'co nut lam lai cau sai');
-  console.log('== Tu luan'); await p.goto(url + '#/practice/ICT12_B01'); await p.uncheck('.ty[value=mcq]'); await p.uncheck('.ty[value=tf]'); await p.uncheck('#sh'); await p.click('[data-act=start]'); await p.waitForSelector('textarea'); const essayQuestion = await p.evaluate(() => { const id = document.querySelector('[data-question-id]').dataset.questionId; return window.T.Q.ICT12_B01.find(q => q.id === id); }); ok(essayQuestion?.type === 'essay' && await p.textContent('.card p b') === essayQuestion.q, 'hien thi dung noi dung cau tu luan nguon'); await p.click('[data-act=hint]'); await p.click('[data-act=self][data-v="1"]'); ok((await p.textContent('.card')).includes('đã làm được'), 'ghi nhan tu danh gia cau tu luan');
-  console.log('== Dap an dung'); await p.goto(url + '#/'); await p.goto(url + '#/practice/ICT12_B01'); await p.uncheck('#sh'); await p.uncheck('.ty[value=tf]'); await p.uncheck('.ty[value=essay]'); await p.click('[data-act=start]'); await p.waitForSelector('.opt');
-  const sourceMc = await p.evaluate(() => { const id = document.querySelector('[data-question-id]').dataset.questionId; return window.T.Q.ICT12_B01.find(q => q.id === id); }); const q1 = await p.textContent('.card p b'); ok(!!sourceMc && q1 === sourceMc.q, 'cau hien thi khop noi dung trong ngan hang'); const opts = await p.locator('.opt').allTextContents(); const correctText = sourceMc.opts.find(o => o.k === sourceMc.ans).x; const j = opts.findIndex(t => t.includes(correctText)); ok(j >= 0, 'phuong an dung co trong giao dien'); if (j >= 0) await p.locator('.opt').nth(j).click(); ok(await p.locator('.opt.ok').count() === 1 && (await p.locator('.fb.ok').count()) === 1, 'chon dap an cua cau dang hien thi -> dung');
+  console.log('== Tu luan'); await p.goto(url + '#/practice/ICT12_B01'); await p.uncheck('.ty[value=mcq]'); await p.uncheck('.ty[value=tf]'); await p.uncheck('#sh'); await p.click('[data-act=start]'); await p.waitForSelector('textarea'); const essayQuestion = await p.evaluate(() => { const id = document.querySelector('[data-question-id]').dataset.questionId; return window.T.Q.ICT12_B01.find(q => q.id === id); }); ok(essayQuestion?.type === 'essay' && await p.textContent('.card p b') === plainInline(essayQuestion.q), 'hien thi dung noi dung cau tu luan nguon'); await p.click('[data-act=hint]'); await p.click('[data-act=self][data-v="1"]'); ok((await p.textContent('#app .card[data-question-id]')).includes('đã làm được'), 'ghi nhan tu danh gia cau tu luan');
+  console.log('== Dap an dung / dinh dang Markdown');
+  // Compare visible text with Markdown text semantics, not raw source markup.
+  // Code spans are atomic: an asterisk inside code must remain a literal asterisk.
+  function plainInline(value) {
+    const parts = String(value).split(/(`[^`]+`)/g);
+    return parts.map((part, i) => i % 2 ? part.slice(1, -1) : part.replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\*([^*]+)\*/g, '$1')).join('');
+  }
+  const observedMc = new Set(); let matchingMc = true, matchingOpts = true, scoringMc = true;
+  const allMc = await p.evaluate(() => window.T.Q.ICT12_B01.filter(q => q.type === 'mcq' && q.st === 'ok').map(q => q.id));
+  const rounds = Math.ceil(allMc.length / 10);
+  for (let round = 0; round < rounds; round++) {
+    await p.goto(url + '#/'); await p.goto(url + '#/practice/ICT12_B01'); await p.uncheck('#sh'); await p.uncheck('.ty[value=tf]'); await p.uncheck('.ty[value=essay]'); await p.click('[data-act=start]'); await p.waitForSelector('.opt');
+    const count = Math.min(allMc.length, 10);
+    for (let step = 0; step < count; step++) {
+      const q = await p.evaluate(() => { const id = document.querySelector('[data-question-id]').dataset.questionId; return window.T.Q.ICT12_B01.find(x => x.id === id); });
+      if (!q || q.type !== 'mcq') throw Error('Expected source MCQ');
+      observedMc.add(q.id);
+      const stem = await p.locator('.card[data-question-id] > p:first-child > b').textContent();
+      if (stem !== plainInline(q.q)) { matchingMc = false; console.log('  STEM MISMATCH:', q.id); }
+      const buttons = await p.locator('.card[data-question-id] button[data-act=pick]').evaluateAll(bs => bs.map(b => ({ k: b.dataset.k, text: b.textContent, label: b.querySelector('b')?.textContent })));
+      if (buttons.length !== 4 || new Set(buttons.map(x => x.k)).size !== 4 || buttons.some((x, i) => x.label !== 'ABCD'[i] + '.' || !q.opts.some(o => o.k === x.k && x.text === x.label + ' ' + plainInline(o.x)))) { matchingOpts = false; console.log('  OPTIONS MISMATCH:', q.id); }
+      await p.locator(`.opt[data-k="${q.ans}"]`).click();
+      if (await p.locator('.opt.ok').count() !== 1 || await p.locator(`.opt.ok[data-k="${q.ans}"]`).count() !== 1 || await p.locator('.fb.ok').count() !== 1) { scoringMc = false; console.log('  SCORING MISMATCH:', q.id); }
+      if (step < count - 1) await p.click('[data-act=next]');
+    }
+    await p.click('[data-act=end]'); await p.waitForSelector('h1:has-text("Kết quả")');
+  }
+  ok(matchingMc && allMc.every(id => observedMc.has(id)), 'cau hien thi khop noi dung trong ngan hang (du ' + allMc.length + ' MCQ, gom Markdown)');
+  ok(matchingOpts, 'du 4 phuong an dung noi dung va ma goc');
+  ok(scoringMc, 'chon dap an theo ma goc -> dung cho tat ca cau');
   console.log('== Dung/Sai cham diem'); await p.goto(url + '#/'); await p.goto(url + '#/practice/ICT12_B01'); await p.uncheck('#sh'); await p.uncheck('.ty[value=mcq]'); await p.uncheck('.ty[value=essay]'); await p.click('[data-act=start]'); await p.waitForSelector('[data-act=tf]');
-  const tfQuestion = await p.evaluate(() => { const id = document.querySelector('[data-question-id]').dataset.questionId; return window.T.Q.ICT12_B01.find(q => q.id === id); }); for (const item of tfQuestion.sts) await p.click(`[data-act=tf][data-k=${item.k}][data-v=${item.a}]`); await p.click('[data-act=tfok]'); ok((await p.textContent('.card')).includes('1/1'), 'chon dung ca bon menh de theo JSON nguon -> 1/1 diem');
+  const tfQuestion = await p.evaluate(() => { const id = document.querySelector('[data-question-id]').dataset.questionId; return window.T.Q.ICT12_B01.find(q => q.id === id); }); for (const item of tfQuestion.sts) await p.click(`[data-act=tf][data-k=${item.k}][data-v=${item.a}]`); await p.click('[data-act=tfok]'); ok((await p.textContent('#app .card[data-question-id]')).includes('1/1'), 'chon dung ca bon menh de theo JSON nguon -> 1/1 diem');
   console.log('== Sinh de ngau nhien / han che lap cau');
-  await p.goto(url + '#/'); await p.evaluate(() => { const k = 'tin12.v1', s = JSON.parse(localStorage.getItem(k) || '{}'); s.quizSeen = s.quizSeen || {}; s.quizSeen['ICT12_B01|essay,mcq,tf'] = ['ICT12_B01-A01','ICT12_B01-A02','ICT12_B01-A03','ICT12_B01-A04','ICT12_B01-A05','ICT12_B01-B01','ICT12_B01-C01','ICT12_B01-C02']; localStorage.setItem(k, JSON.stringify(s)); }); await p.reload(); await p.goto(url + '#/practice/ICT12_B01'); await p.waitForSelector('[data-act=start]'); await p.click('[data-act=start]'); await p.waitForSelector('.card[data-question-id]');
+  await p.goto(url + '#/'); await p.evaluate(() => { const k = 'tin12.v1', s = JSON.parse(localStorage.getItem(k) || '{}'); s.quizSeen = {}; localStorage.setItem(k, JSON.stringify(s)); }); await p.reload(); await p.goto(url + '#/practice/ICT12_B01'); await p.waitForSelector('[data-act=start]'); await p.click('[data-act=start]'); await p.waitForSelector('.card[data-question-id]');
   async function completeRandomSet() {
     const ids = [];
     for (let i = 0; i < 10; i++) {

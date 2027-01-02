@@ -11,6 +11,8 @@ on:
       - "scripts/build_data.py"
       - "scripts/build_multigrade.py"
       - "scripts/build_all_grades.py"
+      - "scripts/apply_content_quality.py"
+      - "nguon/qa/**"
       - "nguon/khoi-10/**"
       - "nguon/khoi-11/**"
       - ".github/workflows/question-bank-e2e.yml"
@@ -29,11 +31,12 @@ jobs:
       - name: Build source data
         run: |
           python scripts/build_all_grades.py nguon
+          python -B tests/test_content_quality_g5.py
           python scripts/build_single.py
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: '24'
       - name: Install Playwright
         run: npm install --no-save playwright
       - name: Install Chromium

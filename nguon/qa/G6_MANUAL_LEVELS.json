@@ -1,0 +1,1320 @@
+{
+  "schema": 1,
+  "review_status": "needs-teacher-review",
+  "questions": {
+    "ICT10_B08": {
+      "BAI_08_GOC_TN_31": {
+        "before": "348b2c380fab9ccd665da9b7147ca79ceea455810a0da55c0fd7e2a8585d4fbf",
+        "after": {
+          "q": "Người dùng đăng nhập Google Drive để tải, tổ chức và chia sẻ tệp qua giao diện ứng dụng. Xét theo dịch vụ mà người dùng trực tiếp sử dụng, đây phù hợp nhất với mô hình nào?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "SaaS (ứng dụng được cung cấp qua mạng)."
+            },
+            {
+              "k": "B",
+              "x": "PaaS (nền tảng triển khai ứng dụng tự viết)."
+            },
+            {
+              "k": "C",
+              "x": "IaaS (thuê máy ảo và quản lý hệ điều hành)."
+            },
+            {
+              "k": "D",
+              "x": "LAN (mạng cục bộ)."
+            }
+          ],
+          "ans": "A",
+          "exp": "Người dùng sử dụng ứng dụng quản lý tệp đã hoàn chỉnh, không quản trị máy chủ/hệ điều hành. Phân biệt với khối lưu trữ hạ tầng cho khách hàng tự triển khai hệ thống."
+        },
+        "level": "TH",
+        "rationale": "Phân biệt mô hình dịch vụ từ quyền quản trị"
+      },
+      "BAI_08_GOC_TN_38": {
+        "before": "7e27f038bf2000e95be5a32a1fe6a0cd00ce3352d474902ce404da75ced13070",
+        "after": {
+          "q": "Số phát biểu sai là:\n(1) IaaS cung cấp tài nguyên máy ảo, mạng và lưu trữ.\n(2) PaaS hỗ trợ triển khai ứng dụng trên nền tảng do nhà cung cấp quản lý.\n(3) SaaS yêu cầu người dùng quản trị hệ điều hành máy chủ.\n(4) Dịch vụ đám mây có thể mở rộng tài nguyên theo nhu cầu.\n(5) IaaS là viết tắt của Software as a Service.",
+          "opts": [
+            {
+              "k": "A",
+              "x": "5."
+            },
+            {
+              "k": "B",
+              "x": "3."
+            },
+            {
+              "k": "C",
+              "x": "4."
+            },
+            {
+              "k": "D",
+              "x": "2."
+            }
+          ],
+          "ans": "D",
+          "exp": "Sai ở (3): người dùng SaaS dùng ứng dụng, không quản trị máy chủ; (5): IaaS là Infrastructure as a Service."
+        },
+        "level": "TH",
+        "rationale": "Đánh giá các nhận định khái niệm, đếm số sai; không mặc định vận dụng cao"
+      }
+    },
+    "ICT10_B09": {
+      "BAI_09_GOC_TN_29": {
+        "before": "90925433e93818d142fa3f8a1945992d9ff56261edc1fe4e4c56fbd11c8fc971",
+        "after": {
+          "q": "Biện pháp nào không đủ để bảo đảm trang web là đáng tin?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Chỉ nhìn thấy HTTPS rồi tin hoàn toàn."
+            },
+            {
+              "k": "B",
+              "x": "Xác minh tên miền qua nguồn chính thức."
+            },
+            {
+              "k": "C",
+              "x": "Dùng mật khẩu duy nhất cho mỗi tài khoản."
+            },
+            {
+              "k": "D",
+              "x": "Không tùy tiện tiết lộ thông tin cá nhân."
+            }
+          ],
+          "ans": "A",
+          "exp": "HTTPS bảo vệ kết nối, không bảo đảm nội dung hay chủ thể trang web đáng tin."
+        },
+        "level": "TH",
+        "rationale": "Phân biệt HTTPS và độ tin cậy"
+      },
+      "BAI_09_BS_TN_02": {
+        "before": "43e3d2102c6e6b3610d5b622cbf3a3130b47246f4002dc581a86e444402952db",
+        "after": {
+          "q": "Để giảm rủi ro từ lỗ hổng đã được nhà phát triển công bố bản vá, người dùng nên làm gì?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Tắt cập nhật."
+            },
+            {
+              "k": "B",
+              "x": "Dùng phần mềm từ nguồn hợp pháp, còn hỗ trợ và cài đặt bản vá phù hợp."
+            },
+            {
+              "k": "C",
+              "x": "Xóa tệp hệ thống."
+            },
+            {
+              "k": "D",
+              "x": "Bỏ qua vì đã có phần mềm diệt virus."
+            }
+          ],
+          "ans": "B",
+          "exp": "Bản vá giúp khắc phục lỗ hổng; cần phần mềm còn được hỗ trợ. Có giấy phép không bảo đảm luôn có bản vá."
+        },
+        "level": "VD",
+        "rationale": "Chọn hành động trong tình huống có bản vá"
+      }
+    },
+    "ICT10_B11": {
+      "BAI_11_GOC_TN_04": {
+        "before": "da4e993fe6cd731c327760d02d41bdf661fb96a4bd758561ddb6fbcb7ea5760a",
+        "after": {
+          "q": "Khi tìm quy định an toàn trên không gian mạng hiện hành, nguồn nào đáng ưu tiên?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Bài đăng ẩn danh."
+            },
+            {
+              "k": "B",
+              "x": "Cổng văn bản chính thức có thông tin hiệu lực."
+            },
+            {
+              "k": "C",
+              "x": "Ảnh chụp không ghi nguồn."
+            },
+            {
+              "k": "D",
+              "x": "Một bình luận mạng xã hội."
+            }
+          ],
+          "ans": "B",
+          "exp": "Nguồn chính thức và thông tin hiệu lực hỗ trợ kiểm tra quy định; tài liệu cũ có thể đã được sửa đổi."
+        },
+        "level": "TH",
+        "rationale": "Phân biệt nguồn chính thức và nguồn không kiểm chứng"
+      },
+      "BAI_11_GOC_TN_07": {
+        "before": "4ef98209534063c86c28ece26e53984fb831969d919c869f13f40e272a154871",
+        "after": {
+          "q": "Để sử dụng một tác phẩm của người khác trong sản phẩm số, vấn đề nào cần kiểm tra?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Tên tệp ngắn hay dài."
+            },
+            {
+              "k": "B",
+              "x": "Màu sắc của biểu tượng."
+            },
+            {
+              "k": "C",
+              "x": "Quyền tác giả và điều kiện giấy phép."
+            },
+            {
+              "k": "D",
+              "x": "Kích thước màn hình."
+            }
+          ],
+          "ans": "C",
+          "exp": "Quyền tác giả và giấy phép quyết định phạm vi được sử dụng; không suy từ việc tệp có thể tải xuống."
+        },
+        "level": "TH",
+        "rationale": "Nhận ra quyền sử dụng liên quan tác phẩm"
+      },
+      "BAI_11_GOC_TN_27": {
+        "before": "7259c6fe4345a42017953be9f0664df5662fbad4c31afc382f53e8e0a97a9777",
+        "after": {
+          "q": "Hành vi nào thể hiện tôn trọng quyền tác giả khi làm sản phẩm số?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Mạo danh tác giả."
+            },
+            {
+              "k": "B",
+              "x": "Xóa thông tin ghi công mà giấy phép yêu cầu."
+            },
+            {
+              "k": "C",
+              "x": "Dùng tài liệu theo giấy phép phù hợp, ghi công theo điều kiện."
+            },
+            {
+              "k": "D",
+              "x": "Đăng lại toàn bộ tài liệu hạn chế mà không kiểm tra quyền."
+            }
+          ],
+          "ans": "C",
+          "exp": "Cần tuân thủ điều kiện cấp phép và ghi công; việc có tệp không đồng nghĩa có quyền sử dụng mọi cách."
+        },
+        "level": "TH",
+        "rationale": "Phân biệt hành vi phù hợp giấy phép"
+      },
+      "BAI_11_GOC_TN_28": {
+        "before": "06f95f65254346c66a1d3ce7dc297af37703b588ee60e0ff8da42d892ad1434e",
+        "after": {
+          "q": "Khi trích một đoạn tài liệu cho bài thuyết trình, phương án nào phù hợp nhất?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Sao chép toàn bộ sách vì mục đích học."
+            },
+            {
+              "k": "B",
+              "x": "Bỏ nguồn vì không bán sản phẩm."
+            },
+            {
+              "k": "C",
+              "x": "Chỉnh nội dung làm sai ý tác giả."
+            },
+            {
+              "k": "D",
+              "x": "Kiểm tra quyền sử dụng, trích phần cần thiết, giữ đúng ý và ghi nguồn."
+            }
+          ],
+          "ans": "D",
+          "exp": "Mục đích học tập không tự động cho phép mọi hình thức sao chép. Cần kiểm tra điều kiện cụ thể."
+        },
+        "level": "VD",
+        "rationale": "Chọn cách trích dẫn phù hợp tình huống thuyết trình"
+      },
+      "BAI_11_GOC_TN_29": {
+        "before": "0dac57c4f8fa20af111e1bcf228de972adbd8f7e228101958a2b8c012cfc05d2",
+        "after": {
+          "q": "Một tài liệu học ghi mức xử phạt từ văn bản cũ. Trước khi sử dụng con số đó trong bài báo cáo hiện nay, em nên làm gì?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Chép nguyên mức phạt."
+            },
+            {
+              "k": "B",
+              "x": "Kiểm tra văn bản có hiệu lực, điều khoản và tình tiết liên quan."
+            },
+            {
+              "k": "C",
+              "x": "Chọn mức phạt lớn nhất."
+            },
+            {
+              "k": "D",
+              "x": "Tin bài đăng có nhiều lượt thích."
+            }
+          ],
+          "ans": "B",
+          "exp": "Mức xử lý có thể thay đổi theo văn bản và tình tiết; cần xác minh trước khi kết luận."
+        },
+        "level": "VD",
+        "rationale": "Xử lý tình huống tài liệu pháp luật cũ"
+      },
+      "BAI_11_GOC_TN_30": {
+        "before": "7a0774e3a291fe3c102d03c4e83828f9256e340cc6af165ef26d281c929bb044",
+        "after": {
+          "q": "Một công ty muốn dùng bản giới thiệu đã dịch và video minh họa từ website nhà sản xuất nước ngoài. Việc cần làm trước khi đăng là gì?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Kiểm tra quyền dịch, quyền sử dụng video và xin phép nếu cần."
+            },
+            {
+              "k": "B",
+              "x": "Đổi tên tệp video."
+            },
+            {
+              "k": "C",
+              "x": "Chèn logo công ty để thành tác phẩm của mình."
+            },
+            {
+              "k": "D",
+              "x": "Chỉ ghi tên trang nguồn, không kiểm tra quyền."
+            }
+          ],
+          "ans": "A",
+          "exp": "Ghi nguồn không thay thế giấy phép sử dụng; dịch và đăng video có thể liên quan các quyền khác nhau."
+        },
+        "level": "VD",
+        "rationale": "Xử lý tình huống sử dụng video và bản dịch"
+      },
+      "BAI_11_GOC_TN_32": {
+        "before": "ec9160a26ceb35a5f8cf54a5df1e4ce6db3b46929c3d2907d6da625743fba334",
+        "after": {
+          "q": "An muốn sao chép tài liệu để học. Cách xử lý thận trọng nhất là gì?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Mọi bản sao cá nhân đều được phép."
+            },
+            {
+              "k": "B",
+              "x": "Kiểm tra điều kiện sử dụng, giấy phép hoặc ngoại lệ áp dụng; chọn phần tài liệu cần thiết."
+            },
+            {
+              "k": "C",
+              "x": "Chỉ cần sao chép một bản là luôn hợp pháp."
+            },
+            {
+              "k": "D",
+              "x": "Không bao giờ được trích bất kỳ phần nào."
+            }
+          ],
+          "ans": "B",
+          "exp": "Không thể kết luận chỉ dựa trên số bản hoặc mục đích học; phải đối chiếu điều kiện cụ thể."
+        },
+        "level": "VD",
+        "rationale": "Xử lý tình huống sao chép để học"
+      }
+    },
+    "ICT12_B01": {
+      "ICT12_B01-A01": {
+        "before": "62e194435b15a806646ab85f42234d86b251988940ad73a95c14b79ee37c3fd3",
+        "after": {
+          "q": "Hội thảo được coi là điểm mốc ghi nhận sự ra đời của thuật ngữ AI, đánh dấu sự khởi đầu của lĩnh vực AI được tổ chức vào năm nào?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "1950."
+            },
+            {
+              "k": "B",
+              "x": "1952."
+            },
+            {
+              "k": "C",
+              "x": "1954."
+            },
+            {
+              "k": "D",
+              "x": "1956."
+            }
+          ],
+          "ans": "D",
+          "exp": "Hội thảo Dartmouth diễn ra năm 1956 tại Mỹ là cột mốc chính thức khai sinh thuật ngữ Trí tuệ nhân tạo (AI)."
+        },
+        "level": "NB",
+        "rationale": "Nhớ mốc lịch sử"
+      },
+      "ICT12_B01-A02": {
+        "before": "5193ad7bbd8c597a942ad37267ee922f7a7c11148bcf76fa735f67b25af72c80",
+        "after": {
+          "q": "Đặc điểm nào thể hiện robot có thể dùng AI để thích nghi với môi trường?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Chỉ quay động cơ theo chuỗi lệnh không đổi."
+            },
+            {
+              "k": "B",
+              "x": "Nhận biết vật cản bằng dữ liệu cảm biến và chọn đường đi phù hợp."
+            },
+            {
+              "k": "C",
+              "x": "Chỉ có hình dạng giống người."
+            },
+            {
+              "k": "D",
+              "x": "Chỉ có vỏ bằng kim loại."
+            }
+          ],
+          "ans": "B",
+          "exp": "Hình dáng hoặc động cơ không chứng minh có AI. Xử lý dữ liệu và lựa chọn thích hợp có thể là dấu hiệu ứng dụng AI, tùy thuật toán."
+        },
+        "level": "TH",
+        "rationale": "Phân biệt đặc điểm robot thông minh"
+      },
+      "ICT12_B01-A03": {
+        "before": "33bd09a274ba8ebdae38794aaaa4752a94cc5ed5087ba93555c1297930e24d3e",
+        "after": {
+          "q": "Hệ chuyên gia MYCIN được bắt đầu phát triển tại đại học nào?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Đại học Harvard (Mỹ)."
+            },
+            {
+              "k": "B",
+              "x": "Đại học Cornell (Mỹ)."
+            },
+            {
+              "k": "C",
+              "x": "Đại học Stanford (Mỹ)."
+            },
+            {
+              "k": "D",
+              "x": "Đại học New York (Mỹ)."
+            }
+          ],
+          "ans": "C",
+          "exp": "Hệ chuyên gia chẩn đoán y tế MYCIN được phát triển tại Đại học Stanford vào những năm 1970."
+        },
+        "level": "NB",
+        "rationale": "Nhớ địa điểm phát triển hệ chuyên gia"
+      },
+      "ICT12_B01-A04": {
+        "before": "4ce27159a97f0a937358dc4c589235df25e07e468da7b09c289ccadf6bc00210",
+        "after": {
+          "q": "Chức năng nào khác với một trợ lý ảo xử lý yêu cầu bằng ngôn ngữ tự nhiên?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Nhận yêu cầu nhắc lịch bằng lời nói."
+            },
+            {
+              "k": "B",
+              "x": "Trả lời câu hỏi dạng văn bản."
+            },
+            {
+              "k": "C",
+              "x": "Chỉ nhận dạng khuôn mặt trong ảnh."
+            },
+            {
+              "k": "D",
+              "x": "Nhận yêu cầu tìm thông tin bằng lời nói."
+            }
+          ],
+          "ans": "C",
+          "exp": "Nhận dạng ảnh là bài toán thị giác máy tính; trợ lý ảo có thể kết hợp nhiều chức năng, trong đó có xử lý yêu cầu ngôn ngữ."
+        },
+        "level": "TH",
+        "rationale": "Phân biệt nhiệm vụ của công cụ"
+      },
+      "ICT12_B01-A05": {
+        "before": "41014e8c76de29f451436f3c2672aede3100c8fb76cfa9dd9f65868d83b81822",
+        "after": {
+          "q": "Có thể chia AI thành mấy loại chính theo chức năng?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "2."
+            },
+            {
+              "k": "B",
+              "x": "3."
+            },
+            {
+              "k": "C",
+              "x": "4."
+            },
+            {
+              "k": "D",
+              "x": "5."
+            }
+          ],
+          "ans": "A",
+          "exp": "Phân loại chính theo chức năng gồm 2 loại: AI hẹp (Weak AI) và AI tổng quát (Strong AI)."
+        },
+        "level": "NB",
+        "rationale": "Nhận biết cách phân loại trong bài"
+      },
+      "ICT12_B01-A06": {
+        "before": "713099cb8d98162982458238d5bab152fddb88ee47eebabf3f3aec11ecf59e60",
+        "after": {
+          "q": "Trí tuệ nhân tạo (AI) hướng tới mục tiêu nào sau đây?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Xây dựng hệ thống máy tính mô phỏng một số năng lực trí tuệ của con người."
+            },
+            {
+              "k": "B",
+              "x": "Chỉ tăng tốc độ xử lí phép tính số học."
+            },
+            {
+              "k": "C",
+              "x": "Thay thế hoàn toàn mọi thiết bị điện tử."
+            },
+            {
+              "k": "D",
+              "x": "Lưu trữ dữ liệu mà không cần xử lí."
+            }
+          ],
+          "ans": "A",
+          "exp": "AI hướng tới mô phỏng các năng lực trí tuệ như suy luận, học hỏi, hiểu ngôn ngữ và giải quyết vấn đề."
+        },
+        "level": "NB",
+        "rationale": "Nhận biết mục tiêu AI"
+      },
+      "ICT12_B01-A07": {
+        "before": "c566d289017cabb75cca37289560277e110a47ae2fa2aafc2db06c2742b91f5b",
+        "after": {
+          "q": "Đặc điểm nào phù hợp nhất với trí tuệ nhân tạo hẹp (Weak AI)?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Có trí thông minh tổng quát như con người trong mọi lĩnh vực."
+            },
+            {
+              "k": "B",
+              "x": "Được thiết kế để thực hiện hiệu quả một nhiệm vụ hoặc nhóm nhiệm vụ cụ thể."
+            },
+            {
+              "k": "C",
+              "x": "Không cần dữ liệu và không cần thuật toán."
+            },
+            {
+              "k": "D",
+              "x": "Luôn có cảm xúc và ý thức như con người."
+            }
+          ],
+          "ans": "B",
+          "exp": "AI hẹp tập trung giải quyết một nhiệm vụ cụ thể, chẳng hạn nhận dạng khuôn mặt hoặc hỗ trợ chẩn đoán."
+        },
+        "level": "TH",
+        "rationale": "Phân biệt phạm vi AI hẹp"
+      },
+      "ICT12_B01-A08": {
+        "before": "4a1ed4a7128bef3948116b9407a3d02f7997fdc4c4f7839e669adcf3f6ba2383",
+        "after": {
+          "q": "Trí tuệ nhân tạo tổng quát (Strong AI) được mô tả như thế nào?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Chỉ thực hiện một thao tác được lập trình cố định."
+            },
+            {
+              "k": "B",
+              "x": "Chỉ nhận dạng được một loại hình ảnh."
+            },
+            {
+              "k": "C",
+              "x": "Có khả năng tự học, tự thích nghi và thực hiện đa dạng công việc giống con người."
+            },
+            {
+              "k": "D",
+              "x": "Chỉ lưu trữ thông tin do con người nhập vào."
+            }
+          ],
+          "ans": "C",
+          "exp": "AI tổng quát được mô tả là có trí thông minh ngang tầm hoặc vượt con người, có khả năng tự học, thích nghi và làm nhiều loại công việc; hiện chưa hoàn thiện trong thực tế."
+        },
+        "level": "TH",
+        "rationale": "Giải thích phạm vi khái niệm AGI"
+      },
+      "ICT12_B01-A09": {
+        "before": "b196881f2f5d6e8dd39df642f35b03b9150f7aa9f01b40d4c858a861e7601356",
+        "after": {
+          "q": "Trong các năng lực của AI, khả năng suy luận được hiểu là gì?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Ghi nhớ mọi dữ liệu mà không xử lí."
+            },
+            {
+              "k": "B",
+              "x": "Chỉ phát lại âm thanh đã được ghi sẵn."
+            },
+            {
+              "k": "C",
+              "x": "Tự động bật thiết bị theo một lịch cố định."
+            },
+            {
+              "k": "D",
+              "x": "Vận dụng tri thức và logic để đưa ra quyết định hoặc kết luận."
+            }
+          ],
+          "ans": "D",
+          "exp": "Khả năng suy luận sử dụng tri thức và logic để đưa ra quyết định hoặc kết luận."
+        },
+        "level": "NB",
+        "rationale": "Nhận biết năng lực suy luận"
+      },
+      "ICT12_B01-A10": {
+        "before": "46292fecd6c33d39c51725decc169f39235d42bb4e743517f4be950c6970d3e9",
+        "after": {
+          "q": "Ứng dụng nào thể hiện rõ khả năng hiểu ngôn ngữ tự nhiên của AI?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Trợ lý ảo tiếp nhận và hiểu yêu cầu bằng giọng nói của người dùng."
+            },
+            {
+              "k": "B",
+              "x": "Đèn bật theo công tắc cơ học."
+            },
+            {
+              "k": "C",
+              "x": "Máy tính hiển thị giờ theo bộ đếm cố định."
+            },
+            {
+              "k": "D",
+              "x": "Quạt quay ở một tốc độ được cài đặt sẵn."
+            }
+          ],
+          "ans": "A",
+          "exp": "Hiểu ngôn ngữ tự nhiên giúp hệ thống tiếp nhận, xử lí và phản hồi yêu cầu bằng văn bản hoặc tiếng nói."
+        },
+        "level": "TH",
+        "rationale": "Ghép ứng dụng với năng lực ngôn ngữ"
+      },
+      "ICT12_B01-A11": {
+        "before": "8134264f7a585456bf416b058ebb5f4299442b049a5dfbb3a9d8dd5537b4e68b",
+        "after": {
+          "q": "Công nghệ nào của AI hỗ trợ máy tính nhận dạng khuôn mặt trong ảnh?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Xử lí văn bản."
+            },
+            {
+              "k": "B",
+              "x": "Thị giác máy tính (Computer Vision)."
+            },
+            {
+              "k": "C",
+              "x": "Quản lí tệp tin."
+            },
+            {
+              "k": "D",
+              "x": "Truyền dữ liệu qua mạng."
+            }
+          ],
+          "ans": "B",
+          "exp": "Thị giác máy tính giúp hệ thống phân tích và nhận dạng hình ảnh, chẳng hạn nhận dạng khuôn mặt."
+        },
+        "level": "NB",
+        "rationale": "Nhận biết lĩnh vực thị giác máy tính"
+      },
+      "ICT12_B01-A12": {
+        "before": "57d17bd6baca1a8f3de655a695cf0a0553d064aa42b68bbe5ba72346c2afba17",
+        "after": {
+          "q": "Điểm khác biệt quan trọng giữa AI và dây chuyền tự động hóa cơ khí cố định là gì?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "AI không sử dụng máy tính."
+            },
+            {
+              "k": "B",
+              "x": "Tự động hóa luôn có khả năng tự học."
+            },
+            {
+              "k": "C",
+              "x": "AI có thể học hỏi, suy luận hoặc thích nghi; dây chuyền cố định thường chạy theo kịch bản định sẵn."
+            },
+            {
+              "k": "D",
+              "x": "Mọi thiết bị có động cơ đều là AI."
+            }
+          ],
+          "ans": "C",
+          "exp": "Tự động hóa thông thường thực hiện theo kịch bản cố định; AI có thể học hỏi, suy luận hoặc điều chỉnh dựa trên dữ liệu."
+        },
+        "level": "TH",
+        "rationale": "Phân biệt tự động hóa và AI"
+      },
+      "ICT12_B01-A13": {
+        "before": "aef344342d1030f54cee039373dccebafe456548540c2a94417f0f5e2d3cac21",
+        "after": {
+          "q": "Theo kiến thức bài học, loại AI nào đang phổ biến chủ yếu trong thực tế hiện nay?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "AI có ý thức."
+            },
+            {
+              "k": "B",
+              "x": "AI siêu trí tuệ."
+            },
+            {
+              "k": "C",
+              "x": "AI tổng quát hoàn thiện."
+            },
+            {
+              "k": "D",
+              "x": "AI hẹp, tập trung vào từng nhiệm vụ cụ thể."
+            }
+          ],
+          "ans": "D",
+          "exp": "Các ứng dụng AI hiện nay chủ yếu là AI hẹp, được xây dựng để giải quyết những nhiệm vụ cụ thể."
+        },
+        "level": "TH",
+        "rationale": "Phân biệt phạm vi ứng dụng hiện nay"
+      },
+      "ICT12_B01-A14": {
+        "before": "355f974182199317d95806add4ef91a4ca717a395c97b7ad01ff351926fd20b6",
+        "after": {
+          "q": "Phần mềm nào sau đây là một ví dụ về trợ lý ảo?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Siri."
+            },
+            {
+              "k": "B",
+              "x": "Phần mềm nén tệp."
+            },
+            {
+              "k": "C",
+              "x": "Trình soạn thảo văn bản thuần túy."
+            },
+            {
+              "k": "D",
+              "x": "Máy tính bỏ túi cơ bản."
+            }
+          ],
+          "ans": "A",
+          "exp": "Siri là trợ lý ảo có khả năng tiếp nhận yêu cầu và phản hồi người dùng bằng ngôn ngữ tự nhiên."
+        },
+        "level": "NB",
+        "rationale": "Nhận biết chức năng trợ lý ảo"
+      },
+      "ICT12_B01-A15": {
+        "before": "6618372d07fd49901d2272cd137020421f9c9eb572910edd92bfb25b6aae79f1",
+        "after": {
+          "q": "Khi người dùng nói một câu lệnh để trợ lý ảo hiểu và phản hồi, năng lực AI nào được sử dụng trực tiếp?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Chuyển mạch mạng."
+            },
+            {
+              "k": "B",
+              "x": "Xử lí ngôn ngữ tự nhiên."
+            },
+            {
+              "k": "C",
+              "x": "Định dạng ổ đĩa."
+            },
+            {
+              "k": "D",
+              "x": "Nén dữ liệu."
+            }
+          ],
+          "ans": "B",
+          "exp": "Xử lí ngôn ngữ tự nhiên giúp AI hiểu và xử lí ngôn ngữ con người, bao gồm yêu cầu bằng văn bản hoặc tiếng nói."
+        },
+        "level": "TH",
+        "rationale": "Xác định năng lực từ tình huống nói lệnh"
+      },
+      "ICT12_B01-A16": {
+        "before": "2857d31f25fc9ca3bef6cfb7e075e0a3e47d645d39f60e6295e282b54bf20e8f",
+        "after": {
+          "q": "Hệ chuyên gia MYCIN được xếp vào loại AI nào theo chức năng?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "AI tổng quát có thể làm mọi công việc."
+            },
+            {
+              "k": "B",
+              "x": "AI có ý thức."
+            },
+            {
+              "k": "C",
+              "x": "AI hẹp, phục vụ một nhiệm vụ chuyên biệt trong lĩnh vực y tế."
+            },
+            {
+              "k": "D",
+              "x": "Hệ thống tự động hóa không sử dụng AI."
+            }
+          ],
+          "ans": "C",
+          "exp": "MYCIN là hệ chuyên gia y tế chuyên biệt, vì vậy là ví dụ về AI hẹp."
+        },
+        "level": "TH",
+        "rationale": "Phân loại hệ chuyên gia theo phạm vi"
+      },
+      "ICT12_B01-A17": {
+        "before": "3bdb17cf3c12009a45ffe34055c4b3a25b45d7a4938a6d3ed0ec38a28a4acfb9",
+        "after": {
+          "q": "Đâu là biểu hiện phù hợp nhất của khả năng học trong AI?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Chỉ thực hiện lại một chuỗi lệnh cố định, không thay đổi."
+            },
+            {
+              "k": "B",
+              "x": "Chỉ hiển thị dữ liệu đã được nhập sẵn."
+            },
+            {
+              "k": "C",
+              "x": "Tắt máy sau một khoảng thời gian được cài đặt."
+            },
+            {
+              "k": "D",
+              "x": "Rút ra quy luật từ dữ liệu để cải thiện kết quả thực hiện nhiệm vụ."
+            }
+          ],
+          "ans": "D",
+          "exp": "Khả năng học cho phép hệ thống rút ra quy luật từ dữ liệu và cải thiện hiệu quả thực hiện nhiệm vụ."
+        },
+        "level": "TH",
+        "rationale": "Phân biệt học và thực thi quy tắc"
+      }
+    },
+    "ICT12_B02": {
+      "ICT12_B02-A01": {
+        "before": "da515bb81d4cc2ce65f72e1310e1dd31c7311f3b470e409001b0a40654636416",
+        "after": {
+          "q": "Trong chuyên môn y tế, vai trò nào phù hợp với hệ thống AI hỗ trợ?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Hỗ trợ chuyên gia phân tích thông tin; kết quả cần được kiểm tra."
+            },
+            {
+              "k": "B",
+              "x": "Thay thế hoàn toàn mọi quyết định bác sĩ."
+            },
+            {
+              "k": "C",
+              "x": "Luôn chẩn đoán chính xác không cần dữ liệu."
+            },
+            {
+              "k": "D",
+              "x": "Bảo đảm hiệu quả điều trị mọi trường hợp."
+            }
+          ],
+          "ans": "A",
+          "exp": "AI có thể hỗ trợ phân tích, không bảo đảm kết quả và không tự thay thế quyết định của người có chuyên môn."
+        },
+        "level": "TH",
+        "rationale": "Đánh giá vai trò hỗ trợ và giới hạn AI"
+      },
+      "ICT12_B02-A02": {
+        "before": "4ce37c30f36451a771a41bd8d183a20297cfc205efae57325ed95c40df6abc57",
+        "after": {
+          "q": "Sự phát triển của AI mang lại lợi ích như thế nào cho lĩnh vực giáo dục?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "AI được sử dụng để phát triển phương tiện tự lái."
+            },
+            {
+              "k": "B",
+              "x": "AI giúp nông dân tối ưu hóa chăm sóc vật nuôi."
+            },
+            {
+              "k": "C",
+              "x": "AI hỗ trợ cập nhật hóa đơn tự động."
+            },
+            {
+              "k": "D",
+              "x": "AI được sử dụng để phát triển các nền tảng học trực tuyến thông minh, có khả năng theo dõi tiến trình học tập."
+            }
+          ],
+          "ans": "D",
+          "exp": "Trong giáo dục, AI tạo ra các hệ thống học tập cá nhân hóa thông minh."
+        },
+        "level": "TH",
+        "rationale": "Nhận ra ứng dụng AI hỗ trợ học tập"
+      },
+      "ICT12_B02-A03": {
+        "before": "9496e2136b1b2b9fd4b2f5aa5703ab767c199cac5543675d8828024c1f8893b0",
+        "after": {
+          "q": "ChatGPT được phát triển bởi tổ chức nào?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "OpenAI."
+            },
+            {
+              "k": "B",
+              "x": "Microsoft."
+            },
+            {
+              "k": "C",
+              "x": "Google."
+            },
+            {
+              "k": "D",
+              "x": "Apple."
+            }
+          ],
+          "ans": "A",
+          "exp": "ChatGPT là sản phẩm chatbot mô hình ngôn ngữ lớn do OpenAI phát triển."
+        },
+        "level": "NB",
+        "rationale": "Nhớ nhà phát triển sản phẩm"
+      }
+    },
+    "ICT12_B03": {
+      "ICT12_B03-A01": {
+        "before": "2cd611d4a825aff32e697d77e04d54548bf285fa67b6f0260906ec4001b5110a",
+        "after": {
+          "q": "Trong LAN Ethernet, Switch khác Hub ở cơ chế chuyển tiếp nào?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Hub đọc bảng MAC để định tuyến giữa các mạng."
+            },
+            {
+              "k": "B",
+              "x": "Switch luôn gửi mọi khung tới tất cả cổng."
+            },
+            {
+              "k": "C",
+              "x": "Switch dùng bảng MAC để chọn cổng khi biết đích, Hub lặp tín hiệu ra các cổng khác."
+            },
+            {
+              "k": "D",
+              "x": "Hub luôn mã hóa dữ liệu, Switch không truyền khung."
+            }
+          ],
+          "ans": "C",
+          "exp": "Switch chuyển khung dựa trên MAC; vẫn có trường hợp flooding như đích chưa biết hoặc broadcast. Hub lặp tín hiệu, không tra MAC."
+        },
+        "level": "TH",
+        "rationale": "So sánh cơ chế chuyển tiếp"
+      },
+      "ICT12_B03-A02": {
+        "before": "e49b5d6c2dba9a55abb0005318d2482d69b3fb30fc9939cb30e8032482597a58",
+        "after": {
+          "q": "Wi-Fi sử dụng loại sóng nào để truyền dữ liệu?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Sóng điện từ."
+            },
+            {
+              "k": "B",
+              "x": "Sóng vô tuyến điện."
+            },
+            {
+              "k": "C",
+              "x": "Sóng ánh sáng."
+            },
+            {
+              "k": "D",
+              "x": "Sóng mang."
+            }
+          ],
+          "ans": "B",
+          "exp": "Wi-Fi truyền tín hiệu không dây bằng sóng vô tuyến điện."
+        },
+        "level": "NB",
+        "rationale": "Nhớ phương tiện truyền Wi-Fi"
+      },
+      "ICT12_B03-A03": {
+        "before": "d4be350e4108e7f2bbeaa1474a4c06e4da848cb8c60d480a575ff92b3300febb",
+        "after": {
+          "q": "Khi kết nối hai máy tính cách xa nhau qua Internet, người ta sử dụng thiết bị nào để kết nối các mạng LAN với nhau?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Hub."
+            },
+            {
+              "k": "B",
+              "x": "Wireless Access Point."
+            },
+            {
+              "k": "C",
+              "x": "Switch."
+            },
+            {
+              "k": "D",
+              "x": "Router."
+            }
+          ],
+          "ans": "D",
+          "exp": "Router (Bộ định tuyến) có chức năng kết nối và điều hướng dữ liệu giữa các mạng LAN khác nhau qua Internet."
+        },
+        "level": "TH",
+        "rationale": "Chọn thiết bị đúng chức năng liên kết mạng"
+      }
+    },
+    "ICT12_B04": {
+      "ICT12_B04-A01": {
+        "before": "282744cbb0dc4c6a3b67741741bc2774849ca8e82522c9cdeec36c1d741f5a06",
+        "after": {
+          "q": "Địa chỉ IPv4 có độ dài bao nhiêu bit?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "16 bit."
+            },
+            {
+              "k": "B",
+              "x": "32 bit."
+            },
+            {
+              "k": "C",
+              "x": "64 bit."
+            },
+            {
+              "k": "D",
+              "x": "128 bit."
+            }
+          ],
+          "ans": "B",
+          "exp": "IPv4 gồm 32 bit (4 octet), trong khi IPv6 gồm 128 bit."
+        },
+        "level": "NB",
+        "rationale": "Nhớ số bit IPv4"
+      },
+      "ICT12_B04-A02": {
+        "before": "e3fc0f90c09f3f6d6a1a1145972fc9e05f5765f4caee70872aea06d033a8e28b",
+        "after": {
+          "q": "Giao thức nào đảm bảo truyền dữ liệu tin cậy, đúng thứ tự trong bộ giao thức TCP/IP?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "IP."
+            },
+            {
+              "k": "B",
+              "x": "TCP."
+            },
+            {
+              "k": "C",
+              "x": "UDP."
+            },
+            {
+              "k": "D",
+              "x": "ICMP."
+            }
+          ],
+          "ans": "B",
+          "exp": "TCP chịu trách nhiệm phân đoạn, kiểm soát lỗi và đảm bảo truyền tin cậy."
+        },
+        "level": "NB",
+        "rationale": "Nhận biết giao thức TCP"
+      }
+    },
+    "ICT12_B07": {
+      "ICT12_B07-A01": {
+        "before": "1a1faad6c1350410c9efa9fba2c6ed2961f3e10711a457dd38530e4176b90ffb",
+        "after": {
+          "q": "Trên trang HTML, thẻ `<p>` có ý nghĩa gì?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Đoạn văn bản."
+            },
+            {
+              "k": "B",
+              "x": "Tiêu đề trang web."
+            },
+            {
+              "k": "C",
+              "x": "Tiêu đề văn bản."
+            },
+            {
+              "k": "D",
+              "x": "Một câu trích dẫn ngắn."
+            }
+          ],
+          "ans": "A",
+          "exp": "Thẻ `<p>` (Paragraph) dùng định nghĩa một đoạn văn bản."
+        },
+        "level": "NB",
+        "rationale": "Nhận biết ý nghĩa p"
+      },
+      "ICT12_B07-A02": {
+        "before": "24073b0535373f36cdd35a9d2ec74bc43d766b5a4e3709a0b2ac5a8a5f8494d4",
+        "after": {
+          "q": "Thẻ nào dùng để chèn đường kẻ ngang phân cách trong HTML?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "`<br>`."
+            },
+            {
+              "k": "B",
+              "x": "`<hr>`."
+            },
+            {
+              "k": "C",
+              "x": "`<qr>`."
+            },
+            {
+              "k": "D",
+              "x": "`<dr>`."
+            }
+          ],
+          "ans": "B",
+          "exp": "Thẻ `<hr>` (Horizontal Rule) tạo đường kẻ ngang."
+        },
+        "level": "NB",
+        "rationale": "Nhận biết phần tử hr"
+      }
+    },
+    "ICT12_B10": {
+      "ICT12_B10-A01": {
+        "before": "be4a66b1b16d277ce69971c6ea8c1745486febdf93b31ace94c627bf0b8275b0",
+        "after": {
+          "q": "Đoạn mã HTML nào dùng để tạo liên kết tới trang web `https://www.google.com/`?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "`<a url=\"https://www.google.com/\">Google</a>`"
+            },
+            {
+              "k": "B",
+              "x": "`<a href=\"https://www.google.com/\">Google</a>`"
+            },
+            {
+              "k": "C",
+              "x": "`<a link=\"https://www.google.com/\">Google</a>`"
+            },
+            {
+              "k": "D",
+              "x": "`<a domain=\"https://www.google.com/\">Google</a>`"
+            }
+          ],
+          "ans": "B",
+          "exp": "Cú pháp thẻ liên kết sử dụng thuộc tính `href`."
+        },
+        "level": "VD",
+        "rationale": "Chọn cú pháp liên kết với URL đã cho"
+      },
+      "ICT12_B10-A02": {
+        "before": "312b433334ba44641edf2b9602a2ac40a4021ed857f828c82a6c47ee8c5129bc",
+        "after": {
+          "q": "Trường hợp nào sau đây là liên kết ngoài?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Liên kết từ một trang web tới một trang web khác trên Internet."
+            },
+            {
+              "k": "B",
+              "x": "Liên kết tới trang web thuộc thư mục khác dưới 2 cấp."
+            },
+            {
+              "k": "C",
+              "x": "Liên kết tới vị trí khác trong cùng trang web."
+            },
+            {
+              "k": "D",
+              "x": "Liên kết tới trang web cùng thư mục."
+            }
+          ],
+          "ans": "A",
+          "exp": "Liên kết ngoài trỏ tới một địa chỉ tên miền khác trên Internet."
+        },
+        "level": "TH",
+        "rationale": "Phân biệt liên kết nội bộ và ngoài"
+      }
+    },
+    "ICT12_B13": {
+      "ICT12_B13-A01": {
+        "before": "e6da357e6c6cabc7e439b11fe3954f5c822e247e8a15fb515f977652cc4db9bf",
+        "after": {
+          "q": "Các mẫu định dạng CSS trong (Internal CSS) được đặt trong cặp thẻ nào của tệp HTML?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "`<title></title>`"
+            },
+            {
+              "k": "B",
+              "x": "`<style></style>`"
+            },
+            {
+              "k": "C",
+              "x": "`<body></body>`"
+            },
+            {
+              "k": "D",
+              "x": "`<meta></meta>`"
+            }
+          ],
+          "ans": "B",
+          "exp": "Internal CSS đặt trong thẻ `<style>` ở phần `<head>`."
+        },
+        "level": "NB",
+        "rationale": "Nhớ phần tử style"
+      },
+      "ICT12_B13-A02": {
+        "before": "f4a35cb02523efaa642fd7500881fba18472fea3f698bd8be391d24c7759d397",
+        "after": {
+          "q": "Khối khai báo (Declaration block) của quy tắc CSS có dạng cú pháp như thế nào?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "`{thuộc tính=giá trị;}`"
+            },
+            {
+              "k": "B",
+              "x": "`{thuộc tính: giá trị,}`"
+            },
+            {
+              "k": "C",
+              "x": "`{thuộc tính: giá trị;}`"
+            },
+            {
+              "k": "D",
+              "x": "`{thuộc tính-giá trị,}`"
+            }
+          ],
+          "ans": "C",
+          "exp": "Cú pháp đúng là `{ thuộc-tính: giá-trị; }`."
+        },
+        "level": "NB",
+        "rationale": "Nhận biết cú pháp khối khai báo"
+      }
+    },
+    "ICT12_B17": {
+      "ICT12_B17-A01": {
+        "before": "e6ca505158ffcc2d990880da79e867e221de68c6fc05d0630ea79e65e8d3c573",
+        "after": {
+          "q": "Trong CSS, các lớp giả (Pseudo-class) được viết sau dấu nào?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Dấu `:`."
+            },
+            {
+              "k": "B",
+              "x": "Dấu `#`."
+            },
+            {
+              "k": "C",
+              "x": "Dấu `.`."
+            },
+            {
+              "k": "D",
+              "x": "Dấu `::`."
+            }
+          ],
+          "ans": "A",
+          "exp": "Lớp giả dùng 1 dấu hai chấm (VD: `:hover`), phần tử giả dùng 2 dấu hai chấm `::`."
+        },
+        "level": "NB",
+        "rationale": "Nhận biết cú pháp lớp giả"
+      },
+      "ICT12_B17-A02": {
+        "before": "200d620c3eccf8c98dd2b7b868687a097f6b5da8629f2319b87c4caa88101168",
+        "after": {
+          "q": "Bộ chọn `#title:hover` có bộ ba specificity (ID, class/thuộc tính/lớp giả, tên thẻ/phần tử giả) nào?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "(0,0,1)"
+            },
+            {
+              "k": "B",
+              "x": "(0,1,0)"
+            },
+            {
+              "k": "C",
+              "x": "(1,0,0)"
+            },
+            {
+              "k": "D",
+              "x": "(1,1,0)"
+            }
+          ],
+          "ans": "D",
+          "exp": "Có một ID và một lớp giả, không có tên thẻ. Specificity so sánh theo bộ ba, không cộng điểm thập phân tuyệt đối."
+        },
+        "level": "VD",
+        "rationale": "Tính bộ ba specificity của selector cụ thể"
+      }
+    },
+    "ICT12_B24": {
+      "ICT12_B24-A01": {
+        "before": "6b831adfd7ff357b8298e9ed22a87905d0acc7b2e8984221a36261483168bad2",
+        "after": {
+          "q": "Google Sites tự động lưu trữ dự án trang web đang tạo vào đâu?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Google Docs."
+            },
+            {
+              "k": "B",
+              "x": "Google Drive."
+            },
+            {
+              "k": "C",
+              "x": "Google Photos."
+            },
+            {
+              "k": "D",
+              "x": "Google Sheets."
+            }
+          ],
+          "ans": "B",
+          "exp": "Tệp thiết kế Google Sites được lưu trực tiếp trên tài khoản Google Drive."
+        },
+        "level": "NB",
+        "rationale": "Nhận biết vị trí lưu theo bài học, cần kiểm tra phiên bản dịch vụ"
+      }
+    },
+    "ICT12_B27": {
+      "ICT12_B27-A02": {
+        "before": "cc584f0c747261cc19df81b8084808ae544682ff80d82a3f7dc826ff72f52560",
+        "after": {
+          "q": "Để nhúng biểu mẫu khảo sát ý kiến người dùng vào Google Sites, em chọn mục nào trong bảng chọn Chèn (Insert)?",
+          "opts": [
+            {
+              "k": "A",
+              "x": "Bản đồ."
+            },
+            {
+              "k": "B",
+              "x": "Trang tính."
+            },
+            {
+              "k": "C",
+              "x": "Biểu mẫu (Forms)."
+            },
+            {
+              "k": "D",
+              "x": "Tài liệu."
+            }
+          ],
+          "ans": "C",
+          "exp": "Sử dụng lệnh `Biểu mẫu` để nhúng Google Forms vào trang web."
+        },
+        "level": "NB",
+        "rationale": "Nhận biết mục thao tác theo bài học, cần kiểm tra phiên bản giao diện"
+      }
+    }
+  }
+}

@@ -17,6 +17,9 @@ for lesson_id in ids:
     if os.path.exists(os.path.join(ROOT, question_path)): data.append(read(question_path))
 
 html = read('course.html')
+# The portable one-file build does not register a service worker or link to additional local pages.
+html = html.replace('<link rel="manifest" href="manifest.webmanifest">', '').replace('<script src="assets/js/offline.js" defer></script>', '')
+html = re.sub(r'<div class="wrap row" id="pks-course-tools"[^>]*>.*?</div>', '', html)
 nl = chr(10)
 escape_script = '<' + chr(92) + '/script'
 for css in ('assets/css/style.css', 'assets/css/panels.css'):

@@ -13,15 +13,15 @@
      + Một số lớp giả thông dụng: `:hover` (khi di chuột qua), `:active` (khi nhấp chuột), `:focus` (khi ô nhập được chọn), `:link` (liên kết chưa truy cập), `:visited` (liên kết đã truy cập), `:first-child` (phần tử con đầu tiên), `:last-child` (phần tử con cuối cùng).
    - *Pseudo-element (Phần tử giả):* Chỉ một thành phần ảo bên trong phần tử. Cú pháp chuẩn CSS3 dùng **hai dấu hai chấm `::`**.
      + Một số phần tử giả: `::before` (chèn nội dung ảo vào trước), `::after` (chèn nội dung ảo vào sau), `::first-letter` (ký tự đầu tiên), `::first-line` (dòng đầu tiên).
-2. **Các mức độ ưu tiên khi áp dụng CSS (Thứ tự giảm dần):**
-   1. Từ khóa `!important` (Ưu tiên cao nhất tuyệt đối).
-   2. Inline CSS (Viết trực tiếp trong thuộc tính `style="..."` của thẻ HTML).
-   3. Media Query (`@media` phụ thuộc kích thước màn hình thiết bị).
-   4. **Trọng số bộ chọn (Specificity Weight):** Mẫu nào có tổng điểm trọng số lớn hơn sẽ được ưu tiên.
-   5. **Nguyên tắc thứ tự viết sau (Rule Order):** Nếu cùng trọng số, mẫu định dạng viết sau cùng trong mã nguồn sẽ đè lên mẫu viết trước.
-   6. Tính kế thừa từ phần tử cha (Inheritance).
-   7. Mặc định của trình duyệt (Thấp nhất).
-3. **Cách tính điểm Trọng số Bộ chọn (Specificity Calculation):**
+2. **Các mức độ ưu tiên khi áp dụng CSS (xét điều kiện khớp trước; các mục sau không phải mọi bậc ưu tiên độc lập):**
+   1. Từ khóa `!important` đánh dấu khai báo quan trọng. Nguồn và cascade layer, animation/transition có quy tắc riêng; không tuyệt đối cao nhất.
+   2. Inline CSS (Viết trực tiếp trong thuộc tính `style="..."` của thẻ HTML) thường ưu tiên hơn quy tắc tác giả thông thường khác.
+   3. Media Query (`@media`): điều kiện quyết định quy tắc có được xét hay không; quy tắc khớp dùng cascade như bình thường, không tự tăng specificity.
+   4. **Trọng số bộ chọn (Specificity Weight):** Chỉ so sánh specificity giữa các khai báo cạnh tranh còn lại sau khi xét nguồn, độ quan trọng và tầng cascade.
+   5. **Nguyên tắc thứ tự viết sau (Rule Order):** Nếu các tiêu chí cascade trước đó (kể cả specificity và độ gần scope nếu có) bằng nhau, khai báo xuất hiện sau thắng.
+   6. Tính kế thừa từ phần tử cha (Inheritance) áp dụng khi không có giá trị được chọn và thuộc tính có tính kế thừa, hoặc được yêu cầu kế thừa.
+   7. Giá trị ban đầu và định dạng mặc định trình duyệt là các khái niệm khác; không phải một bậc điểm specificity.
+3. **Cách tính điểm Trọng số Bộ chọn (Specificity Calculation): so sánh bộ ba (ID, lớp/thuộc tính/lớp giả, tên thẻ/phần tử giả) từ trái sang phải. Cách 100–10–1 chỉ là minh họa khi số lượng mỗi cột nhỏ, không cộng điểm thập phân trong mọi trường hợp.**
    - Mỗi bộ chọn ID (`#id`): **100 điểm**.
    - Mỗi bộ chọn Class (`.class`), Pseudo-class (`:hover`), Bộ chọn thuộc tính (`[type="text"]`): **10 điểm**.
    - Mỗi bộ chọn Tên thẻ/Element (`p`, `h1`), Pseudo-element (`::before`): **1 điểm**.
@@ -31,10 +31,13 @@
 
 ## III. GIẢI THÍCH KHÁI NIỆM CHI TIẾT
 - **Ví dụ tính Trọng số (Specificity):**
-  - Bộ chọn `p` $ightarrow 1$ Element = **1 điểm**.
-  - Bộ chọn `p.noibat` $ightarrow 1$ Element + 1 Class = $1 + 10 = \mathbf{11	ext{ điểm}}$.
-  - Bộ chọn `#main_menu li.active a:hover` $ightarrow 1$ ID + 1 Class + 1 Pseudo-class + 2 Elements = $100 + 10 + 10 + 1 + 1 = \mathbf{122	ext{ điểm}}$.
-  - Mẫu nào có tổng điểm lớn hơn sẽ chiến thắng và được áp dụng định dạng.
+  - Bộ chọn `p` $
+ightarrow 1$ Element = **1 điểm**.
+  - Bộ chọn `p.noibat` $
+ightarrow 1$ Element + 1 Class = $1 + 10 = \mathbf{11	ext{ điểm}}$.
+  - Bộ chọn `#main_menu li.active a:hover` $
+ightarrow 1$ ID + 1 Class + 1 Pseudo-class + 2 Elements = $100 + 10 + 10 + 1 + 1 = \mathbf{122	ext{ điểm}}$.
+  - Trong các khai báo cùng nguồn, độ quan trọng và tầng, so sánh bộ ba specificity theo từng cột từ trái sang phải; không dùng tổng điểm thập phân để vượt cột.
 
 ---
 
@@ -89,5 +92,6 @@ p.text { color: blue; }
 
 ## VII. NỘI DUNG CỐT LÕI CẦN GHI NHỚ
 1. Pseudo-class dùng `:` (trạng thái động); Pseudo-element dùng `::` (thành phần ảo).
-2. Trọng số điểm: ID = 100, Class/Pseudo-class = 10, Element = 1.
-3. Khi trọng số bằng nhau, quy tắc viết sau trong tệp CSS sẽ đè lên quy tắc viết trước.
+2. Minh họa trọng số điểm: ID = 100, Class/Pseudo-class = 10, Element = 1; thực tế dùng bộ ba và so sánh từ trái sang phải.
+3. Khi các tiêu chí cascade trước đó bằng nhau (gồm specificity), quy tắc xuất hiện sau được chọn.
+

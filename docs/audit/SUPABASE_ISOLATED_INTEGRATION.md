@@ -1,0 +1,9 @@
+# Kiểm thử Supabase cô lập — G4 mở rộng
+
+Mục tiêu: kiểm tra thật JWT/Auth, PostgREST, migration, và handler cấp tài khoản qua API nội bộ, không phụ thuộc dữ liệu học sinh/giáo viên thực tế. Workflow `Supabase isolated integration` sử dụng Supabase CLI v2 stable và Docker trên GitHub-hosted runner, thư mục tạm thời chỉ sao chép migration. Không liên kết dự án, không dùng secret repo, không gọi hosted Supabase. Chỉ test URL HTTP loopback cổng 54321; từ chối mọi URL khác. Không công khai local service; Docker network bind 127.0.0.1. Sau test (kể cả lỗi), dừng dịch vụ, xóa thư mục tạm và không upload secret/log.
+
+Bảy kịch bản: (1) 5 tài khoản Auth giả, không thể tự nâng role từ user metadata; (2) JWT thực, anon/claim lỗi và đọc chéo lớp; (3) tạo bài kiểm tra RLS và FK đúng định hướng; (4) xác nhận hoàn thành, chống giả user/time/nộp trùng; (5) hủy, giữ lịch sử, ngăn nộp mới; (6) refresh token và handler reset mật khẩu gọi Auth/REST thật (handler Node, không phải Edge runtime); (7) thu hồi quyền giáo viên dù JWT cũ còn hợp lệ. Không lưu log token, mật khẩu hoặc key. Script không nhận URL tùy ý và không truy cập project production.
+
+Kiểm thử Supabase CLI được hướng dẫn tại [Local Development](https://supabase.com/docs/guides/local-development), [CI testing](https://supabase.com/docs/guides/deployment/ci/testing), [CLI v3 migration / pin v2.stable](https://supabase.com/docs/guides/local-development/cli/migrating-to-v3). Không dùng `supabase link`, `db push`, `--linked`, `--db-url` hoặc remote reset. Nếu CLI setup hoặc Docker bị chặn, workflow phải thất bại rõ ràng, không ghi PASS thay.
+
+Phạm vi còn thiếu kể cả khi workflow xanh: chưa kiểm tra hosted staging, Edge gateway/runtime, OAuth/SSO thật, rate-limit, phiên đa thiết bị/offline, kiểm tra tải và thí điểm với GV/HS. Chưa phải đánh giá bảo mật độc lập. Chấm điểm vẫn tự báo cáo, không phải điểm chính thức. Chỉ công nhận kết quả khi CI của đúng commit hoàn thành xanh.

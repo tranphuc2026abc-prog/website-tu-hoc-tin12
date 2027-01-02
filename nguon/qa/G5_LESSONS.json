@@ -1,0 +1,1077 @@
+{
+  "schema": 1,
+  "review_status": "needs-teacher-review",
+  "lessons": {
+    "ICT10_B07": {
+      "sections": {
+        "obj": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Nhận diện thiết bị số và chức năng trong học tập."
+              },
+              {
+                "x": "Thực hiện thao tác cảm ứng, quản lý tệp, sao lưu; đánh giá quyền truy cập và bảo vệ dữ liệu cá nhân."
+              }
+            ]
+          }
+        ],
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Thiết bị số thông dụng:** máy tính, điện thoại thông minh, máy tính bảng, đồng hồ thông minh và máy in. Chọn thiết bị dựa trên nhiệm vụ: nhập văn bản, chụp ảnh, liên lạc, lưu trữ hoặc trình chiếu."
+              },
+              {
+                "x": "**Hệ điều hành di động:** Android và iOS/iPadOS quản lý thiết bị, ứng dụng, thông báo, tệp và quyền truy cập. Giao diện và tên nút thay đổi theo phiên bản. Màn hình chính chứa biểu tượng; danh sách ứng dụng gần đây giúp chuyển qua lại giữa các ứng dụng."
+              },
+              {
+                "x": "**Thao tác cảm ứng:** chạm để chọn, chạm giữ để mở lựa chọn, vuốt để di chuyển, kéo thả để đổi vị trí. Phóng to/thu nhỏ bằng hai ngón tùy ứng dụng."
+              },
+              {
+                "x": "**Tệp và đồng bộ:** ảnh, tài liệu có tên, định dạng, kích thước; thư mục tổ chức dữ liệu. Lưu bản sao lên dịch vụ đám mây hỗ trợ truy cập từ nơi khác nhưng đồng bộ không luôn thay thế sao lưu."
+              },
+              {
+                "x": "**An toàn:** dùng PIN/mật khẩu đủ dài, khóa màn hình, cập nhật và kiểm tra quyền ứng dụng; ưu tiên kho chính thức, không cấp quyền không cần thiết."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**PDA / trợ thủ số cá nhân:** Thiết bị số cầm tay hỗ trợ quản lý thông tin và công việc cá nhân; điện thoại, máy tính bảng hiện nay tích hợp nhiều chức năng tương tự."
+              },
+              {
+                "x": "**Hệ điều hành:** Phần mềm quản lý tài nguyên, giao diện và ứng dụng của thiết bị."
+              },
+              {
+                "x": "**Quyền ứng dụng:** Quyền truy cập tài nguyên như camera, vị trí, micro hoặc tệp."
+              },
+              {
+                "x": "**Thư mục:** Cấu trúc tổ chức tệp và thư mục con."
+              },
+              {
+                "x": "**Đồng bộ:** Giữ các bản dữ liệu nhất quán giữa thiết bị/dịch vụ; thay đổi hoặc xóa có thể lan sang bản khác."
+              },
+              {
+                "x": "**Sao lưu:** Tạo bản sao để có thể khôi phục khi bản gốc bị mất hoặc hỏng."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Ví dụ: Linh chụp một trang ghi chép do mình viết, đổi tên tệp thành Tin10_B07.jpg, xem dung lượng và tải vào thư mục học tập riêng. Máy tính ở nhà mở được ảnh nếu tài khoản có quyền."
+              },
+              {
+                "x": "Bài tập: một ứng dụng đèn pin muốn truy cập danh bạ. Theo em quyền đó có cần không? Đáp án gợi ý: không cấp nếu không có lý do cần thiết."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "1. Dùng thiết bị được phép; mở phần cài đặt và xác định hệ điều hành."
+              },
+              {
+                "x": "2. Chụp ảnh một vật do em chọn, không có người, số điện thoại hay giấy tờ riêng tư."
+              },
+              {
+                "x": "3. Tìm tệp bằng quản lý tệp hoặc thư viện, xem tên, loại, kích thước; tạo thư mục và sao chép ảnh."
+              },
+              {
+                "x": "4. Nếu có tài khoản được phép, tải bản sao rồi kiểm tra mở lại; giữ quyền truy cập hạn chế. Nếu không có Internet, mô phỏng bằng thư mục thứ hai."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Nhầm nút màn hình chính với ứng dụng gần đây: thử thao tác trên thiết bị của mình."
+              },
+              {
+                "x": "Nhầm thư mục với ứng dụng quản lý tệp: thư mục là nơi tổ chức dữ liệu; ứng dụng là công cụ thao tác."
+              },
+              {
+                "x": "Tin tuyệt đối cả ứng dụng từ kho chính thức: vẫn đọc quyền, nhà phát triển và đánh giá."
+              },
+              {
+                "x": "Đồng bộ không bảo đảm khôi phục mọi trường hợp; kiểm tra bản sao trước khi xóa."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Chọn thiết bị phù hợp nhiệm vụ; giữ dữ liệu học tập có tổ chức."
+              },
+              {
+                "x": "Tự kiểm tra: nêu khác biệt giữa đồng bộ và sao lưu; giải thích quyền camera của ứng dụng máy ảnh và ứng dụng máy tính bỏ túi."
+              }
+            ]
+          }
+        ]
+      },
+      "terms": [
+        {
+          "t": "PDA / trợ thủ số cá nhân",
+          "d": "Thiết bị số cầm tay hỗ trợ quản lý thông tin và công việc cá nhân; điện thoại, máy tính bảng hiện nay tích hợp nhiều chức năng tương tự."
+        },
+        {
+          "t": "Hệ điều hành",
+          "d": "Phần mềm quản lý tài nguyên, giao diện và ứng dụng của thiết bị."
+        },
+        {
+          "t": "Quyền ứng dụng",
+          "d": "Quyền truy cập tài nguyên như camera, vị trí, micro hoặc tệp."
+        },
+        {
+          "t": "Thư mục",
+          "d": "Cấu trúc tổ chức tệp và thư mục con."
+        },
+        {
+          "t": "Đồng bộ",
+          "d": "Giữ các bản dữ liệu nhất quán giữa thiết bị/dịch vụ; thay đổi hoặc xóa có thể lan sang bản khác."
+        },
+        {
+          "t": "Sao lưu",
+          "d": "Tạo bản sao để có thể khôi phục khi bản gốc bị mất hoặc hỏng."
+        }
+      ],
+      "expected_sections_sha256": "f3cdefae29d5673d9a6a6571db3a2830b05c914194ee8b14e9b115f1d194b1cf"
+    },
+    "ICT10_B08": {
+      "sections": {
+        "obj": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Phân biệt LAN, WAN, Internet; giải thích vai trò switch, router và điểm truy cập."
+              },
+              {
+                "x": "Phân biệt SaaS, PaaS, IaaS theo phần tài nguyên người dùng quản lý; mô tả ví dụ IoT."
+              }
+            ]
+          }
+        ],
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**LAN** kết nối thiết bị trong khu vực cục bộ, chẳng hạn phòng máy hoặc trường học. Switch chuyển tiếp khung trong mạng; điểm truy cập Wi-Fi kết nối thiết bị không dây vào mạng. Router định tuyến giữa các mạng."
+              },
+              {
+                "x": "**WAN và Internet:** WAN kết nối trên phạm vi rộng. Internet là mạng của nhiều mạng độc lập dùng giao thức chung. Một WAN riêng không nhất thiết thuộc Internet. LAN vẫn có thể chia sẻ máy in và tệp khi mất đường Internet."
+              },
+              {
+                "x": "**Điện toán đám mây:** tài nguyên tính toán, lưu trữ hoặc ứng dụng được cung cấp qua mạng theo nhu cầu, có khả năng mở rộng. Không phải mọi website đều là dịch vụ đám mây chỉ vì truy cập trực tuyến."
+              },
+              {
+                "x": "**SaaS:** dùng ứng dụng hoàn chỉnh (email web, bộ soạn thảo online, ứng dụng quản lý tệp như Drive). **PaaS:** triển khai mã ứng dụng trên nền tảng được cung cấp. **IaaS:** thuê máy ảo, mạng, khối lưu trữ và tự quản lý hệ điều hành/phần mềm. Phân loại theo phạm vi trách nhiệm, không chỉ chữ “lưu trữ”."
+              },
+              {
+                "x": "**IoT:** cảm biến/thiết bị thu thập và trao đổi thông tin, có thể qua mạng nội bộ và gateway. Một phần xử lý có thể diễn ra tại chỗ; cân nhắc dữ liệu, bảo mật và kết nối."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**LAN:** Mạng cục bộ, ví dụ các máy trong phòng học được nối vào mạng trường."
+              },
+              {
+                "x": "**WAN:** Mạng diện rộng dùng để kết nối các địa điểm cách xa nhau."
+              },
+              {
+                "x": "**Router:** Thiết bị chuyển tiếp gói tin giữa các mạng theo địa chỉ đích."
+              },
+              {
+                "x": "**SaaS:** Dùng ứng dụng của nhà cung cấp; không quản lý hệ điều hành máy chủ."
+              },
+              {
+                "x": "**PaaS:** Dùng nền tảng để triển khai ứng dụng của mình, không tự quản toàn bộ hạ tầng."
+              },
+              {
+                "x": "**IaaS:** Dùng tài nguyên xử lý, lưu trữ, mạng; khách hàng quản lý hệ điều hành và ứng dụng đã triển khai."
+              },
+              {
+                "x": "**IoT:** Mạng thiết bị vật lý có cảm biến hoặc cơ cấu chấp hành, thu thập và trao đổi dữ liệu."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Ví dụ phòng máy: 20 máy nối switch, router nối ra Internet. Mất Internet: vẫn có thể trao đổi trong LAN nếu dịch vụ nội bộ hoạt động."
+              },
+              {
+                "x": "Ví dụ đám mây: học sinh dùng Drive để chia sẻ tệp là dùng ứng dụng SaaS; nhóm lập trình đưa mã lên nền tảng triển khai là PaaS; quản trị viên thuê máy ảo để cài hệ điều hành/phần mềm là IaaS."
+              },
+              {
+                "x": "IoT: cảm biến độ ẩm gửi số đo về bộ điều khiển; hệ thống tưới theo ngưỡng, người quản lý xem lịch sử. Nếu mất đường truyền, cần phương án xử lý cục bộ."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Vẽ sơ đồ máy học sinh → switch/điểm truy cập → router → mạng ngoài; ghi vai trò từng thiết bị."
+              },
+              {
+                "x": "Phân loại ba tình huống dùng ứng dụng, triển khai mã, thuê máy ảo; nêu phần nào do khách hàng quản lý."
+              },
+              {
+                "x": "Thiết kế sơ đồ IoT giả lập: cảm biến → bộ xử lý → hành động → dữ liệu theo dõi. Nêu một rủi ro quyền riêng tư."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Không đồng nhất Wi-Fi với Internet: Wi-Fi có thể chỉ nối LAN."
+              },
+              {
+                "x": "Không phân loại mọi kho lưu trữ là IaaS: xem người dùng trực tiếp quản lý ứng dụng hay hạ tầng."
+              },
+              {
+                "x": "Không khẳng định mọi IoT kết nối trực tiếp Internet: có thể qua gateway hoặc xử lý cục bộ."
+              },
+              {
+                "x": "Đám mây có thể tiết kiệm chi phí nhưng cần xem nhu cầu, hợp đồng và kết nối."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: tại sao phòng máy vẫn có thể in nội bộ khi đường Internet bị ngắt?"
+              },
+              {
+                "x": "Phân biệt ba mô hình đám mây bằng ví dụ quản lý ứng dụng. Nguồn đối chiếu: NIST SP 800-145, https://csrc.nist.gov/pubs/sp/800/145/final."
+              }
+            ]
+          }
+        ]
+      },
+      "terms": [
+        {
+          "t": "LAN",
+          "d": "Mạng cục bộ, ví dụ các máy trong phòng học được nối vào mạng trường."
+        },
+        {
+          "t": "WAN",
+          "d": "Mạng diện rộng dùng để kết nối các địa điểm cách xa nhau."
+        },
+        {
+          "t": "Router",
+          "d": "Thiết bị chuyển tiếp gói tin giữa các mạng theo địa chỉ đích."
+        },
+        {
+          "t": "SaaS",
+          "d": "Dùng ứng dụng của nhà cung cấp; không quản lý hệ điều hành máy chủ."
+        },
+        {
+          "t": "PaaS",
+          "d": "Dùng nền tảng để triển khai ứng dụng của mình, không tự quản toàn bộ hạ tầng."
+        },
+        {
+          "t": "IaaS",
+          "d": "Dùng tài nguyên xử lý, lưu trữ, mạng; khách hàng quản lý hệ điều hành và ứng dụng đã triển khai."
+        },
+        {
+          "t": "IoT",
+          "d": "Mạng thiết bị vật lý có cảm biến hoặc cơ cấu chấp hành, thu thập và trao đổi dữ liệu."
+        }
+      ],
+      "expected_sections_sha256": "a0313ccb18e96d33238e030566d45ace85e8bf6de657ad006755545a7b910641"
+    },
+    "ICT10_B09": {
+      "sections": {
+        "obj": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Nhận diện lừa đảo, tin sai, bắt nạt, lộ dữ liệu và mã độc."
+              },
+              {
+                "x": "Phân biệt virus, worm, Trojan; thực hành thói quen bảo vệ tài khoản và báo cáo sự cố."
+              }
+            ]
+          }
+        ],
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Nguy cơ trên mạng:** tin giả, lừa đảo giả mạo, lộ thông tin cá nhân, bắt nạt trực tuyến, sử dụng mạng quá mức. Xác minh độc lập trước khi chia sẻ hoặc thực hiện yêu cầu nhạy cảm."
+              },
+              {
+                "x": "**Mã độc:** virus gắn vào tệp/chương trình chủ, worm có khả năng tự nhân bản và lan truyền, Trojan ngụy trang thành nội dung hay chương trình hữu ích. Một mã độc có thể kết hợp nhiều hành vi."
+              },
+              {
+                "x": "**Phòng vệ nhiều lớp:** dùng phần mềm còn được hỗ trợ và cập nhật, tải từ nguồn tin cậy, sao lưu, quyền tối thiểu, phần mềm bảo vệ. Mật khẩu đủ dài và riêng cho từng tài khoản, ưu tiên xác thực đa yếu tố (MFA)."
+              },
+              {
+                "x": "**Lừa đảo:** HTTPS bảo vệ kết nối nhưng không chứng minh trang web đáng tin. Không cung cấp mã xác thực, không nhấp liên kết trong tin đáng ngờ; dùng kênh xác minh chính thức đã biết."
+              },
+              {
+                "x": "**Bắt nạt:** không trả đũa, lưu bằng chứng an toàn, chặn/báo cáo và trao đổi với thầy cô, người lớn đáng tin."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Phishing:** Lừa người dùng cung cấp thông tin, mở tệp hoặc thực hiện thao tác thông qua giả mạo."
+              },
+              {
+                "x": "**Malware:** Phần mềm hoặc mã được thiết kế để gây hại hay thực hiện hành vi trái phép."
+              },
+              {
+                "x": "**Virus:** Mã tự sao chép bằng cách lây vào tệp/chương trình chủ."
+              },
+              {
+                "x": "**Worm:** Mã có khả năng tự nhân bản, phát tán qua mạng hoặc hệ thống."
+              },
+              {
+                "x": "**Trojan:** Mã độc ngụy trang thành phần mềm/nội dung hữu ích; đặc trưng không phải tự nhân bản."
+              },
+              {
+                "x": "**MFA:** Xác thực bằng nhiều yếu tố độc lập, tăng bảo vệ tài khoản."
+              },
+              {
+                "x": "**HTTPS:** Giao thức HTTP qua kết nối mã hóa; vẫn cần xác minh đúng chủ thể trang web."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tình huống: bạn thân nhắn mượn tiền qua tài khoản mới. Không chuyển tiền ngay; gọi số liên lạc đã biết để xác minh."
+              },
+              {
+                "x": "Tình huống: email báo tài khoản bị khóa, yêu cầu nhập OTP. Không nhấp link; mở ứng dụng hoặc trang chính thức bằng đường dẫn độc lập; báo cáo email."
+              },
+              {
+                "x": "Thực hành an toàn: dùng một ảnh chụp email giả lập do giáo viên đưa, đánh dấu dấu hiệu bất thường. Không tải, chạy mã độc hay gửi tin thử cho người khác."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "1. Kiểm tra người gửi, nội dung thúc ép và địa chỉ đích mà không mở liên kết đáng ngờ."
+              },
+              {
+                "x": "2. Xác minh bằng kênh chính thức; báo cáo cho người quản trị hoặc giáo viên."
+              },
+              {
+                "x": "3. Trên máy được phép, mở ứng dụng bảo vệ hệ thống và kiểm tra cập nhật; chọn chế độ quét có sẵn. Giao diện tùy phiên bản."
+              },
+              {
+                "x": "4. Nếu nghi nhiễm, ngừng thao tác nhạy cảm và liên hệ người quản trị. Không tự xóa tệp hệ thống."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Chỉ nhìn HTTPS để tin trang: kiểm tra tên miền, nguồn và mục đích."
+              },
+              {
+                "x": "Dùng lại mật khẩu: mỗi tài khoản dùng mật khẩu riêng, mạnh; bật MFA khi hỗ trợ."
+              },
+              {
+                "x": "Cài phần mềm bảo vệ rồi bỏ cập nhật: bảo vệ nhiều lớp mới giảm rủi ro."
+              },
+              {
+                "x": "Cho rằng một phần mềm diệt được tất cả mã độc: không có công cụ bảo đảm tuyệt đối."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Dừng – kiểm tra – xác minh – báo cáo khi gặp tin đáng ngờ."
+              },
+              {
+                "x": "Tự kiểm tra: nêu khác nhau giữa virus/worm/Trojan và một biện pháp an toàn cho mỗi tình huống."
+              }
+            ]
+          }
+        ]
+      },
+      "terms": [
+        {
+          "t": "Phishing",
+          "d": "Lừa người dùng cung cấp thông tin, mở tệp hoặc thực hiện thao tác thông qua giả mạo."
+        },
+        {
+          "t": "Malware",
+          "d": "Phần mềm hoặc mã được thiết kế để gây hại hay thực hiện hành vi trái phép."
+        },
+        {
+          "t": "Virus",
+          "d": "Mã tự sao chép bằng cách lây vào tệp/chương trình chủ."
+        },
+        {
+          "t": "Worm",
+          "d": "Mã có khả năng tự nhân bản, phát tán qua mạng hoặc hệ thống."
+        },
+        {
+          "t": "Trojan",
+          "d": "Mã độc ngụy trang thành phần mềm/nội dung hữu ích; đặc trưng không phải tự nhân bản."
+        },
+        {
+          "t": "MFA",
+          "d": "Xác thực bằng nhiều yếu tố độc lập, tăng bảo vệ tài khoản."
+        },
+        {
+          "t": "HTTPS",
+          "d": "Giao thức HTTP qua kết nối mã hóa; vẫn cần xác minh đúng chủ thể trang web."
+        }
+      ],
+      "expected_sections_sha256": "69d16dd458e95daf42ab1adcf1ea5baa2318948fd4209c1c70b863e7278e85bb"
+    },
+    "ICT10_B10": {
+      "sections": {
+        "obj": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tìm kiếm và đánh giá tài nguyên số; dùng công cụ dịch/tra cứu có kiểm chứng."
+              },
+              {
+                "x": "Tổ chức, chia sẻ tài liệu theo quyền tối thiểu và tôn trọng bản quyền."
+              }
+            ]
+          }
+        ],
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Tìm kiếm:** bắt đầu bằng câu hỏi rõ, chọn từ khóa, thêm phạm vi, loại tệp hoặc cụm từ chính xác khi công cụ hỗ trợ. Kết quả xếp hạng không phải chứng nhận đúng."
+              },
+              {
+                "x": "**Đánh giá nguồn:** xác định tác giả/tổ chức, ngày, mục đích, chứng cứ, kiểm tra chéo với nguồn độc lập và nguồn chính thức. Đối với kiến thức thay đổi, xem thời điểm cập nhật."
+              },
+              {
+                "x": "**Dịch và học trực tuyến:** công cụ dịch hỗ trợ hiểu ý, không bảo đảm chính xác thuật ngữ hoặc sắc thái. So sánh câu gốc, tra lại từ khóa chuyên môn và chỉnh sửa; không đưa dữ liệu nhạy cảm vào dịch vụ bên ngoài."
+              },
+              {
+                "x": "**Lưu trữ và chia sẻ:** tên tệp rõ ràng, phân thư mục, quản lý phiên bản; chọn quyền xem, nhận xét hoặc chỉnh sửa. Kiểm tra người được truy cập, thu hồi quyền không còn cần thiết."
+              },
+              {
+                "x": "**Tài nguyên mở:** đọc giấy phép, ghi nguồn và chỉ sử dụng theo điều kiện. Miễn phí truy cập không đồng nghĩa miễn mọi hạn chế."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Từ khóa:** Cụm từ thể hiện chủ đề và yêu cầu tìm kiếm."
+              },
+              {
+                "x": "**site::** Toán tử thu hẹp kết quả theo website/tên miền khi công cụ hỗ trợ."
+              },
+              {
+                "x": "**filetype::** Toán tử thu hẹp kết quả theo định dạng tệp khi công cụ hỗ trợ."
+              },
+              {
+                "x": "**Kiểm chứng chéo:** So sánh nội dung với nguồn đáng tin độc lập và bằng chứng gốc."
+              },
+              {
+                "x": "**Quyền chia sẻ:** Phạm vi ai có thể xem, nhận xét, chỉnh sửa hoặc quản lý tài liệu."
+              },
+              {
+                "x": "**Học liệu mở:** Tài nguyên học tập có điều kiện cấp phép cho phép sử dụng, thường kèm yêu cầu cụ thể."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Ví dụ: thay vì tìm “Tin học”, thử `mạng máy tính LAN WAN filetype:pdf`, đối chiếu nguồn phát hành, ngày và nội dung trước khi lưu."
+              },
+              {
+                "x": "Ví dụ: tài liệu bài thuyết trình của nhóm chỉ cấp quyền chỉnh sửa cho thành viên; giáo viên nhận quyền xem hoặc nhận xét nếu phù hợp."
+              },
+              {
+                "x": "Bài tập: hai bài viết mâu thuẫn về một khái niệm. Ghi tên tác giả, ngày, chứng cứ; chọn nguồn có cơ sở rõ hơn và giải thích."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "1. Chọn một câu hỏi học tập; ghi từ khóa ban đầu và từ khóa đã thu hẹp."
+              },
+              {
+                "x": "2. Chọn hai kết quả, lập bảng tác giả – ngày – bằng chứng – mức phù hợp."
+              },
+              {
+                "x": "3. Tóm tắt bằng lời của mình, ghi nguồn/giấy phép; không sao chép nguyên văn dài."
+              },
+              {
+                "x": "4. Tạo thư mục, đặt tên tệp, thiết lập quyền phù hợp; thử mở bằng chế độ người xem hoặc nhờ giáo viên kiểm tra. Có thể mô phỏng bằng tệp cục bộ."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tin kết quả đầu tiên: đối chiếu tối thiểu hai nguồn."
+              },
+              {
+                "x": "Nhầm dịch máy với bản dịch chuẩn: kiểm tra thuật ngữ và ngữ cảnh."
+              },
+              {
+                "x": "Chia sẻ tài liệu bằng liên kết công khai mặc định: chỉ cấp quyền cần thiết."
+              },
+              {
+                "x": "Hạn mức lưu trữ và giao diện có thể thay đổi; kiểm tra tài khoản và tài liệu nhà cung cấp."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tìm đúng – kiểm chứng – ghi nguồn – chia sẻ đúng quyền."
+              },
+              {
+                "x": "Tự kiểm tra: nêu tác dụng của site: và filetype:, và vì sao không cấp quyền chỉnh sửa cho tất cả mọi người."
+              }
+            ]
+          }
+        ]
+      },
+      "terms": [
+        {
+          "t": "Từ khóa",
+          "d": "Cụm từ thể hiện chủ đề và yêu cầu tìm kiếm."
+        },
+        {
+          "t": "site:",
+          "d": "Toán tử thu hẹp kết quả theo website/tên miền khi công cụ hỗ trợ."
+        },
+        {
+          "t": "filetype:",
+          "d": "Toán tử thu hẹp kết quả theo định dạng tệp khi công cụ hỗ trợ."
+        },
+        {
+          "t": "Kiểm chứng chéo",
+          "d": "So sánh nội dung với nguồn đáng tin độc lập và bằng chứng gốc."
+        },
+        {
+          "t": "Quyền chia sẻ",
+          "d": "Phạm vi ai có thể xem, nhận xét, chỉnh sửa hoặc quản lý tài liệu."
+        },
+        {
+          "t": "Học liệu mở",
+          "d": "Tài nguyên học tập có điều kiện cấp phép cho phép sử dụng, thường kèm yêu cầu cụ thể."
+        }
+      ],
+      "expected_sections_sha256": "1d64f4b9ca8cfae8301a33cf06b144ab73ea4ae39bf18bcb122f198bc89ff1e5"
+    },
+    "ICT10_B11": {
+      "sections": {
+        "obj": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Phân biệt đạo đức, văn hóa và pháp luật trong môi trường số."
+              },
+              {
+                "x": "Thực hành kiểm chứng, bảo vệ riêng tư, sử dụng tác phẩm/phần mềm đúng phạm vi quyền và giấy phép."
+              },
+              {
+                "x": "Tra cứu văn bản có hiệu lực khi cần biết quy định cụ thể; không học thuộc chế tài từ tài liệu cũ."
+              }
+            ]
+          }
+        ],
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Đạo đức và văn hóa số:** giao tiếp tôn trọng, không xúc phạm, không tung tin chưa kiểm chứng, không công khai dữ liệu của người khác khi chưa có căn cứ phù hợp. Một hành vi có thể vi phạm cả chuẩn mực đạo đức và pháp luật."
+              },
+              {
+                "x": "**Pháp luật:** tìm văn bản và thông tin hiệu lực trên cổng chính thức; điều kiện áp dụng và tình tiết quyết định kết luận cụ thể. Nội dung bài này là giáo dục kỹ năng, không phải tư vấn pháp lý hay bảng mức phạt."
+              },
+              {
+                "x": "**Quyền tác giả:** liên quan quyền đối với tác phẩm; cần phân biệt tác giả và chủ thể nắm quyền. Không mặc định quyền được sao chép, dịch, sửa hoặc đăng lại chỉ vì có thể xem/tải tệp."
+              },
+              {
+                "x": "**Giấy phép:** xác định được làm gì, phạm vi và điều kiện. Có thể cần ghi công, hạn chế sử dụng thương mại hoặc giữ giấy phép. Phần mềm miễn phí không đồng nghĩa không có bản quyền."
+              },
+              {
+                "x": "**Trích dẫn có trách nhiệm:** sử dụng phần cần thiết, không làm sai ý, ghi nguồn và kiểm tra quyền/ngoại lệ áp dụng. Không dùng mục đích học tập làm lý do mặc định sao chép toàn bộ."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Đạo đức số:** Chuẩn mực ứng xử có trách nhiệm khi sử dụng công nghệ."
+              },
+              {
+                "x": "**Quyền tác giả:** Quyền liên quan tác phẩm và chủ thể có quyền; phải kiểm tra văn bản đang áp dụng khi đánh giá trường hợp cụ thể."
+              },
+              {
+                "x": "**Giấy phép (license):** Điều kiện cho phép sử dụng tác phẩm hoặc phần mềm trong phạm vi nhất định."
+              },
+              {
+                "x": "**Ghi công:** Nêu tác giả, nguồn và thông tin giấy phép theo yêu cầu."
+              },
+              {
+                "x": "**Kiểm chứng:** Đối chiếu nội dung với bằng chứng và nguồn đáng tin trước khi chia sẻ."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tình huống: thấy tin trường nghỉ học trong nhóm lớp nhưng không có thông báo chính thức. Không chuyển tiếp; hỏi giáo viên hoặc kiểm tra kênh chính thức."
+              },
+              {
+                "x": "Tình huống: cần ảnh minh họa poster. Tạo ảnh riêng, chọn ảnh có giấy phép phù hợp hoặc xin phép; ghi công và lưu bằng chứng quyền."
+              },
+              {
+                "x": "Tình huống: muốn dùng phần mềm trả phí nhưng tìm thấy bản bẻ khóa. Chọn bản có giấy phép, bản dùng thử hợp pháp hoặc giải pháp thay thế phù hợp."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "1. Xác định nội dung muốn chia sẻ/sử dụng và nguồn."
+              },
+              {
+                "x": "2. Kiểm chứng thông tin; với tác phẩm, đọc giấy phép và xác định chủ thể có quyền."
+              },
+              {
+                "x": "3. Nếu chưa rõ quyền, chọn tài liệu khác hoặc xin phép; ghi công khi cần."
+              },
+              {
+                "x": "4. Khi tra cứu quy định, ghi số hiệu, điều khoản, hiệu lực và đường dẫn nguồn chính thức. Không kết luận mức phạt nếu thiếu dữ kiện."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Ghi nguồn không tự động thay thế xin phép hoặc điều kiện giấy phép."
+              },
+              {
+                "x": "Miễn phí truy cập không có nghĩa là được sao chép/phát tán tùy ý."
+              },
+              {
+                "x": "Chia sẻ lại tin sai vẫn có thể gây hại; không dựa vào người đăng đầu tiên để bỏ qua kiểm chứng."
+              },
+              {
+                "x": "Không dùng số điều, mức phạt trong tài liệu cũ làm đáp án hiện hành khi chưa xác minh."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tôn trọng người khác, kiểm chứng trước khi đăng, dùng tài nguyên đúng quyền."
+              },
+              {
+                "x": "Tự kiểm tra: giải thích sự khác nhau giữa quyền xem và quyền đăng lại; phân biệt ghi nguồn với được cấp phép."
+              },
+              {
+                "x": "Nguồn tra cứu pháp luật: https://vbpl.vn/ và https://vanban.chinhphu.vn/. Cần kiểm tra hiệu lực ở thời điểm thực hiện."
+              }
+            ]
+          }
+        ]
+      },
+      "terms": [
+        {
+          "t": "Đạo đức số",
+          "d": "Chuẩn mực ứng xử có trách nhiệm khi sử dụng công nghệ."
+        },
+        {
+          "t": "Quyền tác giả",
+          "d": "Quyền liên quan tác phẩm và chủ thể có quyền; phải kiểm tra văn bản đang áp dụng khi đánh giá trường hợp cụ thể."
+        },
+        {
+          "t": "Giấy phép (license)",
+          "d": "Điều kiện cho phép sử dụng tác phẩm hoặc phần mềm trong phạm vi nhất định."
+        },
+        {
+          "t": "Ghi công",
+          "d": "Nêu tác giả, nguồn và thông tin giấy phép theo yêu cầu."
+        },
+        {
+          "t": "Kiểm chứng",
+          "d": "Đối chiếu nội dung với bằng chứng và nguồn đáng tin trước khi chia sẻ."
+        }
+      ],
+      "expected_sections_sha256": "0a1a5a74c0688af6f391eb81f7aa26d1cf6bed082fd9e5eab289b309068088bf"
+    },
+    "ICT10_B12": {
+      "sections": {
+        "obj": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Phân biệt ảnh điểm ảnh với hình vectơ; chọn định dạng theo mục đích."
+              },
+              {
+                "x": "Thao tác với hình cơ bản, màu tô/nét, thứ tự chồng và xuất sản phẩm bằng phần mềm vectơ."
+              }
+            ]
+          }
+        ],
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Bitmap:** ảnh gồm lưới pixel, ví dụ ảnh chụp. Khi phóng to vượt độ phân giải nguồn, ảnh có thể mờ/vỡ nét. JPEG thường dùng cho ảnh chụp, PNG phù hợp ảnh cần độ trong suốt."
+              },
+              {
+                "x": "**Vector:** mô tả hình bằng đường, điểm, thuộc tính hình học, thuận lợi khi cần thay đổi kích thước logo/sơ đồ. SVG là định dạng vectơ phổ biến nhưng có thể chứa ảnh bitmap nhúng. Không mặc định tệp vector luôn nhỏ hơn."
+              },
+              {
+                "x": "**Inkscape:** công cụ chọn, hình chữ nhật, elip, sao/đa giác, văn bản, đường vẽ. Canvas là vùng làm việc, Page là trang xuất. Dùng Fill cho màu tô bên trong, Stroke cho nét viền."
+              },
+              {
+                "x": "**Thứ tự chồng:** đối tượng ở phía trên có thể che phần đối tượng ở dưới; dùng lệnh nâng/hạ thứ tự. Căn chỉnh theo đối tượng hoặc trang; kiểm tra kích thước và vị trí trước khi xuất."
+              },
+              {
+                "x": "**Lưu và xuất:** giữ bản SVG để chỉnh sửa đối tượng; xuất PNG với kích thước pixel phù hợp khi cần ảnh điểm ảnh. Tên lệnh và phím tắt có thể thay đổi theo phiên bản."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Pixel:** Đơn vị điểm ảnh trong ảnh raster."
+              },
+              {
+                "x": "**Bitmap / raster:** Hình biểu diễn bởi lưới điểm ảnh."
+              },
+              {
+                "x": "**Vector:** Hình được biểu diễn bằng phần tử hình học và thuộc tính; thay đổi kích thước đường vectơ không phụ thuộc lưới pixel cố định."
+              },
+              {
+                "x": "**SVG:** Định dạng đồ họa có khả năng biểu diễn phần tử vectơ, có thể nhúng hình raster."
+              },
+              {
+                "x": "**Fill:** Màu hoặc kiểu tô vùng bên trong đối tượng."
+              },
+              {
+                "x": "**Stroke:** Nét viền của đường hoặc hình."
+              },
+              {
+                "x": "**Thứ tự chồng:** Thứ tự trước/sau của đối tượng khi hiển thị."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Ví dụ: logo trường dùng trên danh thiếp và poster lớn nên thiết kế với hình vectơ; ảnh chụp hoạt động dùng bitmap."
+              },
+              {
+                "x": "Bài thực hành: vẽ biểu tượng câu lạc bộ Tin học gồm nền tròn, hình chữ nhật bo góc và chữ tự tạo; dùng hai màu tương phản và thử thay đổi thứ tự."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "1. Tạo tài liệu mới; xác định kích thước trang."
+              },
+              {
+                "x": "2. Vẽ hình tròn với công cụ elip, tạo hình chữ nhật; đặt Fill/Stroke rõ ràng."
+              },
+              {
+                "x": "3. Thêm chữ phù hợp, căn chỉnh và nâng/hạ đối tượng để không che chữ."
+              },
+              {
+                "x": "4. Lưu SVG, phóng to để kiểm tra nét, xuất PNG ở kích thước cần dùng. Mở cả hai bản để kiểm tra."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Nhầm Fill với Stroke: thay đổi một thuộc tính tại một thời điểm và quan sát."
+              },
+              {
+                "x": "Chỉ lưu PNG rồi muốn chỉnh từng đối tượng: giữ bản gốc SVG."
+              },
+              {
+                "x": "Logo bị che: kiểm tra thứ tự chồng trước khi xóa đối tượng."
+              },
+              {
+                "x": "Vector nhúng bitmap vẫn có thể mờ khi phóng to; không đánh đồng định dạng tệp với bản chất mọi thành phần."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Chọn bitmap cho ảnh chụp, vector cho hình học/logo cần co giãn; lưu nguồn có thể chỉnh sửa."
+              },
+              {
+                "x": "Tự kiểm tra: vì sao SVG và PNG nên lưu song song trong dự án thiết kế?"
+              }
+            ]
+          }
+        ]
+      },
+      "terms": [
+        {
+          "t": "Pixel",
+          "d": "Đơn vị điểm ảnh trong ảnh raster."
+        },
+        {
+          "t": "Bitmap / raster",
+          "d": "Hình biểu diễn bởi lưới điểm ảnh."
+        },
+        {
+          "t": "Vector",
+          "d": "Hình được biểu diễn bằng phần tử hình học và thuộc tính; thay đổi kích thước đường vectơ không phụ thuộc lưới pixel cố định."
+        },
+        {
+          "t": "SVG",
+          "d": "Định dạng đồ họa có khả năng biểu diễn phần tử vectơ, có thể nhúng hình raster."
+        },
+        {
+          "t": "Fill",
+          "d": "Màu hoặc kiểu tô vùng bên trong đối tượng."
+        },
+        {
+          "t": "Stroke",
+          "d": "Nét viền của đường hoặc hình."
+        },
+        {
+          "t": "Thứ tự chồng",
+          "d": "Thứ tự trước/sau của đối tượng khi hiển thị."
+        }
+      ],
+      "expected_sections_sha256": "ce7335f6e91a68c09e6f744d0e1366132300d80758c141c1611c6eca405a00bd"
+    }
+  },
+  "lesson12_text": {
+    "ICT12_B01": [
+      [
+        "Có khả năng tự học, tự thích nghi và thực hiện mọi công việc trí tuệ như con người (mục tiêu nghiên cứu dài hạn).",
+        "Khái niệm về hệ thống có năng lực trí tuệ và thích nghi trên nhiều loại nhiệm vụ; còn là mục tiêu nghiên cứu dài hạn."
+      ],
+      [
+        "Hệ thống AI có trí thông minh ngang tầm hoặc vượt con người, có khả năng tự học, tự thích nghi và thực hiện đa dạng công việc giống như con người (chưa hoàn thiện hoàn toàn trong thực tế).",
+        "Khái niệm nghiên cứu về hệ thống có năng lực trí tuệ tổng quát; không đồng nhất với các hệ thống AI chuyên biệt đang sử dụng."
+      ],
+      [
+        "AI tổng quát hay AI mạnh (toàn năng như con người)",
+        "AI tổng quát hay AI mạnh (khái niệm nghiên cứu, năng lực trên nhiều loại nhiệm vụ)"
+      ],
+      [
+        "Trợ lý ảo (Siri, Google Assistant, Cortana, Bixby, Alexa).",
+        "Trợ lý ảo: hệ thống hỗ trợ xử lý yêu cầu của người dùng; chức năng và sản phẩm thay đổi theo thời điểm."
+      ],
+      [
+        "Siri trên iPhone hiểu lệnh nói bằng tiếng Anh, Cortana trên Windows, Alexa điều khiển thiết bị nhà thông minh.",
+        "Một trợ lý ảo có thể nhận dạng yêu cầu đặt lịch, tìm thông tin hoặc điều khiển thiết bị được phép. Kiểm tra tài liệu chính thức để biết khả năng hiện hành."
+      ],
+      [
+        "Dây chuyền sản xuất cơ khí cố định không phải là AI vì không có khả năng tự học hay suy luận điều chỉnh.",
+        "Dây chuyền chỉ chạy theo trình tự điều khiển cơ khí cố định không mặc nhiên là hệ thống AI. Tự động hóa và AI là hai khái niệm khác nhau; AI không nhất thiết học thêm khi đang vận hành."
+      ]
+    ],
+    "ICT12_B02": [
+      [
+        "Nâng cao chất lượng ảnh y tế (X-quang, MRI), hỗ trợ chẩn đoán tổn thương/khối u, đề xuất phác đồ điều trị (ví dụ: IBM Watson for Oncology).",
+        "AI có thể hỗ trợ xử lý ảnh y tế hoặc gợi ý thông tin cho chuyên gia; cần kiểm tra chất lượng dữ liệu, giới hạn mô hình và kết quả bằng đánh giá chuyên môn."
+      ],
+      [
+        "IBM Watson for Oncology hỗ trợ bác sĩ tư vấn phác đồ điều trị ung thư; AI phân tích ảnh X-quang, MRI để chẩn đoán sớm.",
+        "AI có thể hỗ trợ chuyên gia xem xét ảnh hoặc tài liệu y tế; ví dụ trong bài học không chứng minh hiệu quả điều trị và mọi đề xuất phải được người có chuyên môn đánh giá."
+      ],
+      [
+        "IBM Watson for Oncology",
+        "AI hỗ trợ chuyên môn y tế"
+      ],
+      [
+        "AI chẩn đoán và điều trị ung thư.",
+        "Công cụ hỗ trợ phân tích dữ liệu; không tự thay thế quyết định của chuyên gia y tế."
+      ]
+    ],
+    "ICT12_B03": [
+      [
+        "Wi-Fi (Wireless Fidelity)",
+        "Wi-Fi (IEEE 802.11)"
+      ],
+      [
+        "Công nghệ mạng không dây sóng vô tuyến.",
+        "Công nghệ kết nối mạng cục bộ không dây dựa trên họ chuẩn IEEE 802.11."
+      ],
+      [
+        "Là thiết bị tích hợp đa chức năng: Router + Switch 4 cổng + WAP + Modem quang.",
+        "Có thể tích hợp Router, Switch, WAP và thiết bị đầu cuối đường truyền; chức năng và số cổng tùy mẫu."
+      ],
+      [
+        "Thiết bị do Viettel/FPT/VNPT cung cấp thường là thiết bị \"3 trong 1\": tích hợp **Modem quang** (biến đổi tín hiệu cáp quang), **Router** (định tuyến IP ra Internet) và **WAP** (phát sóng Wi-Fi).",
+        "Một thiết bị gia đình có thể tích hợp đầu cuối quang, router và điểm truy cập Wi-Fi; các chức năng cũng có thể do thiết bị riêng đảm nhiệm."
+      ],
+      [
+        "Nhập mật khẩu Wi-Fi (Security key)",
+        "Cung cấp xác thực phù hợp (ví dụ mật khẩu chung với mạng Personal)"
+      ],
+      [
+        "Mở Wi-Fi -> Chọn SSID -> Nhập mật khẩu.",
+        "Mở Wi-Fi, chọn đúng SSID, xác thực theo yêu cầu mạng nếu cần."
+      ],
+      [
+        "Bộ chuyển mạch (truyền dữ liệu đúng cổng đích)",
+        "Bộ chuyển mạch (chuyển khung dựa trên bảng địa chỉ MAC; có thể phát ra nhiều cổng khi cần)"
+      ]
+    ],
+    "ICT12_B04": [
+      [
+        "Dịch tên miền chữ (ví dụ: `google.com`) thành địa chỉ IP số.",
+        "Phân giải tên miền, ví dụ bản ghi A trả về IPv4 và AAAA trả về IPv6; DNS còn có các loại bản ghi khác."
+      ],
+      [
+        "Dịch chuyển đổi tên miền dễ nhớ (VD: `vietnamtourism.gov.vn`) thành địa chỉ IP số tương ứng để máy tính kết nối.",
+        "Phân giải tên miền dễ nhớ thành địa chỉ IP tương ứng qua bản ghi A/AAAA khi có; DNS còn lưu các dữ liệu khác."
+      ],
+      [
+        "Cơ quan quản lý tên miền tại Việt Nam: VNNIC (Trung tâm Internet Việt Nam thuộc Bộ TT&TT).",
+        "VNNIC (Trung tâm Internet Việt Nam) quản lý tên miền quốc gia .vn và phối hợp với nhà đăng ký."
+      ],
+      [
+        "Dùng để kiểm tra khả năng kết nối mạng giữa hai máy tính hoặc giữa máy tính với website.",
+        "Dùng thông điệp ICMP Echo kiểm tra khả năng đích phản hồi tại thời điểm thử; kết quả không chứng minh mọi dịch vụ của đích đang hoạt động."
+      ],
+      [
+        "Lệnh kiểm tra độ độ trễ và khả năng thông mạng.",
+        "Lệnh thử phản hồi ICMP Echo và đo thời gian khứ hồi; không phản hồi có thể do lọc ICMP."
+      ],
+      [
+        "**Lỗi `Request timed out` khi ping:** Do đứt mạng, gõ sai địa chỉ IP/tên miền, hoặc tường lửa máy đích chặn ICMP.",
+        "**Thông báo `Request timed out` khi ping:** Có thể do đứt mạng, đích không phản hồi, địa chỉ không đúng hoặc lọc ICMP. Không đủ để khẳng định đích hỏng."
+      ]
+    ],
+    "ICT12_B07": [
+      [
+        "`<h1>` đến `<h6>`: Thẻ tiêu đề (Heading), `<h1>` là cấp lớn nhất, `<h6>` là cấp nhỏ nhất.",
+        "`<h1>` đến `<h6>`: Sáu cấp tiêu đề ngữ nghĩa, h1 cao nhất và h6 thấp nhất. CSS có thể thay đổi kích thước hiển thị."
+      ],
+      [
+        "Phần tử HTML (gồm thẻ + nội dung)",
+        "Phần tử HTML (đơn vị cấu trúc; phần tử rỗng như img không có nội dung hoặc thẻ đóng)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1024 @@
+{
+  "schema": 1,
+  "review_status": "needs-teacher-review",
+  "lessons": {
+    "ICT10_B25": {
+      "key_before": "7ea985b8276ea54cb80244e72948fd619985b5b56e3ca7899fea5c950c71b9c6",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "find",
+          "d": "Vị trí xâu con đầu tiên hoặc -1."
+        },
+        {
+          "t": "split",
+          "d": "Tách xâu thành danh sách xâu."
+        },
+        {
+          "t": "join",
+          "d": "Ghép iterable các xâu với phân cách."
+        },
+        {
+          "t": "replace",
+          "d": "Tạo xâu mới thay các lần xuất hiện."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "in tìm xâu con liên tiếp; find trả vị trí đầu hoặc -1, có thể chỉ định start."
+              },
+              {
+                "x": "split tách xâu, join ghép dãy xâu với phân cách, replace tạo xâu mới."
+              },
+              {
+                "x": "Chuỗi bất biến: muốn giữ kết quả cần gán lại; tách tên/từ theo quy ước rõ, không mặc định mọi ngôn ngữ phân tách từ bằng dấu cách."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**find:** Vị trí xâu con đầu tiên hoặc -1."
+              },
+              {
+                "x": "**split:** Tách xâu thành danh sách xâu."
+              },
+              {
+                "x": "**join:** Ghép iterable các xâu với phân cách."
+              },
+              {
+                "x": "**replace:** Tạo xâu mới thay các lần xuất hiện."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: normalize '  Tin   học  10  ' và đếm từ theo khoảng trắng."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "ds=s.split(); t=' '.join(ds); in t,len(ds); thử xâu chỉ toàn khoảng trắng."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả 'Tin học 10', 3; xâu trắng cho xâu rỗng và 0, không đếm khoảng trống là từ."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả 'Tin học 10', 3; xâu trắng cho xâu rỗng và 0, không đếm khoảng trống là từ."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B26": {
+      "key_before": "343a459f07e4ed658a97584c1a66025df4d3df8d8e796f800bef9ba2fb936c0d",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "def",
+          "d": "Từ khóa định nghĩa hàm."
+        },
+        {
+          "t": "Tham số",
+          "d": "Tên nhận đầu vào khi định nghĩa."
+        },
+        {
+          "t": "Đối số",
+          "d": "Giá trị hoặc biểu thức truyền khi gọi."
+        },
+        {
+          "t": "return",
+          "d": "Trả giá trị và kết thúc hàm."
+        },
+        {
+          "t": "None",
+          "d": "Giá trị mặc định khi hàm không trả giá trị cụ thể."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "def định nghĩa hàm; gọi hàm truyền đối số vào tham số. return kết thúc hàm và trả giá trị; nếu không return giá trị thì nhận None."
+              },
+              {
+                "x": "Hàm giúp chia bài toán thành phần nhỏ, tái sử dụng và kiểm thử; phân biệt in với trả về."
+              },
+              {
+                "x": "Đặc tả tham số, miền hợp lệ, kết quả; dùng bộ test trước khi ghép hàm vào chương trình."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**def:** Từ khóa định nghĩa hàm."
+              },
+              {
+                "x": "**Tham số:** Tên nhận đầu vào khi định nghĩa."
+              },
+              {
+                "x": "**Đối số:** Giá trị hoặc biểu thức truyền khi gọi."
+              },
+              {
+                "x": "**return:** Trả giá trị và kết thúc hàm."
+              },
+              {
+                "x": "**None:** Giá trị mặc định khi hàm không trả giá trị cụ thể."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: định nghĩa is_even(n), trả bool rồi gọi với -2,0,3."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Dùng return n%2==0; chạy ba lời gọi và kiểm tra loại bool."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả True,True,False; không chỉ print bên trong nếu đặc tả yêu cầu return."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả True,True,False; không chỉ print bên trong nếu đặc tả yêu cầu return."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B27": {
+      "key_before": "3ddbfeb06327bf7ea26850819015f1a1880c2428994ae67872a4a9255796279b",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Tham số",
+          "d": "Tên trong định nghĩa hàm."
+        },
+        {
+          "t": "Đối số vị trí",
+          "d": "Giá trị ghép với tham số theo vị trí."
+        },
+        {
+          "t": "Đối số từ khóa",
+          "d": "Giá trị ghi cùng tên tham số."
+        },
+        {
+          "t": "Giá trị mặc định",
+          "d": "Giá trị dùng khi bỏ qua đối số tương ứng."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tham số là tên trong def; đối số được đánh giá khi gọi, ràng buộc theo vị trí/từ khóa; số lượng và tên phải phù hợp chữ ký hàm."
+              },
+              {
+                "x": "Giá trị mặc định dùng khi không truyền đối số tương ứng; tránh mặc định mutable khi không chủ ý."
+              },
+              {
+                "x": "Đầu vào theo đặc tả và kiểm tra tình huống thiếu/thừa, sai miền."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Tham số:** Tên trong định nghĩa hàm."
+              },
+              {
+                "x": "**Đối số vị trí:** Giá trị ghép với tham số theo vị trí."
+              },
+              {
+                "x": "**Đối số từ khóa:** Giá trị ghi cùng tên tham số."
+              },
+              {
+                "x": "**Giá trị mặc định:** Giá trị dùng khi bỏ qua đối số tương ứng."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: def f(x,y=2): return x+3*y; thử f(4), f(y=1,x=4)."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Thay giá trị tham số theo vị trí hoặc tên; thử lỗi thiếu x và ghi nhận ngoại lệ."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả 10 và 7; f() gây TypeError; không mặc định đối số chưa định nghĩa có giá trị 0."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả 10 và 7; f() gây TypeError; không mặc định đối số chưa định nghĩa có giá trị 0."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B28": {
+      "key_before": "89c3127bc20135c9d2d8227d660b5cf309a2f84415e97da49ddda4afd4f27fc0",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Local",
+          "d": "Tên trong phạm vi hàm."
+        },
+        {
+          "t": "Global",
+          "d": "Tên trong phạm vi module."
+        },
+        {
+          "t": "LEGB",
+          "d": "Thứ tự tìm tên Local, Enclosing, Global, Builtins."
+        },
+        {
+          "t": "global",
+          "d": "Khai báo tên tham chiếu phạm vi module."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Phạm vi tên theo nguyên tắc local, enclosing, global, builtins; gán tên trong hàm thường là local."
+              },
+              {
+                "x": "Đọc tên module nếu không bị tên cục bộ che; global dùng khi cần gán lại tên module, không cần để chỉ đọc."
+              },
+              {
+                "x": "Tham số và biến cục bộ có phạm vi trong hàm; hạn chế trạng thái toàn cục, ưu tiên đối số/return; phạm vi không đồng nhất tuổi thọ đối tượng."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Local:** Tên trong phạm vi hàm."
+              },
+              {
+                "x": "**Global:** Tên trong phạm vi module."
+              },
+              {
+                "x": "**LEGB:** Thứ tự tìm tên Local, Enclosing, Global, Builtins."
+              },
+              {
+                "x": "**global:** Khai báo tên tham chiếu phạm vi module."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: x=4; def g(): x=9; gọi g() rồi print(x); sau đó viết hàm trả 9."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Chạy đoạn mẫu; in x trước và sau; gán x=g2() nếu g2 return 9."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả 4 ở bản đầu, 9 sau khi gán kết quả; không nhầm gán cục bộ với sửa tên module."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả 4 ở bản đầu, 9 sau khi gán kết quả; không nhầm gán cục bộ với sửa tên module."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B29": {
+      "key_before": "e756054b6af96817ef4c478a16cebd866f2e4eee93d6239e6d3dfc48a3d28f7e",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "SyntaxError",
+          "d": "Lỗi cú pháp."
+        },
+        {
+          "t": "ValueError",
+          "d": "Giá trị không phù hợp dù có thể đúng kiểu."
+        },
+        {
+          "t": "TypeError",
+          "d": "Kiểu đối tượng không hỗ trợ thao tác."
+        },
+        {
+          "t": "IndexError",
+          "d": "Chỉ số ngoài phạm vi."
+        },
+        {
+          "t": "ZeroDivisionError",
+          "d": "Phép chia cho 0."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Lỗi cú pháp vi phạm ngữ pháp; ngoại lệ phát sinh lúc thực thi (có thể bắt); lỗi logic cho kết quả sai dù chương trình chạy."
+              },
+              {
+                "x": "Đọc traceback, loại lỗi và vị trí; tái hiện với đầu vào nhỏ nhất."
+              },
+              {
+                "x": "Sửa nguyên nhân, tránh che mọi ngoại lệ tùy tiện; cần kiểm tra cả đầu vào và kết quả."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**SyntaxError:** Lỗi cú pháp."
+              },
+              {
+                "x": "**ValueError:** Giá trị không phù hợp dù có thể đúng kiểu."
+              },
+              {
+                "x": "**TypeError:** Kiểu đối tượng không hỗ trợ thao tác."
+              },
+              {
+                "x": "**IndexError:** Chỉ số ngoài phạm vi."
+              },
+              {
+                "x": "**ZeroDivisionError:** Phép chia cho 0."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: phân loại `if x>0` thiếu dấu :, `int('abc')`, `a+b/2` khi cần trung bình."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Xác định lúc phát hiện; sửa thành cú pháp đủ, kiểm tra chuyển đổi, và (a+b)/2."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: cú pháp, ValueError, logic; thử a=2,b=4 để thấy khác 4 so với 3."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: cú pháp, ValueError, logic; thử a=2,b=4 để thấy khác 4 so với 3."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B30": {
+      "key_before": "5925e5d704d773fa738ab9e12ac17edcb95d0ba24f11233be10620b3dbfefa6e",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Test case",
+          "d": "Đầu vào, điều kiện và kết quả mong đợi."
+        },
+        {
+          "t": "Breakpoint",
+          "d": "Điểm dừng thực thi để quan sát."
+        },
+        {
+          "t": "Traceback",
+          "d": "Dấu vết gọi hàm và vị trí ngoại lệ."
+        },
+        {
+          "t": "Kiểm thử hồi quy",
+          "d": "Chạy lại test sau thay đổi."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kiểm thử so sánh kết quả thực với mong đợi, gồm thường, biên và không hợp lệ theo đặc tả."
+              },
+              {
+                "x": "Gỡ lỗi tìm nguyên nhân bằng tái hiện, traceback, breakpoint, quan sát biến và chạy từng bước."
+              },
+              {
+                "x": "Chạy lại bộ test sau sửa (hồi quy). Test hữu hạn không chứng minh chương trình không còn lỗi."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Test case:** Đầu vào, điều kiện và kết quả mong đợi."
+              },
+              {
+                "x": "**Breakpoint:** Điểm dừng thực thi để quan sát."
+              },
+              {
+                "x": "**Traceback:** Dấu vết gọi hàm và vị trí ngoại lệ."
+              },
+              {
+                "x": "**Kiểm thử hồi quy:** Chạy lại test sau thay đổi."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: kiểm thử hàm trung bình list, quy định list rỗng trả None."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Dùng [2,4,6], [5], [], [-2,2]; viết mong đợi trước rồi thực hiện test."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả lần lượt 4,5,None,0; tránh chia cho len=0; sau sửa chạy lại cả 4."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả lần lượt 4,5,None,0; tránh chia cho len=0; sau sửa chạy lại cả 4."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B31": {
+      "key_before": "0eff2b15d191b564f0142ad8454cdf0e27bdf45fc77baf9a8ea213c4f594f780",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Đặc tả",
+          "d": "Mô tả đầu vào, đầu ra và điều kiện."
+        },
+        {
+          "t": "Thuật toán",
+          "d": "Quy trình hữu hạn nhằm giải bài toán."
+        },
+        {
+          "t": "Euclid",
+          "d": "Thuật toán tìm ƯCLN bằng phần dư."
+        },
+        {
+          "t": "Tiền điều kiện",
+          "d": "Điều kiện đầu vào cần thỏa trước xử lý."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Giải bài toán bắt đầu từ đặc tả Input/Output, miền hợp lệ và ví dụ."
+              },
+              {
+                "x": "Phân rã thành hàm, chọn thuật toán, lập trình, kiểm thử từng trường hợp; vòng nhập lặp cần cập nhật đầu vào."
+              },
+              {
+                "x": "Euclid dùng phép chia dư lặp đến b=0; đếm năm nhuận dùng đầy đủ quy tắc 400/100/4."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Đặc tả:** Mô tả đầu vào, đầu ra và điều kiện."
+              },
+              {
+                "x": "**Thuật toán:** Quy trình hữu hạn nhằm giải bài toán."
+              },
+              {
+                "x": "**Euclid:** Thuật toán tìm ƯCLN bằng phần dư."
+              },
+              {
+                "x": "**Tiền điều kiện:** Điều kiện đầu vào cần thỏa trước xử lý."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: viết ucln(a,b) dùng Euclid cho số tự nhiên không đồng thời bằng 0."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "while b!=0: a,b=b,a%b; return a; thử 48,18; 0,7; 10,10."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả 6,7,10; xác định miền trước khi xử lý, không chia khi b=0."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả 6,7,10; xác định miền trước khi xử lý, không chia khi b=0."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B32": {
+      "key_before": "fb75ea2d5ebd2128808a506a3885838e6fa638bd05c60e546058e0bef6659d10",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Kiểu dữ liệu",
+          "d": "Phân loại giá trị và thao tác."
+        },
+        {
+          "t": "Hàm",
+          "d": "Khối lệnh có tên, tái sử dụng."
+        },
+        {
+          "t": "Thuật toán",
+          "d": "Trình tự xử lý hữu hạn."
+        },
+        {
+          "t": "Độ phức tạp",
+          "d": "Mức tăng tài nguyên theo kích thước đầu vào."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Ôn Python qua biến, kiểu, biểu thức, rẽ nhánh, vòng lặp, list/str và hàm; nhóm theo thao tác cần làm."
+              },
+              {
+                "x": "Đọc đặc tả, chọn cấu trúc phù hợp, viết dưới dạng hàm và kiểm tra biến trạng thái, điểm biên."
+              },
+              {
+                "x": "Tối ưu kiểm tra nguyên tố bằng ước đến căn n, xử lý n<2; phân biệt đúng kết quả và hiệu quả."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Kiểu dữ liệu:** Phân loại giá trị và thao tác."
+              },
+              {
+                "x": "**Hàm:** Khối lệnh có tên, tái sử dụng."
+              },
+              {
+                "x": "**Thuật toán:** Trình tự xử lý hữu hạn."
+              },
+              {
+                "x": "**Độ phức tạp:** Mức tăng tài nguyên theo kích thước đầu vào."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: đếm nguyên tố trong 1..20 bằng hàm prime(n)."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Xử lý n<2, lặp k từ 2 khi k*k<=n, trả False nếu chia hết; thử 1,2,9,19 rồi đếm."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: 8 số nguyên tố; kiểm tra cả bình phương 9; không kết luận 1 là số nguyên tố."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: 8 số nguyên tố; kiểm tra cả bình phương 9; không kết luận 1 là số nguyên tố."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B33": {
+      "key_before": "f0ac41474b9d716f837fbacd1a1827a2ab337431984f71f905afb55f99c6c2d1",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Thiết kế đồ họa",
+          "d": "Truyền thông bằng thành phần thị giác."
+        },
+        {
+          "t": "Vector",
+          "d": "Hình biểu diễn bằng hình học."
+        },
+        {
+          "t": "Raster",
+          "d": "Ảnh gồm lưới pixel."
+        },
+        {
+          "t": "Typography",
+          "d": "Thiết kế và trình bày chữ."
+        },
+        {
+          "t": "Portfolio",
+          "d": "Hồ sơ minh chứng sản phẩm."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Thiết kế đồ họa kết hợp thông điệp, bố cục, chữ và hình; sản phẩm phải đáp ứng người xem và mục tiêu."
+              },
+              {
+                "x": "Vector phù hợp logo, sơ đồ; raster phù hợp ảnh. Công cụ dàn trang phục vụ ấn phẩm nhiều trang; lựa chọn theo sản phẩm."
+              },
+              {
+                "x": "Nghề cần tư duy thị giác, kỹ năng phần mềm, phản hồi và hiểu quyền sử dụng tài nguyên; yêu cầu tuyển sinh tùy cơ sở."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Thiết kế đồ họa:** Truyền thông bằng thành phần thị giác."
+              },
+              {
+                "x": "**Vector:** Hình biểu diễn bằng hình học."
+              },
+              {
+                "x": "**Raster:** Ảnh gồm lưới pixel."
+              },
+              {
+                "x": "**Typography:** Thiết kế và trình bày chữ."
+              },
+              {
+                "x": "**Portfolio:** Hồ sơ minh chứng sản phẩm."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: lập kế hoạch thiết kế logo câu lạc bộ trường và một bài đăng minh họa."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Chọn công cụ vector cho logo, raster hoặc bố cục cho bài đăng; nêu đối tượng, màu, phiên bản xuất và quyền sử dụng."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: nêu lý do chọn công cụ, giữ bản editable và ảnh xuất, không lấy logo người khác."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: nêu lý do chọn công cụ, giữ bản editable và ảnh xuất, không lấy logo người khác."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ICT10_B34": {
+      "key_before": "c190a205e452009a601693b0db74baa47a3c4dff701866c1b48f772fc435c0b4",
+      "terms_before": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "glossary": [
+        {
+          "t": "Yêu cầu",
+          "d": "Mô tả nhu cầu và điều kiện cần đáp ứng."
+        },
+        {
+          "t": "Thiết kế",
+          "d": "Cách tổ chức cấu trúc, dữ liệu và giao diện."
+        },
+        {
+          "t": "Kiểm thử",
+          "d": "Đối chiếu sản phẩm với mong đợi."
+        },
+        {
+          "t": "Quản lý phiên bản",
+          "d": "Theo dõi lịch sử thay đổi mã."
+        },
+        {
+          "t": "Bảo trì",
+          "d": "Khắc phục và cải tiến sau triển khai."
+        }
+      ],
+      "add": {
+        "key": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Phát triển phần mềm từ xác định nhu cầu, yêu cầu, thiết kế, lập trình, kiểm thử, triển khai đến bảo trì; các giai đoạn có thể lặp."
+              },
+              {
+                "x": "Vai trò lập trình, phân tích, thiết kế, kiểm thử và quản trị phối hợp, không nhất thiết mỗi vai trò là một người."
+              },
+              {
+                "x": "Quản lý phiên bản, kiểm thử, tài liệu, bảo mật và phản hồi giúp duy trì chất lượng sản phẩm."
+              }
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "**Yêu cầu:** Mô tả nhu cầu và điều kiện cần đáp ứng."
+              },
+              {
+                "x": "**Thiết kế:** Cách tổ chức cấu trúc, dữ liệu và giao diện."
+              },
+              {
+                "x": "**Kiểm thử:** Đối chiếu sản phẩm với mong đợi."
+              },
+              {
+                "x": "**Quản lý phiên bản:** Theo dõi lịch sử thay đổi mã."
+              },
+              {
+                "x": "**Bảo trì:** Khắc phục và cải tiến sau triển khai."
+              }
+            ]
+          }
+        ],
+        "ex": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Bài tập: nhóm giả lập xây ứng dụng quản lý lịch học (không dùng thông tin học sinh thật)."
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Ghi 2 yêu cầu chức năng, phác giao diện, xác định test và nhiệm vụ từng vai trò; dự kiến cách cập nhật."
+              }
+            ]
+          }
+        ],
+        "err": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Kết quả: đặc tả và test ví dụ (thêm lịch hợp lệ, từ chối trùng giờ theo quy tắc), nêu tiến trình phản hồi/sửa."
+              }
+            ]
+          }
+        ],
+        "rem": [
+          {
+            "t": "ul",
+            "i": [
+              {
+                "x": "Tự kiểm tra: Kết quả: đặc tả và test ví dụ (thêm lịch hợp lệ, từ chối trùng giờ theo quy tắc), nêu tiến trình phản hồi/sửa."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

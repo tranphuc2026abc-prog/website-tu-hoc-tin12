@@ -1,0 +1,756 @@
+{
+  "schema": 1,
+  "review_status": "needs-teacher-review",
+  "questions": {
+    "ICT10_B01": {
+      "B01_G_TLN_01": {
+        "type": "short",
+        "before": "3587dda57edbcf852ff29a09eb009abe5b2e56060a836de00035e9cda8ededcc",
+        "after": {
+          "q": "Quy đổi theo quy ước nhị phân của bài (1 KB=1024 B, 1 MB=1024 KB, 1 GB=1024 MB): a) 3 MB; b) 2 GB; c) 2048 B.",
+          "hint": "a) 3072 KB; b) 2 097 152 KB; c) 2 KB",
+          "pts": [
+            "a) 3×1024=3072 KB",
+            "b) 2×1024²=2 097 152 KB",
+            "c) 2048÷1024=2 KB"
+          ]
+        }
+      },
+      "B01_G_TLN_02": {
+        "type": "short",
+        "before": "44fb0c040ea14b475798936ce684d56c8110c41671694d4c0c7eafe778829220",
+        "after": {
+          "q": "Giả sử số hóa một cuốn sách cần 50 MB, thư viện có 2000 cuốn. Tính dung lượng theo quy ước 1 GB=1024 MB, làm tròn GB đến hàng đơn vị.",
+          "hint": "98 GB",
+          "pts": [
+            "50×2000=100000 MB",
+            "100000÷1024≈97,656 GB, làm tròn 98 GB"
+          ]
+        }
+      },
+      "B01_G_TL_01": {
+        "type": "essay",
+        "before": "4e0295b0efac11d2c3ad0e4dc8855acb1ea5aaca3ab55afb9b4f6f0106fd1d66",
+        "after": {
+          "q": "Giải thích sự khác biệt giữa dữ liệu và thông tin. Cho một ví dụ về cùng một dữ liệu nhưng thể hiện nhiều thông tin khác nhau, từ đó nêu ý nghĩa tính toàn vẹn của thông tin.",
+          "hint": "Dữ liệu là biểu diễn bằng ký hiệu, số, hình ảnh hoặc tín hiệu; thông tin là ý nghĩa nhận được khi diễn giải. 40°C trên bản tin thời tiết khác với 40°C khi đo thân nhiệt. Cần giữ đúng ngữ cảnh, đầy đủ và chính xác.",
+          "pts": [
+            "Phân biệt dữ liệu là biểu diễn, thông tin là ý nghĩa thu được khi diễn giải",
+            "Nêu cùng dữ liệu 40°C trong hai ngữ cảnh khác nhau",
+            "Giải thích thiếu ngữ cảnh hoặc dữ liệu sai làm kết luận sai"
+          ]
+        }
+      },
+      "B01_G_TL_02": {
+        "type": "essay",
+        "before": "19e65f6e422623ff967abf5a2f9ae90166df3e21fb3fe83536ab35f12a4bf48b",
+        "after": {
+          "q": "So sánh việc gửi thư theo đường bưu điện và gửi thư điện tử (email) theo các tiêu chí: tốc độ, chi phí, khả năng lưu trữ.",
+          "hint": "Thư điện tử nhanh hơn nhiều (vài giây so với vài ngày), chi phí rất thấp/miễn phí, khả năng lưu trữ lớn, tìm kiếm dễ dàng và gửi được đồng thời cho nhiều người kèm tệp lớn.",
+          "pts": [
+            "So sánh thời gian chuyển phát với email khi có mạng",
+            "So sánh chi phí vận chuyển và chi phí kết nối, không khẳng định email luôn miễn phí",
+            "Đối chiếu lưu, tìm, sao chép thư và giới hạn tệp/quyền riêng tư"
+          ]
+        }
+      },
+      "B01_G_TL_03": {
+        "type": "essay",
+        "before": "b7819ebf3308466764d49ce9d8d0ea25ab42abd20e046c31af2d7d89660f2a85",
+        "after": {
+          "q": "Trong thẻ Căn cước công dân có gắn chip, ngoài thông tin in trên thẻ, các thông tin còn được mã hóa trong mã QR và ghi vào chip nhớ. Điều đó mang lại lợi ích gì?",
+          "hint": "Mã QR/chip có thể hỗ trợ truy xuất, kiểm tra và giảm nhập lại thông tin bằng thiết bị được phép. Tính xác thực phụ thuộc cơ chế xác minh, không chỉ mã QR. Cần bảo vệ dữ liệu định danh và chỉ truy cập khi được phép.",
+          "pts": [
+            "Nêu máy đọc có thể truy xuất thông tin đã mã hóa theo quyền",
+            "Giải thích lợi ích kiểm tra xác thực và giảm nhập lại",
+            "Nêu cần bảo vệ dữ liệu định danh, không coi QR tự nó chống làm giả"
+          ]
+        }
+      },
+      "B01_BS_TLN_01": {
+        "type": "short",
+        "before": "4351879da688e290b66299718f5b23d231637158e474674c18f08b1eeca55a54",
+        "after": {
+          "q": "Theo quy ước nhị phân trong bài (1 TB=1024 GB), 1 TB tương đương bao nhiêu GB? (Ký hiệu chuẩn nhị phân tương ứng là TiB/GiB).",
+          "hint": "1024 GB",
+          "pts": [
+            "Đáp án/kết quả: 1024 GB"
+          ]
+        }
+      },
+      "B01_BS_TLN_02": {
+        "type": "short",
+        "before": "de26dc49639f7f3f21131b1cd240dcc95e097aebbb6bdbcf3f38c0daf83fd7ca",
+        "after": {
+          "q": "Một đoạn văn bản gồm 512 kí tự, giả sử mỗi kí tự mã hóa đúng 1 byte. Theo quy ước 1 KB=1024 B, kích thước bao nhiêu KB?",
+          "hint": "0.5 KB",
+          "pts": [
+            "512 B÷1024=0,5 KB"
+          ]
+        }
+      },
+      "B01_BS_TL_01": {
+        "type": "essay",
+        "before": "2bb5dee8439f7141b8c05d3c24afcebb6b7e19d3d3911b2bec763a388bb81174",
+        "after": {
+          "q": "Phân tích 4 ưu điểm nổi bật của thiết bị số trong việc lưu trữ, xử lí và truyền thông tin so với phương thức truyền thống trên giấy.",
+          "hint": "1) Xử lí rất nhanh, độ chính xác cao, làm việc liên tục. 2) Lưu trữ dung lượng lớn trong không gian nhỏ, chi phí rẻ, tìm kiếm nhanh. 3) Truyền tin tốc độ cao qua mạng. 4) Tự động hóa nhiều công việc tiện lợi.",
+          "pts": [
+            "Nêu ưu điểm xử lý nhanh và lặp lại theo chương trình",
+            "Lưu dung lượng lớn, tìm và sao lưu",
+            "Truyền nhanh qua mạng có kết nối",
+            "Tự động hóa, đồng thời nhận ra phụ thuộc thiết bị và chất lượng dữ liệu"
+          ]
+        }
+      }
+    },
+    "ICT10_B02": {
+      "B02_G_TLN_01": {
+        "type": "short",
+        "before": "81a88d05d6aff862ea348a4a77b3f5cfca09ba3ad261efb7af42670ebfc4b68e",
+        "after": {
+          "q": "Giả sử 1,44 MB chứa đúng 400 trang; ổ 12 GB theo quy ước 1 GB=1024 MB, không tính chi phí hệ thống tệp. Tối đa chứa được bao nhiêu trang nguyên?",
+          "hint": "3 413 333 trang nguyên (lấy phần nguyên của 12×1024×400÷1,44).",
+          "pts": [
+            "12×1024=12288 MB",
+            "12288×400÷1,44≈3413333,33; lấy phần nguyên 3413333"
+          ]
+        }
+      },
+      "B02_G_TL_01": {
+        "type": "essay",
+        "before": "5e11e0b38d1f4540da901b821c8208e90768bffba4ca8c19f0016ee5d97acb41",
+        "after": {
+          "q": "Nêu ví dụ và giải thích vì sao máy ảnh số thông thường hoặc đồng hồ vạn niên không được coi là thiết bị thông minh, trong khi camera kết nối Internet và đồng hồ kết nối Bluetooth lại là thiết bị thông minh.",
+          "hint": "Theo tiêu chí bài học, thiết bị thông minh xử lý số, có khả năng tự chủ nhất định và tương tác/kết nối. Máy ảnh số đơn giản hoặc đồng hồ không kết nối có thể không đáp ứng đủ; chỉ có kết nối chưa chắc thông minh nếu thiếu chức năng xử lý/tự chủ phù hợp.",
+          "pts": [
+            "Nêu tiêu chí trong bài: xử lý số, khả năng tự chủ, kết nối/tương tác",
+            "So sánh camera thông thường và camera kết nối có chức năng tự chủ",
+            "Giải thích không phải cứ có Bluetooth hoặc Internet là thông minh"
+          ]
+        }
+      },
+      "B02_G_TL_02": {
+        "type": "essay",
+        "before": "563db8fc71115c012a141167be73347545fc8261cba8702a08ee20638711d68b",
+        "after": {
+          "q": "Nêu một số ứng dụng của thiết bị thông minh có khả năng nhận dạng hình ảnh trong thực tế và phân tích lợi ích của xe tự hành trong cuộc Cách mạng công nghiệp 4.0.",
+          "hint": "Nhận dạng ảnh hỗ trợ đọc biển số, phân loại ảnh hoặc phát hiện đối tượng. Xe tự hành có thể hỗ trợ điều phối và giảm nguy cơ, nhưng an toàn, môi trường và ùn tắc phụ thuộc thiết kế, triển khai, giám sát và điều kiện thực tế.",
+          "pts": [
+            "Cho ít nhất hai ứng dụng nhận dạng ảnh và nhiệm vụ nhận dạng",
+            "Nêu lợi ích tiềm năng của xe tự hành như hỗ trợ an toàn, điều phối di chuyển",
+            "Nhận ra lợi ích tùy điều kiện, cần kiểm chứng và giám sát con người"
+          ]
+        }
+      },
+      "B02_BS_TLN_01": {
+        "type": "short",
+        "before": "b47bbc9b39fff90599e16b87c25ae8c29e6ce708a20521caaa22e1b29cce38b9",
+        "after": {
+          "q": "Kể tên 4 đóng góp chính của tin học đối với xã hội theo SGK Tin học 10 Kết nối tri thức.",
+          "hint": "Quản lí, tự động hóa, giải quyết các bài toán khoa học kĩ thuật, thay đổi cách thức làm việc của nhiều ngành nghề.",
+          "pts": [
+            "Đáp án/kết quả: Quản lí, tự động hóa, giải quyết các bài toán khoa học kĩ thuật, thay đổi cách thức làm việc của nhiều ngành nghề."
+          ]
+        }
+      },
+      "B02_BS_TLN_02": {
+        "type": "short",
+        "before": "9e72bd43d5a89e9bcd4861c0808aff678c7d910f1eca9796e752078b074d6686",
+        "after": {
+          "q": "Kể tên 3 loại phần mềm tin học văn phòng cơ bản thường dùng trong học tập và công việc.",
+          "hint": "Phần mềm soạn thảo văn bản, phần mềm bảng tính, phần mềm trình chiếu.",
+          "pts": [
+            "Đáp án/kết quả: Phần mềm soạn thảo văn bản, phần mềm bảng tính, phần mềm trình chiếu."
+          ]
+        }
+      },
+      "B02_BS_TL_01": {
+        "type": "essay",
+        "before": "a1a227199cf5b57a7e09df8c0c2aafdbbaf11ab885083f6f0c22f803460303e6",
+        "after": {
+          "q": "Nêu một số thách thức hoặc mặt trái có thể phát sinh khi tin học và thiết bị thông minh phát triển mạnh mẽ, và đề xuất cách ứng xử phù hợp cho học sinh.",
+          "hint": "Mặt trái: nguy cơ lộ lọt dữ liệu cá nhân, lừa đảo trực tuyến, lệ thuộc thiết bị, tin giả, khoảng cách số giữa các vùng miền. Cách ứng xử: bảo vệ mật khẩu/dữ liệu cá nhân, kiểm chứng thông tin, sử dụng thiết bị điều độ phục vụ học tập và tuân thủ pháp luật trên không gian mạng.",
+          "pts": [
+            "Nêu ít nhất ba rủi ro cụ thể về dữ liệu, lừa đảo, lệ thuộc hoặc khoảng cách số",
+            "Ghép mỗi rủi ro với biện pháp tương ứng",
+            "Đề xuất kênh báo cáo và thói quen sử dụng thiết bị có trách nhiệm"
+          ]
+        }
+      }
+    },
+    "ICT10_B03": {
+      "B03_G_TLN_01": {
+        "type": "short",
+        "before": "53aa535689355fe7f403d3d3875734d85eed6918ce2ba3e1ebf94926f8b7baf5",
+        "after": {
+          "q": "Bảng chữ cái tiếng Việt gồm 29 chữ cái. Nếu chỉ tính mỗi chữ cái ở dạng hoa và thường, không tính biến thể dấu thanh và tổ hợp Unicode, có bao nhiêu dạng?",
+          "hint": "58 dạng (29×2).",
+          "pts": [
+            "29×2=58 dạng hoa/thường"
+          ]
+        }
+      },
+      "B03_G_TLN_02": {
+        "type": "short",
+        "before": "3f3c783b7c0e5995d9463aea50d8fb0d6c4cba470b5f56f77a60385c44b21850",
+        "after": {
+          "q": "Xác định mã thập phân trong bảng mã ASCII của các kí tự in hoa: S, G, K.",
+          "hint": "S: 83, G: 71, K: 75",
+          "pts": [
+            "Đáp án/kết quả: S: 83, G: 71, K: 75"
+          ]
+        }
+      },
+      "B03_G_TL_01": {
+        "type": "essay",
+        "before": "5a3a5a7bad6596ebdba0885f25a13ed1190f0d088d0460b612b85a8da5de6c30",
+        "after": {
+          "q": "Theo em, số Căn cước công dân thuộc kiểu dữ liệu số hay kiểu dữ liệu văn bản? Giải thích rõ lí do.",
+          "hint": "Nên lưu định danh ở dạng xâu vì có thể có số 0 đầu, dùng để nhận diện chứ không tính toán, và cần giữ nguyên độ dài. Không dùng dữ liệu định danh thật làm ví dụ.",
+          "pts": [
+            "Xác định số định danh nên lưu dạng xâu khi không dùng tính toán",
+            "Giải thích giữ số 0 đầu và độ dài định danh",
+            "Không đưa số định danh thật vào ví dụ"
+          ]
+        }
+      },
+      "B03_G_TL_02": {
+        "type": "essay",
+        "before": "94dd73ba1991986909aed32e1bf421c8261428d195e013584497663c4f265919",
+        "after": {
+          "q": "Phân biệt ba loại biểu diễn dữ liệu văn bản: kiểu kí tự, kiểu xâu kí tự và kiểu tệp văn bản.",
+          "hint": "Ký tự là một đơn vị văn bản; xâu là dãy ký tự; tệp văn bản lưu dữ liệu theo mã hóa xác định. UTF-8 có độ dài mã hóa biến đổi, không phải mỗi ký tự luôn một byte.",
+          "pts": [
+            "Ký tự: đơn vị văn bản riêng lẻ",
+            "Xâu: dãy ký tự có thể tìm, cắt, ghép",
+            "Tệp văn bản: dữ liệu lưu lâu dài với mã hóa xác định; không mặc định mỗi ký tự một byte"
+          ]
+        }
+      },
+      "B03_BS_TLN_01": {
+        "type": "short",
+        "before": "727d7941fb9b9bc15a4c89058c9c2afdf2c8318ca043e7c656c453ede89edb72",
+        "after": {
+          "q": "Cho chuỗi kí tự 'TINHOC'. Nếu mã hóa bằng bảng mã ASCII chuẩn (mỗi kí tự 1 byte), chuỗi này chiếm bao nhiêu bit trong bộ nhớ?",
+          "hint": "48",
+          "pts": [
+            "Đáp án/kết quả: 48"
+          ]
+        }
+      },
+      "B03_BS_TL_01": {
+        "type": "essay",
+        "before": "e9f7582c2532b105e5fd6353ec1dcf6e00503eb13636994b83f6c46f8b760e88",
+        "after": {
+          "q": "Vì sao Unicode và mã hóa UTF-8 thường phù hợp hơn các bảng mã 8-bit riêng lẻ khi trao đổi văn bản đa ngữ?",
+          "hint": "Bảng mã 8-bit biểu diễn tối đa 256 giá trị mã; phần mềm cũ có thể diễn giải cùng byte theo bảng mã khác nhau. Unicode quy định ký tự; UTF-8 mã hóa các mã Unicode thành byte. Tệp cũ cần chuyển đổi đúng mã nguồn.",
+          "pts": [
+            "Nêu giới hạn 256 giá trị của bảng mã 8-bit",
+            "Phân biệt Unicode là hệ thống ký tự, UTF-8 là một cách mã hóa",
+            "Giải thích lợi ích trao đổi đa ngữ và vẫn cần xác định mã của tệp cũ"
+          ]
+        }
+      }
+    },
+    "ICT10_B04": {
+      "B04_G_TLN_01": {
+        "type": "short",
+        "before": "8d3af0a30c78bb857800158142bf2069638eb748fd45ca652b17e4c5bfe61783",
+        "after": {
+          "q": "Đổi các số sau từ hệ thập phân sang hệ nhị phân: a) 13; b) 155; c) 76.",
+          "hint": "a) 1101; b) 10011011; c) 1001100",
+          "pts": [
+            "Đáp án/kết quả: a) 1101; b) 10011011; c) 1001100"
+          ]
+        }
+      },
+      "B04_G_TLN_02": {
+        "type": "short",
+        "before": "9c859d5a8ec596d4ee8d46df1df72afd1fd14a6a0b8c02bfb7a0e3598021c3c4",
+        "after": {
+          "q": "Đổi các số sau từ hệ nhị phân sang hệ thập phân: a) 110011; b) 10011011; c) 1001110.",
+          "hint": "a) 51; b) 155; c) 78",
+          "pts": [
+            "Đáp án/kết quả: a) 51; b) 155; c) 78"
+          ]
+        }
+      },
+      "B04_G_TLN_03": {
+        "type": "short",
+        "before": "5d58a46997c2a5a5408e03b39b7b34cb94b983405460f125c1255ad42242f254",
+        "after": {
+          "q": "Thực hiện phép tính sau rồi đổi kết quả ra hệ nhị phân: a) 250 + 175; b) 75 + 112; c) 15 × 6.",
+          "hint": "a) 110101001; b) 10111011; c) 1011010",
+          "pts": [
+            "Đáp án/kết quả: a) 110101001; b) 10111011; c) 1011010"
+          ]
+        }
+      },
+      "B04_G_TL_01": {
+        "type": "essay",
+        "before": "d5085ce2ae09bff0e216604a02b368a414cf9de057389fef12d03026f26bf768",
+        "after": {
+          "q": "Trình bày cách lập mã bù 2 của một số nhị phân và nêu công dụng của mã bù 2 trong máy tính.",
+          "hint": "Với độ rộng bit xác định, đảo bit rồi cộng 1, bỏ bit nhớ vượt độ rộng. Bù hai biểu diễn số nguyên có dấu và hỗ trợ cộng/trừ; cần chú ý tràn số và phạm vi biểu diễn.",
+          "pts": [
+            "Chọn độ rộng bit cố định và biểu diễn hợp lệ",
+            "Đảo mọi bit rồi cộng 1, bỏ bit nhớ vượt độ rộng",
+            "Giải thích biểu diễn số âm và thực hiện cộng/trừ, chú ý tràn số"
+          ]
+        }
+      },
+      "B04_G_TL_02": {
+        "type": "essay",
+        "before": "5a86ab8498ad448022e3f310848bac3451bb054666988f87800e79a7a0c219f6",
+        "after": {
+          "q": "Trình bày quy trình chuyển đổi phần nguyên và phần lẻ của một số từ hệ thập phân sang hệ nhị phân.",
+          "hint": "Phần nguyên: chia liên tiếp cho 2 lấy phần dư, dừng khi thương bằng 0 rồi viết các số dư theo thứ tự từ dưới lên. Phần lẻ: nhân liên tiếp với 2, lấy phần nguyên của tích làm bit nhị phân theo thứ tự từ trên xuống, tiếp tục nhân phần lẻ mới với 2 đến khi phần lẻ bằng 0 hoặc đạt độ chính xác mong muốn.",
+          "pts": [
+            "Phần nguyên chia 2, đọc số dư từ sau về trước",
+            "Phần lẻ nhân 2, lấy phần nguyên theo thứ tự",
+            "Dừng khi phần lẻ bằng 0 hoặc đủ độ chính xác; cho phép biểu diễn gần đúng"
+          ]
+        }
+      },
+      "B04_BS_TLN_01": {
+        "type": "short",
+        "before": "5bf5a1d1c5d98483d4414f0a5156d812dfdd478faeedff40c1b85669b9620906",
+        "after": {
+          "q": "Đổi số 97₁₀ sang hệ nhị phân.",
+          "hint": "1100001",
+          "pts": [
+            "Đáp án/kết quả: 1100001"
+          ]
+        }
+      },
+      "B04_BS_TL_01": {
+        "type": "essay",
+        "before": "0b36202e404986ed1197c1cd1ff2b2da99c776b170513686e3c9f1e9f7c23364",
+        "after": {
+          "q": "Mô tả 3 bước của quy trình máy tính thực hiện một phép tính số học đối với hai số nhập vào từ hệ thập phân (ví dụ 26 + 27).",
+          "hint": "Bước 1: Đổi các toán hạng từ hệ thập phân sang hệ nhị phân (26 -> 11010₂, 27 -> 11011₂). Bước 2: Thực hiện phép cộng trong hệ nhị phân (11010₂ + 11011₂ = 110101₂). Bước 3: Đổi kết quả nhị phân về hệ thập phân để hiển thị (110101₂ -> 53).",
+          "pts": [
+            "Chuyển 26 thành 11010 và 27 thành 11011",
+            "Cộng nhị phân được 110101",
+            "Đổi về 53 trong hệ thập phân"
+          ]
+        }
+      }
+    },
+    "ICT10_B05": {
+      "B05_G_TLN_01": {
+        "type": "short",
+        "before": "a667e7eb0a52e697b667aa063990f0a6e512d13e6a66e62057cbcf2591517574",
+        "after": {
+          "q": "Cho biểu thức logic: A AND (NOT B). Nếu A = True và B = True thì giá trị của biểu thức là gì?",
+          "hint": "False",
+          "pts": [
+            "Đáp án/kết quả: False"
+          ]
+        }
+      },
+      "B05_G_TL_01": {
+        "type": "essay",
+        "before": "58031ebd15895de016f7ff11abb8cafaffef07eb1bcbb6ca4e17f431c6e1b1da",
+        "after": {
+          "q": "Giải thích tại sao biểu thức 'p AND NOT p' luôn bằng 0 (Sai), còn 'p OR NOT p' luôn bằng 1 (Đúng) với mọi giá trị của p.",
+          "hint": "Nếu p = 1 thì NOT p = 0; nếu p = 0 thì NOT p = 1. Do đó, trong phép AND luôn có 1 toán hạng bằng 0 nên 1 AND 0 = 0 AND 1 = 0. Trong phép OR luôn có 1 toán hạng bằng 1 nên 1 OR 0 = 0 OR 1 = 1.",
+          "pts": [
+            "Xét p=0 và p=1, xác định NOT p",
+            "AND cho 0 ở cả hai dòng",
+            "OR cho 1 ở cả hai dòng"
+          ]
+        }
+      },
+      "B05_G_TL_02": {
+        "type": "essay",
+        "before": "ee8b4e43d476a3bd52cd2c091f6a927bca304e46e18f5817a2e9f61068501bd9",
+        "after": {
+          "q": "Cho mạch điện có hai công tắc K1, K2 (đóng = 1, mở = 0) và bóng đèn (sáng = 1, tắt = 0). Viết biểu thức logic biểu diễn trạng thái đèn trong hai trường hợp: a) K1, K2 mắc nối tiếp; b) K1, K2 mắc song song.",
+          "hint": "a) Mắc nối tiếp: Đèn = K1 AND K2 (chỉ sáng khi cả hai cùng đóng). b) Mắc song song: Đèn = K1 OR K2 (sáng khi ít nhất một công tắc đóng, chỉ tắt khi cả hai cùng mở).",
+          "pts": [
+            "Nối tiếp: K1 AND K2, chỉ sáng khi cả hai đóng",
+            "Song song: K1 OR K2, sáng nếu có ít nhất một công tắc đóng"
+          ]
+        }
+      },
+      "B05_BS_TLN_01": {
+        "type": "short",
+        "before": "8cc93a16721765eeecc98d77d73092eb2ea9081c5b3c529c1391afd5651c018c",
+        "after": {
+          "q": "Tính giá trị (0 hoặc 1) của biểu thức: NOT (1 OR 0) AND 1.",
+          "hint": "0",
+          "pts": [
+            "Đáp án/kết quả: 0"
+          ]
+        }
+      },
+      "B05_BS_TLN_02": {
+        "type": "short",
+        "before": "48e6f3acc194402c89e16ff9d60232701fa0b8b85736635b8d67e5f903b6402c",
+        "after": {
+          "q": "Một biểu thức logic gồm 3 biến p, q, r độc lập thì bảng chân trị đầy đủ của nó có bao nhiêu dòng?",
+          "hint": "8",
+          "pts": [
+            "Đáp án/kết quả: 8"
+          ]
+        }
+      },
+      "B05_BS_TL_01": {
+        "type": "essay",
+        "before": "f325ec601f73cc55e326767aa2ed036d0da4ceb4aa8b23c58afe1a9a7cd9aea4",
+        "after": {
+          "q": "Viết biểu thức logic mô tả điều kiện một năm N (số nguyên dương) là năm nhuận theo dương lịch: chia hết cho 400, hoặc chia hết cho 4 nhưng không chia hết cho 100.",
+          "hint": "(N chia hết cho 400) OR ((N chia hết cho 4) AND NOT (N chia hết cho 100)). Trong Python: (N % 400 == 0) or (N % 4 == 0 and N % 100 != 0).",
+          "pts": [
+            "Biểu diễn điều kiện chia hết 400",
+            "OR với điều kiện chia hết 4 AND không chia hết 100",
+            "Kiểm tra 2000 đúng, 1900 sai, 2024 đúng"
+          ]
+        }
+      }
+    },
+    "ICT10_B06": {
+      "B06_G_TLN_01": {
+        "type": "short",
+        "before": "f7069d231f48df14a5a79c2af61460f48d629e0a69188951db489207bb817194",
+        "after": {
+          "q": "Một bảng quảng cáo LED đơn sắc (mỗi bóng LED chỉ có hai trạng thái tắt hoặc sáng) được xem như một ảnh bitmap mà mỗi bóng LED là một điểm ảnh. Độ sâu màu của ảnh này là bao nhiêu bit?",
+          "hint": "1",
+          "pts": [
+            "Đáp án/kết quả: 1"
+          ]
+        }
+      },
+      "B06_G_TLN_02": {
+        "type": "short",
+        "before": "4d5e776283996fb5a8b3bfefd20bc855a022f87d8c71c79a066445f52527b36e",
+        "after": {
+          "q": "Nhạc CD có tốc độ bit 1411 Kb/s. Một đĩa CD dung lượng 650 MB (với 1 MB = 1024 KB, 1 KB = 8 Kb) có thể lưu trữ khoảng bao nhiêu phút nhạc (làm tròn đến hàng đơn vị)?",
+          "hint": "63",
+          "pts": [
+            "Đáp án/kết quả: 63"
+          ]
+        }
+      },
+      "B06_G_TL_01": {
+        "type": "essay",
+        "before": "fe7243d463a283700739a5bb2b882d7548caba9860df9261612bb722fd811689",
+        "after": {
+          "q": "Khi tải nhạc trực tuyến thường có các lựa chọn chất lượng 128 kbps, 320 kbps hoặc Lossless. Hãy giải thích ý nghĩa của các thông số này.",
+          "hint": "128/320 kbps là tốc độ bit; cùng codec và điều kiện, tốc độ cao thường tạo tệp lớn và có thể giảm mất mát. Lossless khôi phục chính xác dữ liệu âm thanh số đã nén, không bảo đảm chất lượng bản thu gốc.",
+          "pts": [
+            "Giải thích 128 và 320 kbps là bit trên giây, không phải tần số lấy mẫu",
+            "Cùng codec và điều kiện, bitrate cao thường tốn dung lượng hơn, chất lượng có thể tốt hơn",
+            "Lossless khôi phục mẫu số gốc, không bảo đảm bản thu gốc chất lượng cao"
+          ]
+        }
+      },
+      "B06_G_TL_02": {
+        "type": "essay",
+        "before": "4ec7f32d18ef925f5f89fefc4b3e390551bd3dd668874fd64f80c23483e4249f",
+        "after": {
+          "q": "So sánh đặc điểm và mục đích sử dụng của 3 định dạng ảnh bitmap phổ biến: .bmp, .jpeg và .png.",
+          "hint": "BMP là định dạng raster, thường không nén nhưng có biến thể nén; JPEG thường nén mất mát, phù hợp ảnh chụp; PNG nén không mất mát và hỗ trợ alpha. Chọn theo mục đích và kích thước.",
+          "pts": [
+            "BMP thường lưu raster không nén hoặc có kiểu nén",
+            "JPEG mất mát, phù hợp ảnh chụp; PNG không mất mát và hỗ trợ alpha",
+            "Chọn theo yêu cầu nét, dung lượng và độ trong suốt"
+          ]
+        }
+      },
+      "B06_BS_TLN_01": {
+        "type": "short",
+        "before": "d7e6e774cb389ed619bace01e8b7e404e3b1d7fff68b52daf8df11d2093e585f",
+        "after": {
+          "q": "Một ảnh màu 24 bit có kích thước 800 × 600 pixel chưa nén chiếm bao nhiêu byte?",
+          "hint": "1440000",
+          "pts": [
+            "Đáp án/kết quả: 1440000"
+          ]
+        }
+      },
+      "B06_BS_TL_01": {
+        "type": "essay",
+        "before": "46de6842671180005efc335b90eb0dc3042bf03d65a229a882e311bfa36614eb",
+        "after": {
+          "q": "Giải thích tại sao khi tăng chu kì lấy mẫu trong quá trình số hóa âm thanh thì dung lượng tệp giảm nhưng chất lượng âm thanh lại suy giảm.",
+          "hint": "Tăng chu kỳ làm giảm tần số mẫu. Với độ sâu bit và số kênh không đổi, giảm dữ liệu thô mỗi giây; có thể mất thành phần tần số cao hoặc gây aliasing nếu không lọc thích hợp.",
+          "pts": [
+            "Chu kỳ tăng làm tần số lấy mẫu giảm",
+            "Cùng độ sâu bit và số kênh, lượng dữ liệu thô giảm",
+            "Có thể mất thông tin tần số; nêu vai trò giới hạn băng tần và chống aliasing"
+          ]
+        }
+      }
+    },
+    "ICT10_B13": {
+      "B13_GOC_TLN_01": {
+        "type": "short",
+        "before": "01c632e2dcaaa0a804e53f93264b6c0f63274406411db074d355ab96c5264961",
+        "after": {
+          "q": "Nếu trên hình vẽ có sẵn một hình sao 5 cánh nhọn, em cần thay đổi tham số nào trên thanh điều khiển thuộc tính để các đỉnh ngôi sao trở nên cong?",
+          "hint": "Rounded",
+          "pts": [
+            "Đáp án/kết quả: Rounded"
+          ]
+        }
+      },
+      "B13_GOC_TLN_02": {
+        "type": "short",
+        "before": "5bf3ecb4f1123cff6310b32644801c11a8b84fec25464fdfdb226e712255d314",
+        "after": {
+          "q": "Trong hộp thoại Fill and Stroke, để thiết lập màu tô cho phần bên trong đối tượng ta chọn thẻ nào?",
+          "hint": "Fill",
+          "pts": [
+            "Đáp án/kết quả: Fill"
+          ]
+        }
+      },
+      "B13_GOC_TL_01": {
+        "type": "essay",
+        "before": "2428e6a5be795a773afcbb1ff1346f3ba3b0b7727f9c848ceebf74aef70c3875",
+        "after": {
+          "q": "Hãy nêu các bước thực hiện để vẽ hình đám mây từ các hình tròn bằng phép ghép hình trong Inkscape.",
+          "hint": "Bước 1: Dùng công cụ hình tròn/elip vẽ nhiều hình tròn kích thước khác nhau xếp chồng lên nhau tạo dáng đám mây (và có thể thêm hình chữ nhật làm đáy phẳng). Bước 2: Chọn tất cả các hình đã vẽ (kéo thả vùng chọn hoặc giữ Shift nháy chọn từng hình). Bước 3: Chọn Path -> Union (Ctrl + +) để hợp nhất thành một đối tượng đám mây duy nhất, sau đó tô màu và bỏ/chỉnh viền.",
+          "pts": [
+            "Vẽ các hình tròn chồng nhau và đáy nếu cần",
+            "Chọn toàn bộ rồi dùng Path > Union tạo một đường hợp",
+            "Kiểm tra hình kín, đặt Fill và Stroke theo yêu cầu"
+          ]
+        }
+      },
+      "B13_GOC_TL_02": {
+        "type": "essay",
+        "before": "5ae29c729f24b4b00b25dd8d2a7c536e08de1ca0b85313b7981d032888baf250",
+        "after": {
+          "q": "Hãy nêu quy trình 3 phần (vỏ, ruột, hạt) để vẽ miếng dưa hấu bằng các phép ghép hình và tô màu trong Inkscape.",
+          "hint": "1) Vỏ: Vẽ hình tròn xanh lá và hình chữ nhật rộng hơn đường kính che nửa trên, chọn cả hai và thực hiện Path -> Difference để cắt thành nửa hình tròn. 2) Ruột: Nhân bản (Duplicate) phần vỏ, thu nhỏ lại và tô màu đỏ (có thể dùng Gradient). 3) Hạt: Hợp (Union) một hình tam giác đã bo tròn (Rounded) với một hình tròn nhỏ, tô màu nâu rồi nhân bản, xoay và đặt lên phần ruột.",
+          "pts": [
+            "Tạo nửa hình tròn bằng Difference, hình cắt ở trên",
+            "Nhân bản và thu nhỏ ruột để còn viền vỏ, tô đỏ",
+            "Tạo hạt từ hình đường, nhân bản và bố trí không che viền"
+          ]
+        }
+      },
+      "B13_BS_TLN_01": {
+        "type": "short",
+        "before": "3f31848a06176ae4a985beb3b5fb33d13419a47327d4164049474e0202cfe7f6",
+        "after": {
+          "q": "Trong công cụ vẽ hình sao của Inkscape, tham số nào xác định tỉ lệ giữa bán kính trong và bán kính ngoài của cánh sao?",
+          "hint": "Spoke ratio",
+          "pts": [
+            "Đáp án/kết quả: Spoke ratio"
+          ]
+        }
+      },
+      "B13_BS_TLN_02": {
+        "type": "short",
+        "before": "08a786159175a1e5049c1ac5cce415f9412d18b2c33d502a1e44c9ac52f813e0",
+        "after": {
+          "q": "Tổ hợp phím tắt nào dùng để mở nhanh hộp thoại Fill and Stroke trong Inkscape?",
+          "hint": "Ctrl + Shift + F",
+          "pts": [
+            "Đáp án/kết quả: Ctrl + Shift + F"
+          ]
+        }
+      },
+      "B13_BS_TLN_03": {
+        "type": "short",
+        "before": "a2ec50a8327feab737e136fd4fbc0b86cc09e36c9be10dbd86f1530cf45c1423",
+        "after": {
+          "q": "Để tạo hình trăng khuyết từ hai hình tròn chồng lệch nhau, em sử dụng phép ghép nào trong bảng chọn Path?",
+          "hint": "Difference (Phép hiệu)",
+          "pts": [
+            "Đáp án/kết quả: Difference (Phép hiệu)"
+          ]
+        }
+      },
+      "B13_BS_TL_01": {
+        "type": "essay",
+        "before": "3671a9ffe832ff5519a57a2e69660d68352f7dc27cbc6cafdac2828c41a90a5d",
+        "after": {
+          "q": "Phân biệt sự khác nhau giữa phép chia (Division) và phép cắt (Cut Path) trong Inkscape khi áp dụng lên hai hình tròn chồng lên nhau.",
+          "hint": "- Phép chia (Division, Ctrl + /): Cắt hình lớp dưới thành các hình khối kín riêng biệt dọc theo đường viền của hình lớp trên; các phần mới vẫn giữ màu tô ban đầu và có thể tách rời, tô màu khác nhau. - Phép cắt (Cut Path, Ctrl + Alt + /): Chỉ cắt đường viền của hình lớp dưới tại các giao điểm với viền hình lớp trên thành các đoạn nét hở, đồng thời xóa bỏ màu tô của hình lớp dưới.",
+          "pts": [
+            "Division chia đối tượng dưới thành các vùng kín theo đường cắt",
+            "Cut Path cắt đường thành đoạn, không giữ phần tô như Division",
+            "Thử tách kết quả và đối chiếu số vùng/đường; lưu bản gốc"
+          ]
+        }
+      }
+    },
+    "ICT10_B14": {
+      "B14_GOC_TLN_01": {
+        "type": "short",
+        "before": "8e61ae28bc935f397d047d17e55590d5c8f788606e217d1612e52b4e66d4d023",
+        "after": {
+          "q": "Trong Inkscape, điểm neo góc (corner node) thường được kí hiệu trên màn hình bằng hình gì?",
+          "hint": "Hình thoi",
+          "pts": [
+            "Đáp án/kết quả: Hình thoi"
+          ]
+        }
+      },
+      "B14_GOC_TLN_02": {
+        "type": "short",
+        "before": "04d4f22ccff05a698bcb41c4936798f6a75af6bb098714bcbbf3ae5d7504ebe0",
+        "after": {
+          "q": "Để tinh chỉnh đối tượng đường sau khi vẽ, ta dựa vào điểm neo, điểm chỉ hướng và yếu tố nào nữa?",
+          "hint": "Đường chỉ hướng",
+          "pts": [
+            "Đáp án/kết quả: Đường chỉ hướng"
+          ]
+        }
+      },
+      "B14_GOC_TL_01": {
+        "type": "essay",
+        "before": "915f1cd9899f0e59ee5877136c1cac69b176f7f936c62213453e335b03637c2a",
+        "after": {
+          "q": "Để vẽ một hình chữ nhật góc tròn có tính chất hình học ổn định khi co giãn, em nên dùng công cụ nào? Giải thích tại sao.",
+          "hint": "Nên dùng công cụ vẽ hình chữ nhật trên hộp công cụ, sau đó kéo chỉnh góc bo (Rx, Ry) bằng công cụ tinh chỉnh hoặc thanh thuộc tính. Vì hình chữ nhật là hình khối xác định bởi tính chất toán học chặt chẽ nên khi biến đổi kích thước, các cạnh vẫn vuông góc và góc bo giữ nguyên đặc trưng, trong khi vẽ bằng Pen sẽ khó đảm bảo độ chính xác.",
+          "pts": [
+            "Chọn Rectangle thay vì vẽ tự do bằng Pen",
+            "Chỉnh Rx/Ry hoặc tay nắm bo góc",
+            "Kiểm tra cạnh vuông và bán kính sau thay đổi kích thước"
+          ]
+        }
+      },
+      "B14_GOC_TL_02": {
+        "type": "essay",
+        "before": "b28467fef0f952e4680df6ddc6853cc10332b6853440176e9133d6b62ff48af9",
+        "after": {
+          "q": "Nêu cách tạo một đoạn văn bản uốn lượn theo đường cong mà không làm lộ đường dẫn trên bản vẽ cuối cùng.",
+          "hint": "Bước 1: Dùng công cụ Pen vẽ đường cong mong muốn. Bước 2: Dùng công cụ Text nhập đoạn văn bản cần trình bày. Bước 3: Chọn cả đối tượng văn bản và đường cong, chọn lệnh Text -> Put on Path. Bước 4: Chọn riêng đường cong (có thể chọn qua tab Objects hoặc nháy chọn trực tiếp) và bỏ màu vẽ (Stroke = None trong Fill and Stroke hoặc Shift + nháy vào ô dấu X trên Palette) để ẩn đường dẫn.",
+          "pts": [
+            "Vẽ path và tạo văn bản là hai đối tượng",
+            "Chọn cả hai, Text > Put on Path",
+            "Bỏ nét vẽ và màu tô của đường dẫn nếu cần, kiểm tra chữ vẫn bám đường"
+          ]
+        }
+      },
+      "B14_BS_TLN_01": {
+        "type": "short",
+        "before": "0d386010cdc6bf7778346ba5f7c004476e8fcb0aecdfec20cfa749a2e5132b88",
+        "after": {
+          "q": "Khi dùng công cụ Pen vẽ đường gấp khúc, nhấn phím gì trên bàn phím để kết thúc đường vẽ hiện tại?",
+          "hint": "Enter",
+          "pts": [
+            "Đáp án/kết quả: Enter"
+          ]
+        }
+      },
+      "B14_BS_TLN_02": {
+        "type": "short",
+        "before": "b06e82153087c912ddcde1b8e5a07b47ad91cb3b6c09530ee0d22be7675699c9",
+        "after": {
+          "q": "Khi sử dụng công cụ chỉnh sửa điểm neo (Node tool), loại điểm neo nào có hai đường chỉ hướng luôn thẳng hàng nhau tạo nét cong mượt mà?",
+          "hint": "Điểm neo trơn (Smooth node)",
+          "pts": [
+            "Đáp án/kết quả: Điểm neo trơn (Smooth node)"
+          ]
+        }
+      },
+      "B14_BS_TL_01": {
+        "type": "essay",
+        "before": "51c29396700b7bd7a0c8122286f02aee40d1bda905512e7c6d25ae0ac3633e22",
+        "after": {
+          "q": "Trình bày sự khác biệt giữa điểm neo trơn (Smooth node) và điểm neo góc (Corner node) về mặt hình học, kí hiệu nhận biết và ứng dụng khi vẽ đối tượng trong Inkscape.",
+          "hint": "Node trơn có các tay nắm thẳng hàng theo tiếp tuyến (độ dài có thể khác nhau); node góc cho phép hướng tay nắm độc lập. Hình dạng ký hiệu tùy chế độ/phiên bản; thường node góc hình thoi. Ví dụ cạnh cong và đỉnh nhọn.",
+          "pts": [
+            "Node trơn có hướng tiếp tuyến thẳng hàng",
+            "Node góc cho phép hai tay nắm độc lập, tạo góc gấp",
+            "Cho ví dụ đường cong lá và đỉnh nhọn; hình hiển thị node có thể tùy phiên bản"
+          ]
+        }
+      }
+    },
+    "ICT10_B15": {
+      "B15_GOC_TLN_01": {
+        "type": "short",
+        "before": "3f1d74121364b586cb11d8aa06d4d2cc36c6345764138d64f8a8a22a2694c71f",
+        "after": {
+          "q": "Trong Bài 15, sản phẩm thực hành tổng hợp yêu cầu thiết kế tờ rơi quảng bá cho sự kiện gì?",
+          "hint": "Hội chợ sách",
+          "pts": [
+            "Đáp án/kết quả: Hội chợ sách"
+          ]
+        }
+      },
+      "B15_GOC_TLN_02": {
+        "type": "short",
+        "before": "aa2647b614bfe3e5f9f1797fc91044c5d2d38cad83f71be7375dee632e6f3a8f",
+        "after": {
+          "q": "Định dạng đồ họa điểm ảnh phổ biến mà Inkscape xuất ra ở nhiệm vụ cuối cùng để đăng tải hoặc in ấn là gì?",
+          "hint": "PNG",
+          "pts": [
+            "Đáp án/kết quả: PNG"
+          ]
+        }
+      },
+      "B15_GOC_TL_01": {
+        "type": "essay",
+        "before": "05ba7d196a5beb8d1746fe1bce95b11a911c0abc0e53b801200ef1d2577e29c4",
+        "after": {
+          "q": "Hãy liệt kê 7 nhiệm vụ chính để hoàn thiện sản phẩm tờ rơi quảng bá Hội chợ sách trong Bài 15.",
+          "hint": "1) Vẽ nền (dùng hình chữ nhật phủ trang và tô màu chuyển sắc/Gradient). 2) Vẽ dây cờ tam giác. 3) Vẽ sách và giá sách. 4) Nhập các đoạn văn bản (tên sự kiện, thời gian, địa điểm, ưu đãi). 5) Vẽ bóng hội thoại. 6) Vẽ đoạn nét đứt ngăn cách giữa thời gian và địa điểm. 7) Xuất sản phẩm hoàn thiện ra định dạng đồ họa điểm ảnh (PNG).",
+          "pts": [
+            "Tạo nền, dây cờ, hình sách/giá sách",
+            "Thêm nội dung tên sự kiện, thời gian, địa điểm, ưu đãi",
+            "Tạo bóng hội thoại và nét đứt phân cách",
+            "Kiểm tra và xuất PNG, giữ SVG"
+          ]
+        }
+      },
+      "B15_GOC_TL_02": {
+        "type": "essay",
+        "before": "bfb89a74734f1387c0308557495d90e271c8a4de73f6fb20c84eaeae32f66c14",
+        "after": {
+          "q": "Nêu những yếu tố cần lưu ý khi lựa chọn màu sắc và bố cục để hoàn thiện một tờ rơi hoặc thiệp chúc mừng trong Inkscape.",
+          "hint": "- Màu sắc: Phối màu hài hòa theo chủ đề (không dùng quá nhiều màu sặc sỡ gây rối mắt), đảm bảo độ tương phản giữa màu chữ và màu nền để dễ đọc. - Bố cục: Phân cấp thông tin rõ ràng (tiêu đề lớn nổi bật, thời gian/địa điểm/ưu đãi sắp xếp cân đối), căn lề và giãn cách đều nhau bằng Align and Distribute, giữ khoảng trống hợp lý xung quanh viền trang.",
+          "pts": [
+            "Chọn bảng màu hợp chủ đề và đủ tương phản chữ/nền",
+            "Phân cấp tiêu đề, thông tin chính và phụ",
+            "Căn lề và khoảng trống nhất quán; kiểm tra ở kích thước xuất"
+          ]
+        }
+      },
+      "B15_BS_TLN_01": {
+        "type": "short",
+        "before": "62c4dabc33c00e3dd5ee6bd1ddb9516df5a3c0bfa1050b96c5183745d941e796",
+        "after": {
+          "q": "Tổ hợp phím tắt nào dùng để nhóm (Group) nhiều đối tượng đồ họa thành một nhóm trong Inkscape?",
+          "hint": "Ctrl + G",
+          "pts": [
+            "Đáp án/kết quả: Ctrl + G"
+          ]
+        }
+      },
+      "B15_BS_TLN_02": {
+        "type": "short",
+        "before": "c2f46d6f15904a532099c8f1e31b925de8abccffbdc30e3105ac38ba3be0be0e",
+        "after": {
+          "q": "Trong hộp thoại Export PNG Image, chế độ nào chỉ xuất đúng phần bản vẽ nằm trong khung trang thiết kế?",
+          "hint": "Page",
+          "pts": [
+            "Đáp án/kết quả: Page"
+          ]
+        }
+      },
+      "B15_BS_TL_01": {
+        "type": "essay",
+        "before": "01bfc6825208708f7aa7553feb375b8aadf5c5d9eebdcd08c036ddbd75d16a95",
+        "after": {
+          "q": "So sánh sự khác nhau giữa tệp lưu gốc (.svg) và tệp xuất bản (.png) của cùng một sản phẩm thiết kế trong Inkscape. Khi nào nên dùng định dạng nào?",
+          "hint": "SVG có thể lưu cấu trúc vector và ảnh nhúng, thuận tiện chỉnh sửa; PNG là raster với độ phân giải xác định. SVG thuần vector co giãn sắc nét; ảnh raster nhúng vẫn giới hạn độ phân giải. Lưu nguồn SVG và xuất PNG phù hợp mục đích.",
+          "pts": [
+            "SVG giữ cấu trúc đối tượng có thể chỉnh sửa",
+            "PNG raster, độ phân giải hữu hạn",
+            "Chọn SVG lưu nguồn, PNG chia sẻ/xuất theo kích thước"
+          ]
+        }
+      }
+    }
+  }
+}

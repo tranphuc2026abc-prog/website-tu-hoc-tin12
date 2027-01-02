@@ -23,3 +23,6 @@ test('random practice deduplicates within the requested year', () => {
     }
   }
 });
+
+// Independent synthetic negative cases also run in the existing graduation CI command.
+require('./graduation-guard.test.cjs');

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Thẩm định đúng/sai và tự luận · PKS</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#16253b;background:#f1f5f9;line-height:1.55}*{box-sizing:border-box}body{margin:0}header{background:#173353;color:#fff;padding:1.1rem 0}header strong{font-size:1.15rem}header div,main{max-width:1040px;margin:auto;padding:0 1.1rem}main{padding-top:1.4rem;padding-bottom:3rem}h1{font-size:1.65rem;line-height:1.25}h2{font-size:1.2rem;margin:.1rem 0 .7rem}p{margin:.5rem 0}.panel{background:white;border:1px solid #d4dce6;border-radius:12px;padding:1.2rem;margin:1rem 0}.row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:flex-end}.field{display:grid;gap:.3rem;flex:1;min-width:150px}label{font-weight:600}input,select,textarea,button{font:inherit}input:not([type=checkbox]),select,textarea{max-width:100%;min-width:0;width:100%;padding:.55rem;border:1px solid #97a7b8;border-radius:6px;background:#fff;color:#16253b}textarea{min-height:90px;resize:vertical}button{border:1px solid #97a7b8;border-radius:8px;background:#fff;color:#19334f;padding:.55rem .85rem;cursor:pointer}button.primary{background:#125f99;color:white;border-color:#125f99}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,input:focus,select:focus,textarea:focus{outline:3px solid #619df2;outline-offset:2px}.notice{border-left:4px solid #be7b16;background:#fff6df;padding:.75rem .9rem}.muted{color:#4d5c70;font-size:.95rem}.metrics{display:flex;gap:1.4rem;flex-wrap:wrap;margin:1rem 0}.metric{min-width:92px}.metric b{font-size:1.65rem;display:block;line-height:1.1;font-variant-numeric:tabular-nums}.badge{display:inline-block;background:#e4edf8;color:#173353;padding:.25rem .55rem;border-radius:5px}.options{list-style:none;margin:1rem 0;padding:0;display:grid;gap:.55rem}.options li{border:1px solid #d4dce6;border-radius:7px;padding:.7rem;overflow-wrap:anywhere}.options li.correct{border-color:#278444;background:#e6f4ec}.source{white-space:pre-wrap;overflow-wrap:anywhere}.pager{display:flex;gap:.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap}.decision{display:flex;gap:8px;flex-wrap:wrap;margin-top:1rem}.ok{color:#186438}.error{color:#a32216}progress{width:100%;height:10px;accent-color:#125f99}code{white-space:pre-wrap;overflow-wrap:anywhere}[hidden]{display:none!important}@media(max-width:480px){header div,main{padding-inline:.75rem}.panel{padding:.9rem}.field{min-width:130px}.row>*{max-width:100%}}
+</style>
+</head>
+<body>
+<header><div><strong>PKS · Thẩm định học liệu Tin học</strong></div></header>
+<main>
+  <h1>Rà soát câu đúng/sai và tự luận</h1>
+  <p class="notice">Công cụ nội bộ, không phải hệ thống ký duyệt. Các câu nháp chưa được phát hành. Đối chiếu kiến thức, đáp án, mức độ nhận thức và PPCT trước khi duyệt từng câu. Không tải dữ liệu lên máy chủ.</p>
+  <section class="panel" aria-label="Nạp dữ liệu">
+    <div class="row">
+      <label class="field">Tệp JSON câu hỏi nháp<input id="files" type="file" multiple accept=".json,application/json"></label>
+      <label class="field">Tên/mã người thẩm định (tự khai)<input id="reviewer" maxlength="100" placeholder="Nhập mã hoặc họ tên"></label>
+    </div>
+    <div class="row" style="margin-top:.7rem">
+      <label class="field">Nạp biên bản đã lưu (tùy chọn)<input id="receipt" type="file" accept=".json,application/json"></label>
+      <button id="export" type="button" class="primary" disabled>Xuất biên bản thẩm định</button>
+    </div>
+    <p id="status" class="muted" role="status" aria-live="polite">Chọn các tệp câu hỏi để bắt đầu.</p>
+  </section>
+  <section class="panel" id="workspace" hidden>
+    <div class="metrics">
+      <div class="metric"><b id="total">0</b>Tổng số</div><div class="metric"><b id="approved">0</b>Duyệt</div><div class="metric"><b id="revise">0</b>Cần sửa</div><div class="metric"><b id="reject">0</b>Loại</div><div class="metric"><b id="pending">0</b>Chờ</div>
+    </div>
+    <progress id="progress" value="0" max="1" aria-label="Tiến độ thẩm định"></progress>
+    <div class="row" style="margin-top:1rem">
+      <label class="field">Bài học<select id="lesson"></select></label>
+      <label class="field">Dạng câu<select id="level"><option value="all">Tất cả</option><option value="tf">Đúng/sai</option><option value="essay">Tự luận</option></select></label>
+      <label class="field">Trạng thái<select id="filter"><option value="all">Tất cả</option><option value="pending">Chờ duyệt</option><option value="approved">Duyệt</option><option value="revise">Cần sửa</option><option value="reject">Loại</option></select></label>
+    </div>
+  </section>
+  <section class="panel" id="question" hidden aria-labelledby="stem">
+    <div class="pager"><span id="position" class="muted" aria-live="polite"></span><div class="row"><button id="prev" type="button">← Trước</button><button id="next" type="button">Tiếp →</button></div></div>
+    <p class="muted" id="metadata"></p><h2 id="stem"></h2><ul class="options" id="options"></ul>
+    <button id="reveal" type="button" aria-expanded="false">Hiện đáp án và căn cứ</button>
+    <div id="answer" hidden><p><strong id="key"></strong></p><p id="explanation"></p><p class="source"><strong>Nguồn:</strong> <span id="source"></span></p><p class="source"><strong>Lý do mức độ:</strong> <span id="rationale"></span></p></div>
+    <div style="margin-top:1rem">
+      <div id="review-fields" class="panel">
+      <label class="field">Yêu cầu cần đạt / mục PPCT đã đối chiếu<textarea id="mapping" maxlength="1000" placeholder="Ghi rõ mục đã đối chiếu, không ghi thông tin học sinh"></textarea></label>
+      <p>Định hướng: ICT (nguồn PPCT Tin 12 hiện có).</p>
+      <div id="levels" class="row"></div>
+      <label class="field" id="rubric-wrap">Rubric tự luận (2–8 tiêu chí; mỗi dòng: điểm | tiêu chí; điểm bội số 0,25, tổng không quá 10)<textarea id="rubric" maxlength="4500" placeholder="0.5 | Nêu đúng khái niệm&#10;0.5 | Giải thích có căn cứ"></textarea></label>
+      <p class="muted" id="rubric-total" role="status"></p>
+      </div><label for="notes">Ghi chú thẩm định (bắt buộc khi cần sửa/loại)</label><textarea id="notes" maxlength="2000" placeholder="Chỉ ghi nhận xét chuyên môn; không ghi thông tin học sinh."></textarea>
+      <label><input id="confirm" type="checkbox"> Tôi đã đối chiếu nội dung, đáp án, từng nhận định, hướng dẫn chấm, nguồn và mức độ.</label>
+    </div>
+    <div class="decision"><button id="approve" class="primary" disabled type="button">Duyệt câu</button><button id="reviseBtn" type="button">Yêu cầu sửa</button><button id="rejectBtn" type="button">Loại câu</button><button id="undo" type="button">Bỏ quyết định</button></div>
+    <p id="decisionStatus" role="status" aria-live="polite"></p>
+  </section>
+  <p class="panel" id="empty" hidden>Không có câu hỏi phù hợp bộ lọc.</p>
+</main>
+<script>
+(() => {
+'use strict';
+const $=id=>document.getElementById(id),fields=['id','lesson','grade','type','version','q','topic_title','source_reference','curriculum_mapping','orientation','cognitive_level','suggested_cognitive_level','replaces','review_status','updated'],LEVELS=['NB','TH','VD','VDC'];
+const decisions=new Map(), questions=new Map(), digests=new Map();
+let shown=[], index=0, revealed=false, token=0, loaded=false;
+const text=(v,n=4000)=>typeof v==='string'&&v.trim().length>0&&v.length<=n;
+function validate(q){
+ if(!q||!/^DRAFT-T12-B(?:0[1-9]|1[0-9]|2[0-8])-(?:TF-001|SA-00[12])$/.test(q.id)||q.lesson!=='ICT12_'+q.id.slice(10,13)||q.grade!==12||q.review_status!=='needs-review'||!Number.isInteger(q.version)||q.version<1||fields.filter(f=>!['grade','version'].includes(f)).some(f=>!text(q[f],8000)))throw Error('Dữ liệu nháp không hợp lệ: '+q?.id);
+ if(q.type==='tf'&&q.id.includes('-TF-')){if(!Array.isArray(q.sts)||q.sts.length!==4||q.sts.some((s,i)=>s?.k!=='abcd'[i]||!text(s.x)||typeof s.a!=='boolean'||!text(s.e))||new Set(q.sts.map(s=>s.x.trim().toLowerCase())).size!==4)throw Error('Nhận định không hợp lệ: '+q.id);}
+ else if(q.type==='essay'&&q.id.includes('-SA-')){if(!text(q.answer_hint,8000))throw Error('Thiếu gợi ý đáp án');}else throw Error('Sai dạng câu');
+}
+const canonical=q=>JSON.stringify([...fields.map(f=>q[f]),q.type==='tf'?q.sts.map(s=>[s.k,s.x,s.a,s.e]):q.answer_hint]);
+function validMeta(q,m){if(!m||!text(m.mapping,1000)||m.orientation!=='ICT'||!Array.isArray(m.levels)||m.levels.length!==(q.type==='tf'?4:1)||m.levels.some(x=>!LEVELS.includes(x))||!Array.isArray(m.rubric))return false;if(q.type==='tf')return m.rubric.length===0;return m.rubric.length>=2&&m.rubric.length<=8&&m.rubric.every(r=>text(r?.criterion,500)&&Number.isInteger(r.quarter_points)&&r.quarter_points>=1&&r.quarter_points<=40)&&new Set(m.rubric.map(x=>x.criterion.trim().toLowerCase())).size===m.rubric.length&&m.rubric.reduce((n,x)=>n+x.quarter_points,0)<=40;}
+function metadata(){const q=current(),lines=$('rubric').value.trim().split(/\n/).filter(x=>x.trim()),rubric=[];if(q?.type==='essay')for(const line of lines){const m=line.match(/^\s*(\d+(?:[.,]\d+)?)\s*\|\s*(.*?)\s*$/);if(!m)return null;rubric.push({quarter_points:Number(m[1].replace(',','.'))*4,criterion:m[2]});}return {mapping:$('mapping').value.trim(),orientation:'ICT',levels:[...$('levels').querySelectorAll('select')].map(x=>x.value),rubric};}
+async function digest(q){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(canonical(q)));return [...new Uint8Array(b)].map(n=>n.toString(16).padStart(2,'0')).join('');}
+function message(text,bad=false){$('status').textContent=text;$('status').className=bad?'error':'muted';}
+const current=()=>shown[index];
+function counts(){
+ const c={approved:0,revise:0,reject:0};for(const d of decisions.values())c[d.decision]++;
+ $('total').textContent=questions.size;for(const k in c)$(k).textContent=c[k];
+ $('pending').textContent=questions.size-decisions.size;$('progress').max=questions.size||1;$('progress').value=decisions.size;
+ $('export').disabled=!loaded||!decisions.size||!$('reviewer').value.trim();
+}
+function filters(reset=false) {
+ const lesson=$('lesson').value,level=$('level').value,filter=$('filter').value,id=current()?.id;
+ shown=[...questions.values()].filter(q=>(lesson==='all'||q.lesson===lesson)&&(level==='all'||q.type===level)&&(filter==='all'||(decisions.get(q.id)?.decision||'pending')===filter));
+ const next=shown.findIndex(q=>q.id===id);index=reset?0:next>=0?next:Math.min(index,Math.max(0,shown.length-1));render();
+}
+function render(){
+ const q=current();$('question').hidden=!q;$('empty').hidden=!!q;
+ counts();if(!q)return;revealed=false;$('answer').hidden=true;$('reveal').setAttribute('aria-expanded','false');$('reveal').textContent='Hiện đáp án và căn cứ';
+ $('position').textContent=(index+1)+' / '+shown.length;$('prev').disabled=index===0;$('next').disabled=index===shown.length-1;
+ $('metadata').textContent=q.lesson+' · '+(q.type==='tf'?'Đúng/sai':'Tự luận')+' · '+q.id;$('stem').textContent=q.q;
+ $('options').replaceChildren(...(q.sts||[]).map(o=>{const li=document.createElement('li');li.textContent=o.k+'. '+o.x;return li;}));
+ $('key').textContent=q.type==='tf'?'Đáp án dự kiến: '+q.sts.map(o=>o.k+'. '+(o.a?'Đúng':'Sai')).join(' · '):'Gợi ý đáp án (chưa phải rubric)';
+ $('explanation').textContent=q.type==='tf'?q.sts.map(o=>o.k+'. '+o.e).join('\n'):q.answer_hint;$('explanation').style.whiteSpace='pre-line';$('source').textContent=q.source_reference;$('rationale').textContent=q.suggested_cognitive_level;
+ const d=decisions.get(q.id),m=d?.metadata;$('mapping').value=m?.mapping||'';$('levels').replaceChildren();for(let i=0;i<(q.type==='tf'?4:1);i++){const label=document.createElement('label'),select=document.createElement('select');label.className='field';label.textContent=q.type==='tf'?'Mức độ ý '+('abcd'[i]):'Mức độ tự luận';select.append(new Option('Chọn mức',''),...LEVELS.map(l=>new Option(l,l)));select.value=m?.levels?.[i]||'';label.append(select);$('levels').append(label);}
+ $('rubric-wrap').hidden=q.type!=='essay';$('rubric').value=m?.rubric?.map(r=>r.quarter_points/4+' | '+r.criterion).join('\n')||'';$('notes').value=d?.note||'';$('confirm').checked=false;$('approve').disabled=true;$('undo').disabled=!d;$('decisionStatus').textContent=d?'Đã ghi nhận: '+({approved:'Duyệt',revise:'Cần sửa',reject:'Loại'}[d.decision]):'Chưa có quyết định.';allow();
+}
+function allow(){const m=metadata(),q=current(),ok=q&&validMeta(q,m);$('rubric-total').textContent=q?.type==='essay'?(ok?'Tổng điểm rubric: '+m.rubric.reduce((n,r)=>n+r.quarter_points,0)/4:'Cần hoàn chỉnh mapping, mức độ và rubric hợp lệ.'):(ok?'Đã khai báo đủ 4 mức độ.':'Cần mapping và mức độ cho từng ý.');$('approve').disabled=!revealed||!$('confirm').checked||!$('reviewer').value.trim()||!ok;counts();}
+$('files').addEventListener('change',async()=>{
+ if(decisions.size&&!confirm('Nạp bộ câu hỏi mới sẽ thay phiên thẩm định hiện tại. Hãy xuất biên bản trước nếu cần. Tiếp tục?')){message('Đã giữ phiên thẩm định hiện tại.');return;}
+ const turn=++token;loaded=false;$('export').disabled=true;
+ try{
+  if(!globalThis.crypto?.subtle)throw Error('Trình duyệt không hỗ trợ SHA-256 trong ngữ cảnh hiện tại. Mở bằng Chrome/Edge hoặc localhost.');
+  const fs=[...$('files').files];if(!fs.length)return;if(fs.some(f=>f.size>10_000_000)||fs.length>20)throw Error('Tệp vượt giới hạn.');
+  const items=new Map();for(const f of fs){const d=JSON.parse(await f.text());if(!Array.isArray(d.questions))throw Error('Thiếu questions trong '+f.name);for(const q of d.questions){validate(q);if(items.has(q.id))throw Error('Trùng ID: '+q.id);items.set(q.id,q);}}
+  if(!items.size||items.size>2000)throw Error('Số lượng câu không hợp lệ.');
+  const hashes=new Map();for(const q of items.values())hashes.set(q.id,await digest(q));
+  if(turn!==token)return;questions.clear();digests.clear();decisions.clear();
+  for(const q of [...items.values()].sort((a,b)=>a.lesson.localeCompare(b.lesson)||a.id.localeCompare(b.id)))questions.set(q.id,q);
+  for(const [id,h] of hashes)digests.set(id,h);$('lesson').replaceChildren(new Option('Tất cả','all'),...[...new Set([...questions.values()].map(q=>q.lesson))].map(l=>new Option('Bài '+Number(l.slice(-2)),l)));
+  loaded=true;$('workspace').hidden=false;message('Đã nạp '+questions.size+' câu; chưa có câu nào được duyệt.');filters(true);
+ }catch(e){if(turn===token){message(e.message,true);$('workspace').hidden=true;$('question').hidden=true;$('empty').hidden=true;questions.clear();digests.clear();decisions.clear();counts();}}
+});
+for(const id of ['lesson','level','filter'])$(id).addEventListener('change',()=>filters(true));
+$('prev').addEventListener('click',()=>{if(index>0){index--;render();}});$('next').addEventListener('click',()=>{if(index+1<shown.length){index++;render();}});
+$('reveal').addEventListener('click',()=>{revealed=!revealed;$('answer').hidden=!revealed;$('reveal').setAttribute('aria-expanded',String(revealed));$('reveal').textContent=revealed?'Ẩn đáp án và căn cứ':'Hiện đáp án và căn cứ';allow();});
+$('confirm').addEventListener('change',allow);$('mapping').addEventListener('input',allow);$('rubric').addEventListener('input',allow);$('levels').addEventListener('change',allow);$('reviewer').addEventListener('input',allow);
+function decide(decision){
+ const q=current(),reviewer=$('reviewer').value.trim(),note=$('notes').value.trim();if(!q||!reviewer){$('decisionStatus').textContent='Nhập tên/mã người thẩm định trước.';return;}
+ const meta=decision==='approved'?metadata():null;if(decision==='approved'&&(!revealed||!$('confirm').checked||!validMeta(q,meta)))return;
+ if(decision!=='approved'&&!note){$('decisionStatus').textContent='Cần ghi chú lý do.';return;}
+ decisions.set(q.id,{id:q.id,digest:digests.get(q.id),decision,note,reviewer,reviewed_at:new Date().toISOString(),attested:decision==='approved',metadata:meta});
+ if($('filter').value==='pending')filters();else{if(index+1<shown.length)index++;render();}
+}
+$('approve').addEventListener('click',()=>decide('approved'));$('reviseBtn').addEventListener('click',()=>decide('revise'));$('rejectBtn').addEventListener('click',()=>decide('reject'));
+$('undo').addEventListener('click',()=>{if(current()){decisions.delete(current().id);filters();}});
+$('export').addEventListener('click',()=>{
+ if(!loaded||!decisions.size)return;
+ const out={schema:2,kind:'non-mcq',notice:'Biên bản tự khai, cần xác minh thẩm quyền; không phải chữ ký điện tử hoặc lệnh phát hành.',exported_at:new Date().toISOString(),total_loaded:questions.size,decisions:[...decisions.values()]};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='PKS-NON-MCQ-review-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);message('Đã yêu cầu lưu biên bản '+decisions.size+' quyết định.');
+});
+$('receipt').addEventListener('change',async()=>{
+ try{
+ if(!loaded)throw Error('Hãy nạp ngân hàng trước.');const f=$('receipt').files[0];if(!f)return;if(f.size>5_000_000)throw Error('Biên bản quá lớn.');
+ const d=JSON.parse(await f.text());if(d.schema!==2||d.kind!=='non-mcq'||!Array.isArray(d.decisions))throw Error('Sai định dạng biên bản.');
+ const imported=new Map();for(const x of d.decisions){
+  if(!questions.has(x.id)||x.digest!==digests.get(x.id)||imported.has(x.id)||!['approved','revise','reject'].includes(x.decision)||typeof x.reviewer!=='string'||!x.reviewer.trim()||x.reviewer.length>100||typeof x.note!=='string'||x.note.length>2000||typeof x.reviewed_at!=='string'||!Number.isFinite(Date.parse(x.reviewed_at))||x.attested!==(x.decision==='approved')||(x.decision==='approved'&&!validMeta(questions.get(x.id),x.metadata))||(x.decision!=='approved'&&(!x.note.trim()||x.metadata!==null)))throw Error('Biên bản không khớp dữ liệu: '+x.id);
+  imported.set(x.id,x);
+ }
+ if(decisions.size&&!confirm('Nạp biên bản sẽ thay các quyết định đang có. Tiếp tục?'))return;
+ decisions.clear();for(const [id,v] of imported)decisions.set(id,v);
+ message('Đã nạp '+decisions.size+' quyết định khớp SHA-256.');filters(true);
+ }catch(e){message(e.message,true);}
+});
+})();
+</script>
+</body></html>

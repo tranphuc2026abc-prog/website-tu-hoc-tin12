@@ -15,20 +15,20 @@
    - `font-weight`: Độ đậm nét chữ (`normal`, `bold`, hoặc giá trị số từ `100` đến `900`).
 2. **Thuộc tính định dạng Màu chữ & Dòng văn bản:**
    - `color`: Đặt màu chữ (tên màu tiếng Anh, mã Hex `#FF0000`, hoặc `rgb()`).
-   - `line-height`: Chiều cao dòng (khoảng cách giữa các dòng văn bản, mặc định tương đương `2em`).
+   - `line-height`: Chiều cao dòng (khoảng cách giữa các dòng văn bản, giá trị ban đầu là `normal`, không cố định 2em).
    - `text-align`: Căn lề văn bản (`left`, `center`, `right`, `justify` - căn đều 2 bên).
    - `text-decoration`: Trang trí đường kẻ (`none` - không gạch, `underline` - gạch chân, `overline` - gạch trên, `line-through` - gạch ngang thân chữ).
    - `text-indent`: Thụt lề dòng đầu tiên của đoạn văn.
 3. **Tính kế thừa & Mức ưu tiên CSS:**
-   - *Tính kế thừa:* Mẫu CSS áp dụng cho phần tử cha (ví dụ `<body>`) sẽ tự động kế thừa xuống các phần tử con, cháu (`<h1>`, `<p>`) trừ các thuộc tính không kế thừa.
-   - *Ký hiệu `*` (Universal selector):* Áp dụng cho mọi phần tử chưa có định dạng riêng, có **mức ưu tiên thấp nhất**.
-   - *Từ khóa `!important`:* Đặt ngay sau giá trị thuộc tính để gán **mức ưu tiên cao nhất tuyệt đối**, bỏ qua mọi thứ tự viết sau.
+   - *Tính kế thừa:* Một số thuộc tính có tính kế thừa (ví dụ màu chữ, phông chữ) truyền từ phần tử cha khi phần tử con không có giá trị mới; nhiều thuộc tính khác như margin và border không tự kế thừa.
+   - *Ký hiệu `*` (Universal selector):* Khớp mọi phần tử trong phạm vi của bộ chọn; bản thân `*` có trọng số specificity bằng 0.
+   - *Từ khóa `!important`:* Đặt sau giá trị để đánh dấu khai báo quan trọng; ưu tiên hơn khai báo thường cùng nguồn, nhưng vẫn chịu quy tắc cascade (nguồn, tầng, specificity và thứ tự).
 
 ---
 
 ## III. GIẢI THÍCH KHÁI NIỆM CHI TIẾT
 - **Đơn vị tương đối `em` vs `rem`:**
-  - `em`: Kích thước tính tương đối so với cỡ chữ của phần tử cha trực tiếp chứa nó.
+  - `em`: Với font-size, tính theo cỡ chữ kế thừa từ cha; với nhiều thuộc tính độ dài khác, tính theo cỡ chữ đã tính của chính phần tử.
   - `rem` (root em): Kích thước tính tương đối so với cỡ chữ của phần tử gốc `<html>` (thường là 16px). Dùng `rem` giúp giao diện tương thích (responsive) tốt hơn.
 
 ---
@@ -44,7 +44,7 @@ body {
 
 /* Định dạng tiêu đề h1 */
 h1 {
-  color: red !important; /* Ưu tiên tuyệt đối màu đỏ */
+  color: red !important; /* Khai báo quan trọng cho màu đỏ trong ví dụ */
   text-align: center;
   font-size: 2rem;
 }
@@ -73,11 +73,12 @@ p {
 | Sans-serif | Sans-serif | Họ phông chữ không có chân nét |
 | Inheritance | Inheritance | Tính kế thừa thuộc tính CSS từ cha xuống con |
 | Text-align | Text-align | Thuộc tính căn lề văn bản |
-| !important | !important | Từ khóa đánh dấu thuộc tính ưu tiên cao nhất |
+| !important | !important | Từ khóa đánh dấu khai báo quan trọng trong cascade |
 
 ---
 
 ## VII. NỘI DUNG CỐT LÕI CẦN GHI NHỚ
 1. Nên chọn phông không chân (`sans-serif`) như Arial, Calibri cho văn bản web để dễ đọc.
 2. Các phần tử con tự động kế thừa thuộc tính định dạng (phông, màu) từ phần tử cha.
-3. Ký hiệu `*` có mức ưu tiên thấp nhất; từ khóa `!important` có mức ưu tiên cao nhất.
+3. Ký hiệu `*` có specificity bằng 0; `!important` đánh dấu khai báo quan trọng, không phải ưu tiên tuyệt đối trong mọi trường hợp.
+
