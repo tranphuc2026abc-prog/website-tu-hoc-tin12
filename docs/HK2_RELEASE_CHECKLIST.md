@@ -18,7 +18,7 @@ Soát kỹ thuật của agent ngày 02/01/2027 (không thay thế thẩm địn
 
 Thứ tự đề nghị theo tiến độ dạy: lô 1 bài 16–18 (60 câu), lô 2 bài 19–22 (80 câu), lô 3 bài 23–28 (120 câu).
 
-1. Tải về máy 2 tệp từ nhánh `pks-dl/master-001-phase1-20261226`: `docs/tools/review-mcq.html` và tệp lô `docs/audit/review-batches/TIN12_HK2_LO1_B16_B18.json` (60 câu, trích nguyên văn từ tệp nháp; kiểm thử bảo đảm mã băm từng câu khớp). Có thể mở cả 4 tệp nháp đầy đủ thay cho tệp lô.
+1. Tải về máy 2 tệp từ nhánh `pks-dl/master-001-phase1-20261226`: `docs/tools/review-mcq.html` và tệp lô `docs/audit/review-batches/TIN12_HK2_LO1_B16_B18.json` (60 câu, trích nguyên văn từ tệp nháp; kiểm thử bảo đảm mã băm từng câu khớp). Lô 2: `TIN12_HK2_LO2_B19_B22.json` (80 câu); lô 3: `TIN12_HK2_LO3_B23_B28.json` (120 câu), cùng thư mục. Có thể mở cả 4 tệp nháp đầy đủ thay cho tệp lô.
 2. Mở `review-mcq.html` bằng Chrome/Edge, chọn tệp JSON. Nhập tên người thẩm định. Lọc theo bài.
 3. Với từng câu: xem đáp án và căn cứ, chọn **Duyệt**, **Cần sửa** (ghi lý do) hoặc **Loại** (ghi lý do). Không có nút duyệt hàng loạt.
 4. Bấm xuất biên bản JSON. Biên bản có tên người duyệt nên **lưu riêng** (Drive của trường), không đưa lên GitHub.
